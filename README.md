@@ -80,7 +80,7 @@
 워커가 보내는 10:15 알림 · 열쇠 기한 알림은 아래 «바깥 예약»에 있다.
 
 ### 해마다 · 가끔
-- **토큰 만료** — 지금 토큰 만료일: (토큰을 만들면 여기 적는다). 만료 전에 `claude setup-token`으로 새로 만들어 `CLAUDE_CODE_OAUTH_TOKEN`을 바꾼다. 워커 열쇠 기한(`GH_TOKEN_EXPIRES`)을 같은 날로 맞춰 두면 14일 전 알림으로 둘 다 챙길 수 있다.
+- **토큰 만료** — 지금 토큰 만료일: `2027-12-07`(2026-12-07에 1년짜리로 만듦 — 토큰을 만들거나 바꿀 때 여기 적는다). 만료 전에 `claude setup-token`으로 새로 만들어 `CLAUDE_CODE_OAUTH_TOKEN`을 바꾼다. 워커 열쇠 기한(`GH_TOKEN_EXPIRES`)을 같은 날로 맞춰 두면 14일 전 알림으로 둘 다 챙길 수 있다.
 - **공휴일** — 공휴일 라이브러리(`holidays`) 판은 `uv.lock`에 고정돼 있다. 해마다 12월에 `uv lock --upgrade-package holidays` → `uv run pytest`로 다음 해 공휴일을 받는다. 선거일 같은 임시 공휴일 · 회사 창립기념일은 `config/days_off.txt`에, 공휴일인데 출근하는 날은 `config/workdays.txt`에 한 줄에 하나(`YYYY-MM-DD`)씩.
 - **모델** — 기본 `opus`(`trendbot/summarize.py`의 `DEFAULT_MODEL`, Claude Code 별칭이라 가장 새 Opus). 바꿔 보려면 Variables의 `TRENDBOT_MODEL`을 바꾸고 미리보기로 확인한다.
 - **Claude Code 판** — `post.yml`에 `2.1.337`로 고정. 올릴 때는 이 PC에서 미리보기로 확인한 뒤 바꾼다(`--effort` · `--system-prompt` · `--json-schema`를 쓴다).
