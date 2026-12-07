@@ -9,7 +9,7 @@
     },
     {
       "text": {
-        "text": "1. *<https://github.com/RinDig/icm-architect|RinDig/icm-architect>* ⭐ +2,723 · Python\n업무 과정이나 아이디어를 번호 붙은 폴더와 마크다운으로 된 ICM 워크스페이스로 설계해 주는 에이전트 스킬이에요. 새로 만드는 Build 모드와 기존 폴더를 감사해 옮기는 Restructure 모드를 지원하고, Claude Code·Codex·Cursor 등에서 써요. 에이전트 작업 흐름을 코드 없이 구조로 정리하고 싶을 때 쓸 만해요.",
+        "text": "1. *<https://github.com/RinDig/icm-architect|RinDig/icm-architect>* ⭐ 오늘 +2,723 · Python\n업무 과정이나 아이디어를 번호 폴더와 마크다운으로 된 ICM 워크스페이스로 설계해 주는 에이전트 스킬이에요. 새로 만드는 Build 모드와 기존 폴더를 점검해 옮기는 Restructure 모드를 지원하고, Claude Code·Codex 등에서 쓸 수 있어요. 에이전트가 읽기 좋게 작업 폴더를 정리하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -19,7 +19,7 @@
     },
     {
       "text": {
-        "text": "2. *<https://github.com/Niko1221/Strata|Niko1221/Strata>* ⭐ +1,170 · C++\n큰 AI 모델을 내 컴퓨터에서 돌릴 수 있게 해 주는 로컬 추론 엔진이자 데스크톱·터미널 앱이에요. NVIDIA, AMD, Intel Arc, Apple Silicon을 지원하고, 그래픽 메모리에 맞춘 모델 팩을 골라 쓸 수 있어요. OpenAI·Anthropic 호환 API를 제공하니 Claude Code 같은 코딩 도구를 로컬 모델에 연결할 때 쓸 만해요.",
+        "text": "2. *<https://github.com/wrong-nebula/forma|wrong-nebula/forma>* ⭐ 11,847 · 생긴 지 5일 · Rust\nAI 에이전트용 순수 Rust 헤드리스 3D 모델링 엔진으로 CLI, WASM, MCP 서버로 쓸 수 있어요. 파이프 문법으로 불리언·베벨 같은 연산을 이어 붙이고, GPU 없이 미리보기 PNG를 렌더링하며 GLB·STEP·STL로 내보내요. 코딩 에이전트에게 3D 부품 모델링을 맡길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +29,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/thesysdev/openui|thesysdev/openui>* ⭐ +1,056 · TypeScript\nLLM이 스트리밍하는 출력을 차트·폼·테이블 같은 실제 UI로 그려 주는 생성형 UI 프레임워크예요. 등록한 컴포넌트 라이브러리로 시스템 프롬프트를 만들어 주고, 토큰을 아끼는 OpenUI Lang 출력을 React·Vue·Svelte·Angular에서 바로 렌더링해요. 채팅 어시스턴트나 코파일럿에 구조화된 UI를 붙일 때 쓸 만해요.",
+        "text": "3. *<https://github.com/thesysdev/openui|thesysdev/openui>* ⭐ 오늘 +1,056 · TypeScript\nLLM이 스트리밍으로 UI를 생성하도록 돕는 생성형 UI 프레임워크예요. 컴포넌트 라이브러리에서 시스템 프롬프트를 만들고, OpenUI Lang 출력을 React·Vue·Svelte·Angular에서 점진적으로 렌더링해요. AI 챗봇이나 코파일럿에 차트·폼·표 같은 구조화된 UI를 붙일 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +39,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/Infisical/infisical|Infisical/infisical>* ⭐ +702 · TypeScript\n시크릿, 인증서, 암호화 키, 특권 접근을 한곳에서 관리하는 오픈소스 보안 인프라 플랫폼이에요. 환경별 시크릿 동기화와 로테이션, 저장소 시크릿 스캔, AI 에이전트에 실제 자격 증명을 넘기지 않는 Agent Vault를 지원해요. 팀의 비밀값 관리를 셀프 호스팅으로 정리하고 싶을 때 쓸 만해요.",
+        "text": "4. *<https://github.com/Infisical/infisical|Infisical/infisical>* ⭐ 오늘 +702 · TypeScript\n앱 시크릿·인증서·암호화 키를 한곳에서 관리하는 오픈소스 보안 플랫폼이에요. 환경별 시크릿 동기화와 로테이션, CLI로 하는 시크릿 스캔과 pre-commit 훅을 지원해요. 팀의 환경 변수 관리나 AI 에이전트 자격 증명 보호가 필요할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +49,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/unslothai/unsloth|unslothai/unsloth>* ⭐ +476 · Python\nLLM과 확산 모델을 로컬에서 실행하고 파인튜닝하는 데스크톱 앱·웹 UI예요. GGUF·MLX 모델 실행, LoRA·QLoRA·GRPO 학습, Claude Code·Codex를 로컬 모델에 연결하는 기능을 지원해요. 로컬 GPU로 모델을 돌리거나 직접 튜닝하고 싶을 때 쓸 만해요.",
+        "text": "5. *<https://github.com/openai/mcpfs|openai/mcpfs>* ⭐ 2,741 · 생긴 지 6일 · Rust\nMCP 서버를 읽기 전용 파일시스템으로 마운트해 주는 Rust 도구예요. 리소스와 스킬은 일반 Unix 도구로 읽고, 각 툴은 셸 명령으로 실행해요. FUSE 로컬 마운트와 virtio-fs 게스트 공유를 지원해요. 아직 데모 단계라서, 신뢰할 수 있는 MCP 서버를 셸에서 다루고 싶을 때 시험 삼아 써 볼 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +59,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/andrewyng/openworker|andrewyng/openworker>* ⭐ +427 · Python\n자료 조사, 문서 작성, 코드 리뷰 같은 일상 업무를 맡기는 로컬 AI 동료 데스크톱 앱이자, 에이전트 앱을 만들 수 있는 Harness SDK예요. 클라우드나 Ollama 로컬 모델을 고를 수 있고, 승인 게이트와 실행 기록, 샌드박스로 에이전트 행동을 통제해요. 업무 자동화를 안전하게 써 보고 싶을 때 쓸 만해요.",
+        "text": "6. *<https://github.com/andrewyng/openworker|andrewyng/openworker>* ⭐ 오늘 +427 · Python\n로컬에서 돌아가는 AI 동료 데스크톱 앱이자, 직접 에이전트 앱을 만들 수 있는 Harness SDK예요. 클라우드 모델이나 Ollama 로컬 모델을 고를 수 있고, MCP로 도구를 붙이며 승인 절차와 샌드박스로 에이전트 동작을 통제해요. 문서 작성·코드 리뷰를 맡기거나 자체 에이전트 앱을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +69,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/ChromeDevTools/chrome-devtools-mcp|ChromeDevTools/chrome-devtools-mcp>* ⭐ +405 · TypeScript\n코딩 에이전트가 실행 중인 Chrome 브라우저를 직접 조작하고 살펴보게 해 주는 MCP 서버이자 CLI예요. 성능 트레이스 기록과 분석, 네트워크 요청·콘솔 메시지 확인, puppeteer 기반 자동화를 지원해요. 에이전트에게 웹 페이지 디버깅이나 성능 점검을 맡길 때 쓸 만해요.",
+        "text": "7. *<https://github.com/ChromeDevTools/chrome-devtools-mcp|ChromeDevTools/chrome-devtools-mcp>* ⭐ 오늘 +405 · TypeScript\n코딩 에이전트가 실제로 열려 있는 Chrome 브라우저를 조작하고 살펴볼 수 있게 해 주는 MCP 서버이자 CLI예요. 성능 트레이스를 기록해 분석하고, 네트워크 요청·콘솔 메시지·스크린샷 확인, 접근성·메모리 누수 디버깅 스킬도 함께 들어 있어요. 에이전트에게 웹 페이지를 디버깅하거나 성능을 점검하게 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +79,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/ArnasDon/wacrm|ArnasDon/wacrm>* ⭐ +357 · TypeScript\nWhatsApp 공식 Business API를 쓰는 셀프 호스팅 CRM 템플릿이에요. 여러 상담원이 함께 쓰는 공유 인박스, 칸반 영업 파이프라인, 노코드 자동화를 지원하고 OpenAI·Anthropic 키를 연결하는 AI 답장 도우미도 있어요. 고객 데이터를 직접 관리하면서 WhatsApp 상담 도구를 만들고 싶을 때 쓸 만해요.",
+        "text": "8. *<https://github.com/xikhar/pixelcore|xikhar/pixelcore>* ⭐ 1,154 · 생긴 지 4일 · JavaScript\nClaude Code 같은 AI 에이전트가 픽셀 아트 게임·루프 애니메이션·포스터·UI 화면을 만들도록 돕는 에이전트 스킬이에요. 의존성 없는 WebGL2 엔진이 조명을 계산하고, 캡처·녹화·검수용 Node 스크립트를 함께 제공해요. 2D 게임 화면이나 픽셀 애니메이션을 빠르게 뽑을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +89,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/jundot/omlx|jundot/omlx>* ⭐ +306 · Python\nApple Silicon Mac에서 로컬 LLM을 돌리는 추론 서버로, macOS 메뉴 막대에서 관리할 수 있어요. 연속 배칭, RAM과 SSD를 함께 쓰는 KV 캐시, 여러 모델 동시 서빙을 지원하고 OpenAI 호환 API를 제공해요. Claude Code 같은 코딩 도구를 로컬 모델에 연결해 쓰고 싶을 때 쓸 만해요.",
+        "text": "9. *<https://github.com/ibelick/skills|ibelick/skills>* ⭐ 2,105 · 생긴 지 8일 · Markdown\nAI 코딩 에이전트에 UI 작업용 스킬을 붙여 주는 모음이에요. 접근성 점검·수정, 간격과 타이포그래피 정리, 애니메이션 끊김 진단, DESIGN.md 작성 등을 npx 한 줄로 설치해 쓸 수 있어요. 에이전트로 UI를 다듬거나 제품 영상·목업을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +99,7 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/jesdga95/basalt|jesdga95/basalt>* ⭐ +304 · C++\nNVIDIA Blackwell GPU에 맞춘 로컬 LLM 추론 엔진이에요. Qwen, DeepSeek, Gemma 4 등 여러 모델을 돌리고, VRAM에 안 들어가는 MoE 전문가 가중치는 시스템 RAM에 올려요. 서버는 OpenAI·Anthropic API를 지원해요. Blackwell GPU나 DGX Spark로 큰 모델을 로컬에서 서빙할 때 쓸 만해요.",
+        "text": "10. *<https://github.com/sarvarbekabdupattoyev/dictator-win|sarvarbekabdupattoyev/dictator-win>* ⭐ 758 · 생긴 지 4일 · Python\nWindows에서 말한 내용을 어느 앱에든 받아써 주고 PC를 대신 조작하는 AI 에이전트예요. ChatGPT·Claude·Ollama 등 여러 모델과 Whisper 음성 인식을 지원하고, Claude Code용 MCP 서버도 들어 있어요. 윈도우에서 음성으로 글을 쓰거나 PC 작업을 맡기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 7일(월)*\n\n1. *<https://github.com/RinDig/icm-architect|RinDig/icm-architect>* ⭐ +2,723 · Python\n업무 과정이나 아이디어를 번호 붙은 폴더와 마크다운으로 된 ICM 워크스페이스로 설계해 주는 에이전트 스킬이에요. 새로 만드는 Build 모드와 기존 폴더를 감사해 옮기는 Restructure 모드를 지원하고, Claude Code·Codex·Cursor 등에서 써요. 에이전트 작업 흐름을 코드 없이 구조로 정리하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/Niko1221/Strata|Niko1221/Strata>* ⭐ +1,170 · C++\n큰 AI 모델을 내 컴퓨터에서 돌릴 수 있게 해 주는 로컬 추론 엔진이자 데스크톱·터미널 앱이에요. NVIDIA, AMD, Intel Arc, Apple Silicon을 지원하고, 그래픽 메모리에 맞춘 모델 팩을 골라 쓸 수 있어요. OpenAI·Anthropic 호환 API를 제공하니 Claude Code 같은 코딩 도구를 로컬 모델에 연결할 때 쓸 만해요.\n\n3. *<https://github.com/thesysdev/openui|thesysdev/openui>* ⭐ +1,056 · TypeScript\nLLM이 스트리밍하는 출력을 차트·폼·테이블 같은 실제 UI로 그려 주는 생성형 UI 프레임워크예요. 등록한 컴포넌트 라이브러리로 시스템 프롬프트를 만들어 주고, 토큰을 아끼는 OpenUI Lang 출력을 React·Vue·Svelte·Angular에서 바로 렌더링해요. 채팅 어시스턴트나 코파일럿에 구조화된 UI를 붙일 때 쓸 만해요.\n\n4. *<https://github.com/Infisical/infisical|Infisical/infisical>* ⭐ +702 · TypeScript\n시크릿, 인증서, 암호화 키, 특권 접근을 한곳에서 관리하는 오픈소스 보안 인프라 플랫폼이에요. 환경별 시크릿 동기화와 로테이션, 저장소 시크릿 스캔, AI 에이전트에 실제 자격 증명을 넘기지 않는 Agent Vault를 지원해요. 팀의 비밀값 관리를 셀프 호스팅으로 정리하고 싶을 때 쓸 만해요.\n\n5. *<https://github.com/unslothai/unsloth|unslothai/unsloth>* ⭐ +476 · Python\nLLM과 확산 모델을 로컬에서 실행하고 파인튜닝하는 데스크톱 앱·웹 UI예요. GGUF·MLX 모델 실행, LoRA·QLoRA·GRPO 학습, Claude Code·Codex를 로컬 모델에 연결하는 기능을 지원해요. 로컬 GPU로 모델을 돌리거나 직접 튜닝하고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/andrewyng/openworker|andrewyng/openworker>* ⭐ +427 · Python\n자료 조사, 문서 작성, 코드 리뷰 같은 일상 업무를 맡기는 로컬 AI 동료 데스크톱 앱이자, 에이전트 앱을 만들 수 있는 Harness SDK예요. 클라우드나 Ollama 로컬 모델을 고를 수 있고, 승인 게이트와 실행 기록, 샌드박스로 에이전트 행동을 통제해요. 업무 자동화를 안전하게 써 보고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/ChromeDevTools/chrome-devtools-mcp|ChromeDevTools/chrome-devtools-mcp>* ⭐ +405 · TypeScript\n코딩 에이전트가 실행 중인 Chrome 브라우저를 직접 조작하고 살펴보게 해 주는 MCP 서버이자 CLI예요. 성능 트레이스 기록과 분석, 네트워크 요청·콘솔 메시지 확인, puppeteer 기반 자동화를 지원해요. 에이전트에게 웹 페이지 디버깅이나 성능 점검을 맡길 때 쓸 만해요.\n\n8. *<https://github.com/ArnasDon/wacrm|ArnasDon/wacrm>* ⭐ +357 · TypeScript\nWhatsApp 공식 Business API를 쓰는 셀프 호스팅 CRM 템플릿이에요. 여러 상담원이 함께 쓰는 공유 인박스, 칸반 영업 파이프라인, 노코드 자동화를 지원하고 OpenAI·Anthropic 키를 연결하는 AI 답장 도우미도 있어요. 고객 데이터를 직접 관리하면서 WhatsApp 상담 도구를 만들고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/jundot/omlx|jundot/omlx>* ⭐ +306 · Python\nApple Silicon Mac에서 로컬 LLM을 돌리는 추론 서버로, macOS 메뉴 막대에서 관리할 수 있어요. 연속 배칭, RAM과 SSD를 함께 쓰는 KV 캐시, 여러 모델 동시 서빙을 지원하고 OpenAI 호환 API를 제공해요. Claude Code 같은 코딩 도구를 로컬 모델에 연결해 쓰고 싶을 때 쓸 만해요.\n\n10. *<https://github.com/jesdga95/basalt|jesdga95/basalt>* ⭐ +304 · C++\nNVIDIA Blackwell GPU에 맞춘 로컬 LLM 추론 엔진이에요. Qwen, DeepSeek, Gemma 4 등 여러 모델을 돌리고, VRAM에 안 들어가는 MoE 전문가 가중치는 시스템 RAM에 올려요. 서버는 OpenAI·Anthropic API를 지원해요. Blackwell GPU나 DGX Spark로 큰 모델을 로컬에서 서빙할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 7일(월)*\n\n1. *<https://github.com/RinDig/icm-architect|RinDig/icm-architect>* ⭐ 오늘 +2,723 · Python\n업무 과정이나 아이디어를 번호 폴더와 마크다운으로 된 ICM 워크스페이스로 설계해 주는 에이전트 스킬이에요. 새로 만드는 Build 모드와 기존 폴더를 점검해 옮기는 Restructure 모드를 지원하고, Claude Code·Codex 등에서 쓸 수 있어요. 에이전트가 읽기 좋게 작업 폴더를 정리하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/wrong-nebula/forma|wrong-nebula/forma>* ⭐ 11,847 · 생긴 지 5일 · Rust\nAI 에이전트용 순수 Rust 헤드리스 3D 모델링 엔진으로 CLI, WASM, MCP 서버로 쓸 수 있어요. 파이프 문법으로 불리언·베벨 같은 연산을 이어 붙이고, GPU 없이 미리보기 PNG를 렌더링하며 GLB·STEP·STL로 내보내요. 코딩 에이전트에게 3D 부품 모델링을 맡길 때 쓸 만해요.\n\n3. *<https://github.com/thesysdev/openui|thesysdev/openui>* ⭐ 오늘 +1,056 · TypeScript\nLLM이 스트리밍으로 UI를 생성하도록 돕는 생성형 UI 프레임워크예요. 컴포넌트 라이브러리에서 시스템 프롬프트를 만들고, OpenUI Lang 출력을 React·Vue·Svelte·Angular에서 점진적으로 렌더링해요. AI 챗봇이나 코파일럿에 차트·폼·표 같은 구조화된 UI를 붙일 때 쓸 만해요.\n\n4. *<https://github.com/Infisical/infisical|Infisical/infisical>* ⭐ 오늘 +702 · TypeScript\n앱 시크릿·인증서·암호화 키를 한곳에서 관리하는 오픈소스 보안 플랫폼이에요. 환경별 시크릿 동기화와 로테이션, CLI로 하는 시크릿 스캔과 pre-commit 훅을 지원해요. 팀의 환경 변수 관리나 AI 에이전트 자격 증명 보호가 필요할 때 쓸 만해요.\n\n5. *<https://github.com/openai/mcpfs|openai/mcpfs>* ⭐ 2,741 · 생긴 지 6일 · Rust\nMCP 서버를 읽기 전용 파일시스템으로 마운트해 주는 Rust 도구예요. 리소스와 스킬은 일반 Unix 도구로 읽고, 각 툴은 셸 명령으로 실행해요. FUSE 로컬 마운트와 virtio-fs 게스트 공유를 지원해요. 아직 데모 단계라서, 신뢰할 수 있는 MCP 서버를 셸에서 다루고 싶을 때 시험 삼아 써 볼 만해요.\n\n6. *<https://github.com/andrewyng/openworker|andrewyng/openworker>* ⭐ 오늘 +427 · Python\n로컬에서 돌아가는 AI 동료 데스크톱 앱이자, 직접 에이전트 앱을 만들 수 있는 Harness SDK예요. 클라우드 모델이나 Ollama 로컬 모델을 고를 수 있고, MCP로 도구를 붙이며 승인 절차와 샌드박스로 에이전트 동작을 통제해요. 문서 작성·코드 리뷰를 맡기거나 자체 에이전트 앱을 만들 때 쓸 만해요.\n\n7. *<https://github.com/ChromeDevTools/chrome-devtools-mcp|ChromeDevTools/chrome-devtools-mcp>* ⭐ 오늘 +405 · TypeScript\n코딩 에이전트가 실제로 열려 있는 Chrome 브라우저를 조작하고 살펴볼 수 있게 해 주는 MCP 서버이자 CLI예요. 성능 트레이스를 기록해 분석하고, 네트워크 요청·콘솔 메시지·스크린샷 확인, 접근성·메모리 누수 디버깅 스킬도 함께 들어 있어요. 에이전트에게 웹 페이지를 디버깅하거나 성능을 점검하게 할 때 쓸 만해요.\n\n8. *<https://github.com/xikhar/pixelcore|xikhar/pixelcore>* ⭐ 1,154 · 생긴 지 4일 · JavaScript\nClaude Code 같은 AI 에이전트가 픽셀 아트 게임·루프 애니메이션·포스터·UI 화면을 만들도록 돕는 에이전트 스킬이에요. 의존성 없는 WebGL2 엔진이 조명을 계산하고, 캡처·녹화·검수용 Node 스크립트를 함께 제공해요. 2D 게임 화면이나 픽셀 애니메이션을 빠르게 뽑을 때 쓸 만해요.\n\n9. *<https://github.com/ibelick/skills|ibelick/skills>* ⭐ 2,105 · 생긴 지 8일 · Markdown\nAI 코딩 에이전트에 UI 작업용 스킬을 붙여 주는 모음이에요. 접근성 점검·수정, 간격과 타이포그래피 정리, 애니메이션 끊김 진단, DESIGN.md 작성 등을 npx 한 줄로 설치해 쓸 수 있어요. 에이전트로 UI를 다듬거나 제품 영상·목업을 만들 때 쓸 만해요.\n\n10. *<https://github.com/sarvarbekabdupattoyev/dictator-win|sarvarbekabdupattoyev/dictator-win>* ⭐ 758 · 생긴 지 4일 · Python\nWindows에서 말한 내용을 어느 앱에든 받아써 주고 PC를 대신 조작하는 AI 에이전트예요. ChatGPT·Claude·Ollama 등 여러 모델과 Whisper 음성 인식을 지원하고, Claude Code용 MCP 서버도 들어 있어요. 윈도우에서 음성으로 글을 쓰거나 PC 작업을 맡기고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
