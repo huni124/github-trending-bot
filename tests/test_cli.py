@@ -67,6 +67,7 @@ class World:
         self.trending = [repo("a/one", 900), repo("z/old", 5000), repo("b/two", 300)]
         self.created = {}  # 주인 → 계정 만든 때(없으면 오래된 계정)
         self.readmes = []
+        self.new = []  # 새로 생긴 에이전트 도구 검색 결과
         self.verdicts = {}  # 이름 → category(없으면 ok)
         self.summarize_calls = []
         monkeypatch.setattr(cli, "run_push", self._push)
@@ -76,6 +77,7 @@ class World:
             github, "owner_created", lambda owner: self.created.get(owner, dt.datetime(2015, 1, 1, tzinfo=dt.UTC))
         )
         monkeypatch.setattr(github, "readme", self._readme)
+        monkeypatch.setattr(github, "search_new", lambda now: (list(self.new), 0))
         monkeypatch.setattr(summarize, "summarize_all", self._summarize_all)
         monkeypatch.setattr(timeutil, "now_utc", lambda: NOW)
         monkeypatch.setenv("SLACK_WEBHOOK_URL", WEBHOOK)
@@ -160,10 +162,10 @@ def test_prepare_drops_seen_and_sorts_by_stars(w):
 
 
 def test_prepare_caps_candidates(w):
-    w.trending = [repo(f"o/r{n}", n) for n in range(1, 26)]
+    w.trending = [repo(f"o/r{n}", n) for n in range(1, 31)]
     assert w.run("prepare") == 0
     items = w.candidates()["items"]
-    assert len(items) == cli.MAX_CANDIDATES and items[0]["name"] == "o/r25"
+    assert len(items) == cli.MAX_CANDIDATES and items[0]["name"] == "o/r30"
 
 
 def test_prepare_holds_new_accounts(w):
@@ -171,8 +173,37 @@ def test_prepare_holds_new_accounts(w):
     assert w.run("prepare") == 0
     cand = w.candidates()
     assert [i["name"] for i in cand["items"]] == ["b/two"]
-    assert cand["rejected"] == [{**repo("a/one", 900), "category": "new_account"}]
+    assert cand["rejected"] == [{**repo("a/one", 900), "source": "trending", "heat": 900, "category": "new_account"}]
     assert "a/one" not in w.readmes  # 거른 것은 README도 받지 않음
+
+
+def new_tool(name, stars, age_days):
+    return {
+        **repo(name, 0),
+        "stars_today": None,
+        "stars_total": stars,
+        "age_days": age_days,
+        "source": "new",
+        "heat": stars // age_days,
+    }
+
+
+def test_prepare_merges_new_tools_by_daily_stars(w):
+    # 새 도구는 하루 평균 별(heat)로 Trending의 오늘 별과 함께 줄 선다. 둘 다 있으면 Trending 것
+    w.new = [new_tool("m/mcp", 2800, 4), new_tool("b/two", 9000, 1), new_tool("z/old", 500, 2)]
+    assert w.run("prepare") == 0
+    items = w.candidates()["items"]
+    assert [(i["name"], i["source"], i["heat"]) for i in items] == [
+        ("a/one", "trending", 900),
+        ("m/mcp", "new", 700),
+        ("b/two", "trending", 300),
+    ]
+
+
+def test_summarize_orders_picks_by_heat(w):
+    w.new = [new_tool("m/mcp", 2800, 4)]
+    assert w.run("prepare") == 0 and w.run("summarize") == 0
+    assert [p["name"] for p in w.digest()["picks"]] == ["a/one", "m/mcp", "b/two"]
 
 
 def test_prepare_skips_day_off(w, monkeypatch):
@@ -353,7 +384,7 @@ def test_send_preview_prints_only(w, capsys):
     assert w.run("send", "--preview") == 0
     assert w.pushes == [] and w.posts == [] and w.state() == BEFORE and w.last() is None
     out = capsys.readouterr().out
-    assert "## 미리보기(보내지 않음)" in out and "1. *<https://github.com/a/one|a/one>* ⭐ +900" in out
+    assert "## 미리보기(보내지 않음)" in out and "1. *<https://github.com/a/one|a/one>* ⭐ 오늘 +900" in out
 
 
 def test_send_skip_day(w):
@@ -527,19 +558,47 @@ def test_before_ten_schedules_at_ten(bot, capsys):
     assert "성공: 10:00 예약" in out and BOT not in out
 
 
+def posted_ok():
+    return Resp(200, json.dumps({"ok": True, "channel": CHANNEL, "ts": "1796632081.454979"}))
+
+
 @pytest.mark.parametrize("hms", ["09:59:00", "09:59:30", "10:00:00", "10:16:00"])
-def test_too_close_or_past_ten_posts_now(bot, hms, capsys):
-    bot.post_result = Resp()
+def test_too_close_or_past_ten_posts_now_as_bot(bot, hms, capsys):
+    # 바로 올릴 때도 봇으로 — 웹훅 글은 봇 토큰으로도 못 지워서(cant_delete_message, 2026-12-07)
+    bot.post_result = posted_ok()
     bot.now(hms)
     assert bot.run("send") == 0
-    assert bot.posts[0][0] == WEBHOOK and "바로 올림(10시가 다 됐거나 지남)" in capsys.readouterr().out
+    url, payload, _ = bot.posts[0]
+    assert url == slack.POST_MESSAGE_URL and bot.headers[0] == {"Authorization": f"Bearer {BOT}"}
+    assert payload["channel"] == CHANNEL and "post_at" not in payload
+    assert payload["blocks"] == render.to_blocks(DIGEST) and payload["unfurl_links"] is False
+    assert bot.stage() == cli.STAGE_DONE
+    assert "바로 올림(10시가 다 됐거나 지남)" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("result", [Resp(200, json.dumps({"ok": False, "error": "not_in_channel"})), Resp(500)])
+def test_bot_post_certain_failure_clears_pending(bot, result, capsys):
+    bot.now("10:16:00")
+    bot.post_result = result
+    assert bot.run("send") == 1
+    assert bot.state() == BEFORE and bot.stage() == cli.STAGE_CLEARED
+    out = capsys.readouterr().out
+    assert "슬랙 게시 실패" in out and BOT not in out
+
+
+@pytest.mark.parametrize("result", [Resp(200, "not json"), requests.ReadTimeout()])
+def test_bot_post_unknown_keeps_pending(bot, result):
+    bot.now("10:16:00")
+    bot.post_result = result
+    assert bot.run("send") == 1
+    assert bot.state()["pending"]["date"] == TODAY and bot.stage() == cli.STAGE_UNKNOWN
 
 
 def test_without_bot_token_posts_now(w, monkeypatch, capsys):
     monkeypatch.setattr(timeutil, "now_utc", lambda: kst("09:31:20"))
     w.put_digest()
     assert w.run("send") == 0
-    assert w.posts[0][0] == WEBHOOK and "봇 토큰이 없어 예약하지 않음" in capsys.readouterr().out
+    assert w.posts[0][0] == WEBHOOK and "봇 토큰이 없어 웹훅으로" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize("result", [Resp(200, json.dumps({"ok": False, "error": "not_in_channel"})), Resp(500)])

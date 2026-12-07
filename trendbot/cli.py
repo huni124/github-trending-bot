@@ -26,7 +26,7 @@ PUSH_SCRIPT = ROOT / "scripts" / "push_data.sh"
 PUSH_OK = 0
 PUSH_LOCKED = 3  # 자물쇠에 막힘 — 그사이 다른 실행이 올렸거나 올리는 중
 
-MAX_CANDIDATES = 15  # Claude에 묻는 저장소 수 상한(오늘 별 많은 차례) — 비용 상한
+MAX_CANDIDATES = 25  # Claude에 묻는 저장소 수 상한(heat 차례) — 시간 · 사용량 상한
 MAX_PICKS = 10  # 하루에 소개하는 수 상한(사용자 결정: 채우려고 다른 목록을 끌어오지 않는다)
 NEW_ACCOUNT_DAYS = 14  # 주인 계정이 이보다 젊으면 별 조작 의심으로 거른다
 
@@ -96,8 +96,13 @@ def cmd_prepare(args: argparse.Namespace) -> int:
     except trending.TrendingError as e:
         write_summary(f"## 고르기\n\n실패: {e}")
         return 1
+    new, failed_searches = github.search_new(now)
+    # 같은 저장소가 둘 다에 있으면 Trending 것(오늘 별)을 쓴다
+    pool = {r["name"]: {**r, "source": "trending", "heat": r["stars_today"]} for r in repos}
+    for r in new:
+        pool.setdefault(r["name"], r)
     seen = seen_names(state)
-    fresh = sorted((r for r in repos if r["name"] not in seen), key=lambda r: -r["stars_today"])
+    fresh = sorted((r for r in pool.values() if r["name"] not in seen), key=lambda r: -r["heat"])
     items, rejected = [], []
     for repo in fresh[:MAX_CANDIDATES]:
         created = github.owner_created(repo["name"].split("/")[0])
@@ -112,12 +117,19 @@ def cmd_prepare(args: argparse.Namespace) -> int:
                 "## 고르기",
                 "",
                 f"- 오늘: {today}",
-                f"- Trending {len(repos)}개 중 처음 보는 것 {len(fresh)}개(상한 {MAX_CANDIDATES}개까지 봄)",
+                f"- Trending {len(repos)}개 + 새로 생긴 에이전트 도구 {len(new)}개"
+                + (f"(검색 {failed_searches}번 실패)" if failed_searches else ""),
+                f"- 그중 처음 보는 것 {len(fresh)}개(하루 별 많은 차례로 {MAX_CANDIDATES}개까지 봄)",
                 f"- Claude에 물을 것 {len(items)}개 · 새 계정이라 거름 {len(rejected)}개",
             ]
         )
     )
     return 0
+
+
+def heat(r: dict) -> int:
+    """차례 값 — Trending은 오늘 별, 새 도구는 하루 평균 별."""
+    return int(r.get("heat") if r.get("heat") is not None else (r.get("stars_today") or 0))
 
 
 def cmd_summarize(args: argparse.Namespace) -> int:
@@ -136,7 +148,7 @@ def cmd_summarize(args: argparse.Namespace) -> int:
     except SummarizeError as e:
         write_summary(f"## 요약\n\n요약 실패: {e}")
         return 1
-    ok = sorted((r for r in results if r["category"] == OK), key=lambda r: -r["stars_today"])
+    ok = sorted((r for r in results if r["category"] == OK), key=heat, reverse=True)
     picks = ok[:MAX_PICKS]
     # Claude가 거른 것은 기록한다(다시 묻지 않게). 부르기 실패 · 상한 밖 ok는 기록하지 않아 다음에 다시 후보
     rejected = [r for r in results if r["category"] not in (OK, ERROR)]
@@ -212,7 +224,7 @@ def cmd_send(args: argparse.Namespace) -> int:
     if scheduled:
         how = "10:00 예약"
     elif bot is None:
-        how = f"바로 올림({slack.BOT_TOKEN_ENV} 봇 토큰이 없어 예약하지 않음)"
+        how = f"바로 올림({slack.BOT_TOKEN_ENV} 봇 토큰이 없어 웹훅으로)"
     else:
         how = "바로 올림(10시가 다 됐거나 지남)"
 
@@ -239,6 +251,8 @@ def cmd_send(args: argparse.Namespace) -> int:
         if scheduled:
             token, channel = bot
             slack.schedule(token, channel, int(post_at.timestamp()), message, blocks)
+        elif bot is not None:
+            slack.post_bot(*bot, message, blocks)  # 봇 글이라 잘못 올라가도 지울 수 있다
         else:
             slack.post(url, message, blocks)
     except slack.SlackUnknown as e:

@@ -162,6 +162,20 @@ def test_readme_cannot_close_the_wrapper():
     assert text.count("</readme>") == 1 and text.endswith("</readme>")
 
 
+def test_new_tool_stars_line():
+    text = sm.user_content({**ITEM, "source": "new", "stars_today": None, "stars_total": 2732, "age_days": 6})
+    assert "별: 2,732개(생긴 지 6일)" in text and "오늘 받은 별" not in text
+    assert "오늘 받은 별: 321" in sm.user_content(ITEM)
+
+
+def test_prompt_focuses_on_tools_and_narrows_hacking():
+    prompt = sm.system_prompt()
+    assert "off_topic" in sm.CATEGORIES and "- off_topic:" in prompt
+    assert "MCP 서버" in prompt and "스킬" in prompt  # 에이전트에 붙여 쓰는 도구가 ok의 중심
+    assert "리버스 엔지니어링" in prompt and "분석 · 방어 · 디버깅용은 ok" in prompt  # rea 같은 도구는 걸리지 않게
+    assert "community fork" in prompt
+
+
 def test_empty_readme_and_description():
     text = sm.user_content({**ITEM, "readme": "", "description": ""})
     assert "(README 없음)" in text and "설명: (없음)" in text

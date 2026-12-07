@@ -37,6 +37,7 @@ AUTH_KEYS = ("ANTHROPIC_API_KEY", "CLAUDE_CODE_OAUTH_TOKEN")
 OK = "ok"
 CATEGORIES = [
     OK,
+    "off_topic",
     "adult",
     "gambling",
     "piracy",
@@ -79,6 +80,12 @@ def system_prompt() -> str:
     return PROMPT_FILE.read_text(encoding="utf-8").strip()
 
 
+def stars_line(item: dict) -> str:
+    if item.get("source") == "new":
+        return f"별: {item.get('stars_total') or 0:,}개(생긴 지 {item.get('age_days', 1)}일)"
+    return f"오늘 받은 별: {item.get('stars_today') or 0:,}"
+
+
 def user_content(item: dict) -> str:
     readme = (item.get("readme") or "").replace("</readme", "</ readme")  # 감싼 틀을 닫지 못하게
     return "\n".join(
@@ -86,7 +93,7 @@ def user_content(item: dict) -> str:
             f"저장소: {item['name']}",
             f"설명: {item.get('description') or '(없음)'}",
             f"주 언어: {item.get('language') or '(모름)'}",
-            f"오늘 받은 별: {item.get('stars_today', 0):,}",
+            stars_line(item),
             "<readme>",
             readme or "(README 없음)",
             "</readme>",

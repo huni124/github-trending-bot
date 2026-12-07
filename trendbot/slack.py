@@ -1,4 +1,7 @@
-"""슬랙으로 보내기 — 수신 웹훅(바로 올림)과 봇 토큰의 `chat.scheduleMessage`(10:00 예약).
+"""슬랙으로 보내기 — 봇 토큰의 `chat.scheduleMessage`(10:00 예약) · `chat.postMessage`(바로 올림), 수신 웹훅.
+
+봇으로 올린 글은 나중에 봇 토큰(`chat.delete`)으로 지울 수 있다. 웹훅으로 올린 글은 봇도 못 지운다
+(`cant_delete_message`, 2026-12-07 겪음) — 웹훅은 봇 토큰이 없을 때와 실패 알림에만 쓴다.
 
 오류 글에 웹훅 주소 · 봇 토큰이 들어가지 않게, 요청 오류는 주소 없는 글로 바꿔 `raise … from None`으로 올린다
 (원래 예외 사슬을 끊는다 — GitHub은 비밀 값과 글자가 똑같을 때만 가린다).
@@ -17,6 +20,7 @@ WEBHOOK_ENV = "SLACK_WEBHOOK_URL"
 BOT_TOKEN_ENV = "SLACK_BOT_TOKEN"  # 슬랙 앱 Bot User OAuth Token(chat:write)
 CHANNEL_ENV = "SLACK_CHANNEL_ID"  # 게시 채널 ID(C… · 비공개는 C… 또는 G…)
 SCHEDULE_URL = "https://slack.com/api/chat.scheduleMessage"
+POST_MESSAGE_URL = "https://slack.com/api/chat.postMessage"
 TIMEOUT = (10, 20)  # (연결, 응답) 초
 _TOKEN_RE = re.compile(r"xoxb-\S+")
 _CHANNEL_RE = re.compile(r"[CG][A-Z0-9]{6,}")
@@ -104,11 +108,21 @@ def schedule(token: str, channel: str, post_at: int, text: str, blocks: list[dic
     응답을 읽을 수 없으면 걸렸는지 모름(SlackUnknown).
     """
     payload = {"channel": channel, "post_at": post_at, **_payload(text, blocks)}
-    resp = _request("예약", SCHEDULE_URL, payload, {"Authorization": f"Bearer {token}"})
+    _web_api("예약", SCHEDULE_URL, token, payload)
+
+
+def post_bot(token: str, channel: str, text: str, blocks: list[dict] | None = None) -> None:
+    """봇으로 바로 올린다(`chat.postMessage`) — 잘못 올라가면 봇 토큰으로 지울 수 있다."""
+    _web_api("게시", POST_MESSAGE_URL, token, {"channel": channel, **_payload(text, blocks)})
+
+
+def _web_api(what: str, url: str, token: str, payload: dict) -> None:
+    """웹 API는 거절도 HTTP 200 + `{"ok": false, "error": …}` — 거절은 SlackError, 응답을 못 읽으면 SlackUnknown."""
+    resp = _request(what, url, payload, {"Authorization": f"Bearer {token}"})
     try:
         body = json.loads(resp.text or "")
     except ValueError:
-        raise SlackUnknown("슬랙 예약 결과 모름: 응답을 읽지 못함") from None
+        raise SlackUnknown(f"슬랙 {what} 결과 모름: 응답을 읽지 못함") from None
     if not isinstance(body, dict) or body.get("ok") is not True:
         error = re.sub(r"[^a-z_]", "", str(body.get("error", "") if isinstance(body, dict) else "")[:40])
-        raise SlackError("슬랙 예약 실패" + (f": {error}" if error else ""))
+        raise SlackError(f"슬랙 {what} 실패" + (f": {error}" if error else ""))

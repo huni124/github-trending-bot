@@ -20,12 +20,17 @@ def test_title_has_korean_date():
 
 def test_item_text_escapes_summary_and_builds_link():
     text = render.item_text(1, PICK)
-    assert text.splitlines()[0] == "1. *<https://github.com/o/r|o/r>* ⭐ +1,234 · Python"
+    assert text.splitlines()[0] == "1. *<https://github.com/o/r|o/r>* ⭐ 오늘 +1,234 · Python"
     assert "&lt;script&gt; &amp; 링크" in text and "<script>" not in text
 
 
 def test_item_without_language():
-    assert render.item_text(2, DIGEST["picks"][1]).splitlines()[0] == "2. *<https://github.com/a/b|a/b>* ⭐ +9"
+    assert render.item_text(2, DIGEST["picks"][1]).splitlines()[0] == "2. *<https://github.com/a/b|a/b>* ⭐ 오늘 +9"
+
+
+def test_new_tool_shows_total_stars_and_age():
+    pick = {**PICK, "source": "new", "stars_today": None, "stars_total": 2732, "age_days": 6, "language": "Go"}
+    assert render.item_text(3, pick).splitlines()[0] == "3. *<https://github.com/o/r|o/r>* ⭐ 2,732 · 생긴 지 6일 · Go"
 
 
 def test_blocks_header_items_dividers_footer():

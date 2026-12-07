@@ -26,6 +26,80 @@ class Session:
         return self.result
 
 
+NOW = dt.datetime(2026, 12, 7, 9, 0, tzinfo=dt.UTC)
+
+
+def hit(name, stars, created, **kw):
+    return {
+        "full_name": name,
+        "description": "에이전트 도구",
+        "language": "TypeScript",
+        "stargazers_count": stars,
+        "created_at": created,
+        "fork": False,
+        **kw,
+    }
+
+
+class SearchSession:
+    def __init__(self, replies):
+        self.replies, self.calls = list(replies), []
+
+    def get(self, url, params=None, headers=None, timeout=None):
+        self.calls.append((url, params))
+        r = self.replies.pop(0) if self.replies else Resp(200, data={"items": []})
+        if isinstance(r, Exception):
+            raise r
+        return r
+
+
+def test_search_new_builds_repos_and_dedupes():
+    first = Resp(
+        200,
+        data={
+            "items": [
+                hit("o/mcp", 2800, "2026-12-03T09:00:00Z"),
+                hit("o/forked", 900, "2026-12-05T00:00:00Z", fork=True),
+            ]
+        },
+    )
+    second = Resp(
+        200,
+        data={"items": [hit("o/mcp", 2800, "2026-12-03T09:00:00Z"), hit("bad name/x", 500, "2026-12-05T00:00:00Z")]},
+    )
+    s = SearchSession([first, second])
+    repos, failed = github.search_new(NOW, s)
+    assert failed == 0 and len(s.calls) == len(github.SEARCH_QUERIES)
+    assert repos == [
+        {
+            "name": "o/mcp",
+            "url": "https://github.com/o/mcp",
+            "description": "에이전트 도구",
+            "language": "TypeScript",
+            "stars_today": None,
+            "stars_total": 2800,
+            "age_days": 4,
+            "source": "new",
+            "heat": 700,
+        }
+    ]
+    url, params = s.calls[0]
+    assert url == "https://api.github.com/search/repositories"
+    assert params["q"] == "topic:mcp-server created:>=2026-11-30 stars:>=100" and params["sort"] == "stars"
+
+
+def test_search_new_survives_failures():
+    s = SearchSession([requests.Timeout(), Resp(403), Resp(200, data={"oops": 1})])
+    repos, failed = github.search_new(NOW, s)
+    assert repos == [] and failed == 3
+
+
+def test_search_new_age_is_at_least_one_day():
+    s = SearchSession([Resp(200, data={"items": [hit("o/fresh", 300, "2026-12-07T08:00:00Z")]})])
+    (repo,), _ = github.search_new(NOW, s)
+    assert repo["age_days"] == 1 and repo["heat"] == 300
+
+
 def test_owner_created(monkeypatch):
     monkeypatch.setenv("GITHUB_TOKEN", "ghs_test")
     s = Session(Resp(200, data={"created_at": "2026-11-30T01:02:03Z"}))

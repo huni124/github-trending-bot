@@ -22,7 +22,11 @@ def title(today: str) -> str:
 
 
 def item_text(n: int, pick: dict) -> str:
-    head = f"{n}. *<{pick['url']}|{pick['name']}>* ⭐ +{pick['stars_today']:,}"
+    if pick.get("source") == "new":
+        stars = f"⭐ {pick['stars_total']:,} · 생긴 지 {pick['age_days']}일"
+    else:
+        stars = f"⭐ 오늘 +{pick['stars_today']:,}"
+    head = f"{n}. *<{pick['url']}|{pick['name']}>* {stars}"
     if pick.get("language"):
         head += f" · {esc(pick['language'])}"
     return f"{head}\n{esc(pick['summary'])}"
