@@ -107,9 +107,9 @@ class World:
         self.readmes.append(name)
         return f"# {name}"
 
-    def _summarize_all(self, items, client=None):
+    def _summarize_all(self, items, **_kw):
         self.summarize_calls.append(items)
-        usage = summarize.Usage(input_tokens=5000, output_tokens=600, calls=len(items))
+        usage = summarize.Usage(calls=len(items), seconds=30.0, cost=0.3)
         results = []
         for it in items:
             cat = self.verdicts.get(it["name"], "ok")
@@ -242,12 +242,12 @@ def test_summarize_skip_day(w):
 
 
 def test_summarize_error_exits_1(w, monkeypatch, capsys):
-    def boom(items, client=None):
-        raise summarize.SummarizeError("ANTHROPIC_API_KEY가 없습니다")
+    def boom(items, **_kw):
+        raise summarize.SummarizeError("claude 명령을 찾을 수 없습니다")
 
     monkeypatch.setattr(summarize, "summarize_all", boom)
     assert w.run("prepare") == 0 and w.run("summarize") == 1
-    assert "ANTHROPIC_API_KEY" in capsys.readouterr().out and w.digest() is None
+    assert "claude 명령" in capsys.readouterr().out and w.digest() is None
 
 
 def test_summarize_without_prepare_fails(w):

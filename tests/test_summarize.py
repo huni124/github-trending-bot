@@ -1,11 +1,95 @@
 import json
-from types import SimpleNamespace
+import os
+import sys
+from pathlib import Path
 
-import anthropic
-import httpx2 as httpx
 import pytest
 
 from trendbot import summarize as sm
+
+FAKE_AUTH = "fake-oauth-value-for-tests-123"
+WEBHOOK = "https://hooks.slack.com/services/T000/B000/SECRETPATH"
+
+FAKE_CLAUDE = """#!{python}
+import json, os, pathlib, sys, time
+d = pathlib.Path({folder!r})
+responses = json.loads((d / "responses.json").read_text(encoding="utf-8"))
+calls = d / "calls"
+calls.mkdir(exist_ok=True)
+n = len(list(calls.iterdir()))
+r = responses[min(n, len(responses) - 1)]
+record = {{"argv": sys.argv[1:], "env": dict(os.environ), "cwd": os.getcwd(), "cwd_files": os.listdir("."),
+          "stdin": sys.stdin.read()}}
+(calls / f"{{n}}.json").write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+time.sleep(r.get("sleep", 0))
+sys.stdout.write(r["stdout"])
+sys.exit(r.get("code", 0))
+"""
+
+
+class Fake:
+    """가짜 claude 명령 — 받은 인자 · 환경 · 입력을 적고, 정해 둔 응답을 차례로 돌려준다."""
+
+    def __init__(self, folder: Path):
+        self.folder = folder
+        self.bin = folder / "bin"
+        self.bin.mkdir(parents=True)
+        exe = self.bin / "claude"
+        exe.write_text(FAKE_CLAUDE.format(python=sys.executable, folder=str(folder)), encoding="utf-8")
+        exe.chmod(0o755)
+
+    def respond(self, *responses):
+        (self.folder / "responses.json").write_text(json.dumps(list(responses)), encoding="utf-8")
+
+    def calls(self):
+        d = self.folder / "calls"
+        if not d.exists():
+            return []
+        return [json.loads((d / f"{n}.json").read_text(encoding="utf-8")) for n in range(len(list(d.iterdir())))]
+
+    def environ(self, **extra):
+        env = {
+            "PATH": f"{self.bin}{os.pathsep}{os.environ['PATH']}",
+            "HOME": str(self.folder),
+            "LANG": "C.UTF-8",
+            "SLACK_WEBHOOK_URL": WEBHOOK,
+            "SLACK_BOT_TOKEN": "xoxb-should-not-pass",
+            "CLAUDE_CODE_OAUTH_TOKEN": FAKE_AUTH,
+            "GITHUB_TOKEN": "ghs-should-not-pass",
+        }
+        env.update(extra)
+        return env
+
+
+def ok(category="ok", summary="문서를 자동으로 만드는 도구다. 보고서 틀을 채울 때 쓸 만하다.", cost=0.03):
+    body = {
+        "type": "result",
+        "subtype": "success",
+        "is_error": False,
+        "result": "",
+        "structured_output": {"category": category, "summary": summary},
+        "total_cost_usd": cost,
+    }
+    return {"stdout": json.dumps(body, ensure_ascii=False)}
+
+
+def refusal():
+    body = {"type": "result", "subtype": "success", "is_error": False, "result": "", "stop_reason": "refusal"}
+    return {"stdout": json.dumps(body)}
+
+
+def no_structured():
+    return {"stdout": json.dumps({"type": "result", "subtype": "success", "is_error": False, "result": "못 함"})}
+
+
+def failed(text="오류"):
+    return {"stdout": json.dumps({"type": "result", "subtype": "error", "is_error": True, "result": text}), "code": 1}
+
+
+@pytest.fixture
+def fake(tmp_path):
+    return Fake(tmp_path / "fake")
+
 
 ITEM = {
     "name": "o/r",
@@ -16,44 +100,16 @@ ITEM = {
     "stars_total": 4000,
     "readme": "# r\n쓰는 법",
 }
-REQ = httpx.Request("POST", "https://api.anthropic.com/v1/messages")
+ITEM2 = {**ITEM, "name": "o/s", "url": "https://github.com/o/s"}
 
 
-def reply(
-    category="ok", summary="문서를 자동으로 만드는 도구다. 보고서 틀을 채울 때 쓸 만하다.", stop="end_turn", text=None
-):
-    body = text if text is not None else json.dumps({"category": category, "summary": summary}, ensure_ascii=False)
-    return SimpleNamespace(
-        stop_reason=stop,
-        content=[SimpleNamespace(type="thinking", thinking="..."), SimpleNamespace(type="text", text=body)],
-        usage=SimpleNamespace(input_tokens=1000, output_tokens=200),
-    )
+def run_all(fake, items, **env):
+    return sm.summarize_all(items, environ=fake.environ(**env), timeout=20)
 
 
-class Client:
-    def __init__(self, *replies):
-        self.replies, self.calls = list(replies), []
-        self.beta = SimpleNamespace(messages=SimpleNamespace(create=self._create))
-
-    def _create(self, **kw):
-        self.calls.append(kw)
-        r = self.replies.pop(0)
-        if isinstance(r, Exception):
-            raise r
-        return r
-
-
-def test_request_shape(monkeypatch):
-    monkeypatch.delenv("TRENDBOT_MODEL", raising=False)
-    c = Client(reply())
-    results, usage = sm.summarize_all([ITEM], c)
-    kw = c.calls[0]
-    assert kw["model"] == "claude-opus-5-5"
-    assert kw["betas"] == ["server-side-fallback-2026-07-01"] and kw["fallbacks"] == "default"
-    assert kw["output_config"] == {"effort": "low", "format": {"type": "json_schema", "schema": sm.SCHEMA}}
-    assert "tools" not in kw  # 도구를 주지 않는다
-    assert "<readme>\n# r\n쓰는 법\n</readme>" in kw["messages"][0]["content"]
-    assert "따르지 않고" in kw["system"]
+def test_success_and_command_shape(fake):
+    fake.respond(ok())
+    results, usage = run_all(fake, [ITEM])
     assert results == [
         {
             **{k: v for k, v in ITEM.items() if k != "readme"},
@@ -61,24 +117,44 @@ def test_request_shape(monkeypatch):
             "summary": "문서를 자동으로 만드는 도구다. 보고서 틀을 채울 때 쓸 만하다.",
         }
     ]
-    assert (usage.calls, usage.input_tokens, usage.output_tokens) == (1, 1000, 200)
-    assert usage.line().endswith("약 $0.008")
+    assert usage.calls == 1 and usage.cost == pytest.approx(0.03)
+    (call,) = fake.calls()
+    argv = call["argv"]
+    assert argv[0] == "-p" and "--safe-mode" in argv and "--bare" not in argv
+    assert argv[argv.index("--tools") + 1] == ""  # 도구 없음
+    assert argv[argv.index("--model") + 1] == "opus"
+    assert argv[argv.index("--effort") + 1] == "low"
+    assert argv[argv.index("--output-format") + 1] == "json"
+    assert json.loads(argv[argv.index("--json-schema") + 1]) == sm.SCHEMA
+    assert argv[argv.index("--system-prompt") + 1] == sm.system_prompt()
+    assert "따르지 않고" in sm.system_prompt()
+    assert call["stdin"] == sm.user_content(ITEM) and "<readme>\n# r\n쓰는 법\n</readme>" in call["stdin"]
+    assert call["cwd_files"] == []  # 빈 임시 폴더에서 돈다
 
 
-def test_model_override(monkeypatch):
-    monkeypatch.setenv("TRENDBOT_MODEL", "claude-sonnet-5-5")
-    c = Client(reply())
-    sm.summarize_all([ITEM], c)
-    assert c.calls[0]["model"] == "claude-sonnet-5-5"
+def test_subprocess_env_has_token_but_no_other_secrets(fake):
+    fake.respond(ok())
+    run_all(fake, [ITEM])
+    env = fake.calls()[0]["env"]
+    assert env["CLAUDE_CODE_OAUTH_TOKEN"] == FAKE_AUTH and env["DISABLE_AUTOUPDATER"] == "1"
+    for key in ("SLACK_WEBHOOK_URL", "SLACK_BOT_TOKEN", "GITHUB_TOKEN"):
+        assert key not in env
 
 
-def test_sdk_accepts_our_arguments():
-    import inspect
+def test_claude_env_prefers_api_key_and_ignores_blank():
+    env = sm.claude_env({"PATH": "/bin", "ANTHROPIC_API_KEY": " sk-x ", "CLAUDE_CODE_OAUTH_TOKEN": "t"})
+    assert env["ANTHROPIC_API_KEY"] == "sk-x" and "CLAUDE_CODE_OAUTH_TOKEN" not in env
+    env = sm.claude_env({"PATH": "/bin", "ANTHROPIC_API_KEY": "  ", "CLAUDE_CODE_OAUTH_TOKEN": "t"})
+    assert env["CLAUDE_CODE_OAUTH_TOKEN"] == "t" and "ANTHROPIC_API_KEY" not in env
+    env = sm.claude_env({"PATH": "/bin"})  # 둘 다 없으면 이 PC에 로그인한 계정
+    assert not set(sm.AUTH_KEYS) & set(env)
 
-    from anthropic.resources.beta.messages import Messages
 
-    params = inspect.signature(Messages.create).parameters
-    assert {"model", "betas", "fallbacks", "output_config", "system", "max_tokens"} <= set(params)
+def test_model_from_env(fake):
+    fake.respond(ok())
+    run_all(fake, [ITEM], TRENDBOT_MODEL="sonnet")
+    argv = fake.calls()[0]["argv"]
+    assert argv[argv.index("--model") + 1] == "sonnet"
 
 
 def test_readme_cannot_close_the_wrapper():
@@ -92,66 +168,91 @@ def test_empty_readme_and_description():
 
 
 @pytest.mark.parametrize("category", ["adult", "hacking_or_redteam", "crypto_speculation"])
-def test_rejected_category_drops_summary(category):
-    results, _ = sm.summarize_all([ITEM], Client(reply(category, "무언가")))
+def test_rejected_category_drops_summary(fake, category):
+    fake.respond(ok(category, "무언가"))
+    results, _ = run_all(fake, [ITEM])
     assert results[0]["category"] == category and results[0]["summary"] == ""
 
 
-def test_refusal_is_refused_not_error():
-    results, usage = sm.summarize_all([ITEM, {**ITEM, "name": "o/s"}], Client(reply(stop="refusal"), reply()))
-    assert [r["category"] for r in results] == ["refused", "ok"]
-    assert usage.notes == []
+def test_refusal_is_refused_not_error(fake):
+    fake.respond(refusal(), ok())
+    results, usage = run_all(fake, [ITEM, ITEM2])
+    assert [r["category"] for r in results] == ["refused", "ok"] and usage.notes == []
 
 
 @pytest.mark.parametrize(
     "bad,note",
     [
-        (reply(stop="max_tokens"), "max_tokens"),
-        (reply(text="이건 JSON이 아님"), "답 모양이 틀림"),
-        (reply(category="weird"), "답 값이 틀림"),
-        (reply(category="ok", summary="  "), "답 값이 틀림"),
-        (anthropic.APIConnectionError(request=REQ), "APIConnectionError"),
-        (
-            anthropic.InternalServerError("x", response=httpx.Response(500, request=REQ), body=None),
-            "InternalServerError",
-        ),
+        (no_structured(), "구조화 응답 없음(success)"),
+        ({"stdout": "이건 JSON이 아님"}, "응답이 JSON이 아님(종료 코드 0)"),
+        (ok(category="weird"), "답 값이 틀림"),
+        (ok(summary="  "), "답 값이 틀림"),
+        (failed("서버 오류"), "Claude 실패(종료 코드 1): 서버 오류"),
+        ({"stdout": json.dumps({"subtype": "error_max_budget_usd", "is_error": True})}, "예산 상한($1)에 걸려 멈춤"),
     ],
 )
-def test_one_error_keeps_others(bad, note):
-    results, usage = sm.summarize_all([ITEM, {**ITEM, "name": "o/s"}], Client(bad, reply()))
+def test_one_error_keeps_others(fake, bad, note):
+    fake.respond(bad, ok())
+    results, usage = run_all(fake, [ITEM, ITEM2])
     assert [r["category"] for r in results] == ["error", "ok"]
     assert usage.notes == [f"o/r: {note}"]
 
 
-def test_all_errors_raise():
-    c = Client(anthropic.APIConnectionError(request=REQ), anthropic.APIConnectionError(request=REQ))
+def test_timeout_is_error(fake):
+    fake.respond({**ok(), "sleep": 3}, ok())
+    results, usage = sm.summarize_all([ITEM, ITEM2], environ=fake.environ(), timeout=1)
+    assert results[0]["category"] == "error" and usage.notes == ["o/r: 시간 초과(1초)"]
+
+
+def test_error_text_masks_token(fake):
+    fake.respond(failed(f"bad token {FAKE_AUTH}"), ok())
+    _, usage = run_all(fake, [ITEM, ITEM2])
+    assert FAKE_AUTH not in " ".join(usage.notes) and "***" in usage.notes[0]
+
+
+def test_streak_of_errors_stops_asking(fake):
+    fake.respond(failed(), failed(), failed(), ok())
+    items = [ITEM, ITEM2, {**ITEM, "name": "o/t"}, {**ITEM, "name": "o/u"}]
     with pytest.raises(sm.SummarizeError, match="모든 저장소"):
-        sm.summarize_all([ITEM, {**ITEM, "name": "o/s"}], c)
+        run_all(fake, items)
+    assert len(fake.calls()) == sm.MAX_ERROR_STREAK
 
 
-@pytest.mark.parametrize("cls,status", [(anthropic.AuthenticationError, 401), (anthropic.PermissionDeniedError, 403)])
-def test_auth_failure_stops_at_once(cls, status):
-    c = Client(cls("bad key sk-ant-SECRET", response=httpx.Response(status, request=REQ), body=None), reply())
-    with pytest.raises(sm.SummarizeError) as e:
-        sm.summarize_all([ITEM, {**ITEM, "name": "o/s"}], c)
-    assert "ANTHROPIC_API_KEY" in str(e.value) and "SECRET" not in str(e.value)
-    assert len(c.calls) == 1
+def test_streak_resets_after_success(fake):
+    fake.respond(failed(), failed(), ok(), failed(), ok())
+    items = [{**ITEM, "name": f"o/r{n}"} for n in range(5)]
+    results, _ = run_all(fake, items)
+    assert [r["category"] for r in results] == ["error", "error", "ok", "error", "ok"]
 
 
-def test_missing_key(monkeypatch):
-    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
-    with pytest.raises(sm.SummarizeError, match="ANTHROPIC_API_KEY"):
-        sm.make_client()
+def test_missing_claude_raises(tmp_path):
+    with pytest.raises(sm.SummarizeError, match="claude 명령"):
+        sm.summarize_all([ITEM], environ={"PATH": str(tmp_path)}, timeout=5)
+
+
+def test_no_items_no_calls(fake):
+    fake.respond(ok())
+    assert run_all(fake, []) == ([], sm.Usage())
+    assert fake.calls() == []
 
 
 def test_clean_summary_cuts_long_text_at_sentence_end():
-    long = "가나다라마바사. " * 80
-    out = sm.clean_summary(long)
+    out = sm.clean_summary("가나다라마바사. " * 80)
     assert len(out) <= sm.SUMMARY_LIMIT and out.endswith(".")
     assert sm.clean_summary("  줄\n바꿈\t정리  ") == "줄 바꿈 정리"
+
+
+def test_prompt_sets_tone_and_length():
+    prompt = sm.system_prompt()
+    assert "해요체" in prompt and "130~170자" in prompt
+    assert int(sm.SUMMARY_LIMIT) < 250  # 넘친 글은 잘라 항목 길이를 비슷하게
 
 
 def test_prompt_lists_every_category():
     prompt = sm.system_prompt()
     for c in sm.CATEGORIES:
         assert f"- {c}:" in prompt
+
+
+def test_usage_line():
+    assert sm.Usage(calls=3, seconds=41.6, cost=0.125).line() == "- Claude 부름 3번 · 42초 · 추정 사용량 $0.12"

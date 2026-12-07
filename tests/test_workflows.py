@@ -7,6 +7,7 @@ import pytest
 import yaml
 
 WF = Path(__file__).resolve().parent.parent / ".github" / "workflows"
+CLAUDE_KEYS = {"CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_API_KEY"}
 
 
 def load(name):
@@ -54,14 +55,28 @@ def test_post_modes_and_limits():
 
 def test_post_step_order():
     names = [s.get("name") for s in steps(POST) if s.get("name")]
-    assert names == ["다시 보내기", "고르기 준비", "요약", "보내기", "실패 알림"]
+    assert names == [
+        "다시 보내기",
+        "고르기 준비",
+        "Node 준비",
+        "Claude Code 설치(판 고정)",
+        "요약",
+        "보내기",
+        "실패 알림",
+    ]
 
 
-def test_claude_key_only_in_summarize_step():
+def test_claude_keys_only_in_summarize_step():
     for s in steps(POST):
-        has = "ANTHROPIC_API_KEY" in secret_keys(s)
-        assert has == (s.get("name") == "요약"), s.get("name")
-    assert set(step(POST, "요약")["env"]) == {"ANTHROPIC_API_KEY", "TRENDBOT_MODEL"}
+        keys = secret_keys(s) & CLAUDE_KEYS
+        assert keys == (CLAUDE_KEYS if s.get("name") == "요약" else set()), s.get("name")
+    assert set(step(POST, "요약")["env"]) == CLAUDE_KEYS | {"TRENDBOT_MODEL"}
+
+
+def test_claude_code_pinned_and_no_bare():
+    assert step(POST, "Claude Code 설치(판 고정)")["run"] == "npm install -g @anthropic-ai/claude-code@2.1.337"
+    for f in WF.glob("*.yml"):
+        assert "--bare" not in f.read_text(encoding="utf-8")
 
 
 def test_github_token_only_in_prepare():
@@ -96,7 +111,7 @@ def test_no_workflow_or_job_level_secrets():
             assert "secrets." not in s.get("run", ""), s.get("name")
 
 
-@pytest.mark.parametrize("name", ["요약", "보내기"])
+@pytest.mark.parametrize("name", ["Node 준비", "Claude Code 설치(판 고정)", "요약", "보내기"])
 def test_skip_day_skips_claude_and_send(name):
     cond = step(POST, name)["if"]
     assert "hashFiles('work/skip') == ''" in cond and "env.MODE != 'resend'" in cond

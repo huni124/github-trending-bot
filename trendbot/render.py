@@ -34,8 +34,11 @@ def render(digest: dict) -> str:
 
 
 def to_blocks(digest: dict) -> list[dict]:
+    """제목 · 항목(사이마다 구분선) · 끝 안내. 10개면 21칸(슬랙 상한 50)."""
     blocks: list[dict] = [{"type": "section", "text": {"type": "mrkdwn", "text": f"*{title(digest['today'])}*"}}]
     for n, p in enumerate(digest["picks"], 1):
+        if n > 1:
+            blocks.append({"type": "divider"})
         blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": item_text(n, p)}})
     blocks.append({"type": "context", "elements": [{"type": "mrkdwn", "text": FOOTER}]})
     return blocks

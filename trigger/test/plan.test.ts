@@ -205,7 +205,8 @@ describe('alertText — 10:15 알림 글', () => {
 
 describe('expiryText — 열쇠 기한 알림', () => {
   const soon = (n: number, d = '2027-12-03') =>
-    `워커용 GitHub 열쇠가 ${d}에 끝납니다(${n}일 남음). README «바깥 예약 — 열쇠 바꾸기» 차례대로 바꿔 주세요`;
+    `워커용 GitHub 열쇠가 ${d}에 끝납니다(${n}일 남음). README «바깥 예약 — 열쇠 바꾸기» 차례대로 바꿔 주세요. ` +
+    'README «토큰 만료»의 Claude 토큰 만료일도 함께 확인해 주세요';
   const over = (d = '2027-12-03') =>
     `워커용 GitHub 열쇠가 ${d}에 끝났습니다 — 지금은 게시를 시키지 못합니다. README «바깥 예약 — 열쇠 바꾸기» 차례대로 바꿔 주세요`;
 
