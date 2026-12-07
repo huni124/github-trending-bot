@@ -1,26 +1,19 @@
 {
-  "pending": {
-    "date": "2026-12-07",
-    "state_after": {
-      "pending": null,
-      "posted_dates": [
-        "2026-12-07"
-      ],
-      "seen": {
-        "ArnasDon/wacrm": "2026-12-07",
-        "BitterSecurity/Decepticon": "2026-12-07",
-        "ChromeDevTools/chrome-devtools-mcp": "2026-12-07",
-        "Infisical/infisical": "2026-12-07",
-        "Niko1221/Strata": "2026-12-07",
-        "RinDig/icm-architect": "2026-12-07",
-        "andrewyng/openworker": "2026-12-07",
-        "jesdga95/basalt": "2026-12-07",
-        "jundot/omlx": "2026-12-07",
-        "thesysdev/openui": "2026-12-07",
-        "unslothai/unsloth": "2026-12-07"
-      }
-    }
-  },
-  "posted_dates": [],
-  "seen": {}
+  "pending": null,
+  "posted_dates": [
+    "2026-12-07"
+  ],
+  "seen": {
+    "ArnasDon/wacrm": "2026-12-07",
+    "BitterSecurity/Decepticon": "2026-12-07",
+    "ChromeDevTools/chrome-devtools-mcp": "2026-12-07",
+    "Infisical/infisical": "2026-12-07",
+    "Niko1221/Strata": "2026-12-07",
+    "RinDig/icm-architect": "2026-12-07",
+    "andrewyng/openworker": "2026-12-07",
+    "jesdga95/basalt": "2026-12-07",
+    "jundot/omlx": "2026-12-07",
+    "thesysdev/openui": "2026-12-07",
+    "unslothai/unsloth": "2026-12-07"
+  }
 }
