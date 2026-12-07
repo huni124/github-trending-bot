@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+work/
+.env
+
+# 바깥 예약 워커(trigger/)
+trigger/node_modules/
+trigger/.wrangler/
+trigger/.dev.vars*

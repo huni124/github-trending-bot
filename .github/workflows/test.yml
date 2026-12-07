@@ -1,0 +1,42 @@
+# 코드가 바뀔 때마다 시험 · 린트 · 바깥 예약 워커 시험 · 워크플로 검사. 데이터만 바뀐 커밋에는 돌지 않는다.
+name: 시험
+
+on:
+  push:
+    paths-ignore:
+      - "data/**"
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78  # v7.6.0
+        with:
+          version: "0.13.6"
+      - name: 시험
+        run: uv run --frozen pytest
+      - name: 린트
+        run: uv run --frozen ruff check .
+      - name: Node 준비
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: 워커 의존 설치
+        working-directory: trigger
+        run: npm ci
+      - name: 워커 시험
+        working-directory: trigger
+        run: npm test
+      - name: 워커 타입 검사
+        working-directory: trigger
+        run: npm run typecheck
+      - name: 워크플로 검사
+        run: |
+          bash <(curl -fsSL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.12/scripts/download-actionlint.bash) 1.7.12
+          ./actionlint -color

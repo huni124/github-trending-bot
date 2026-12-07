@@ -1,0 +1,91 @@
+# 평일 아침 GitHub Trending에서 새로 뜬 저장소를 슬랙에 10:00 정각에 올린다(세 봇 게시 시각 통일).
+# GitHub 예약은 쓰지 않는다 — 12시간 넘게 늦거나 빠져서. 바깥 예약 워커(trigger/)가 평일 KST 09:30에
+# post 방식으로 시키고, 안 끝났으면 09:45 · 10:00에 다시 시킨다(README «바깥 예약»).
+# 보내기는 10:00 전이면 슬랙에 10:00 예약을 걸고(봇 토큰), 10시가 다 됐거나 지났으면 웹훅으로 바로 올린다.
+# 오늘 이미 올렸거나 올리는 중이면 건너뛴다. 새로 뜬 저장소가 없으면 올리지 않는다.
+# 수동 실행 방식: preview(미리보기, 기록 안 바꿈 · Claude 요금은 듦) · post(워커와 똑같이) · resend(마지막 메시지 다시 보냄)
+name: 게시
+# 실행 이름 «게시 · post» 등 — 워커가 post 실행만 골라 «오늘 끝났나»를 본다
+run-name: 게시 · ${{ inputs.mode }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "preview(미리보기 · 기록 안 바꿈) / post(워커와 똑같이 올림) / resend(마지막 메시지 다시 보냄)"
+        type: choice
+        options:
+          - preview
+          - post
+          - resend
+        default: preview
+
+permissions:
+  contents: write
+
+# post 방식(워커 · 손으로 누른 post)은 한 묶음 — 같이 돌아 Claude를 두 번 부르지 않게. 미리보기 · 다시 보내기는 따로
+concurrency:
+  group: ${{ inputs.mode == 'post' && 'trendbot-post' || 'trendbot-post-manual' }}
+  cancel-in-progress: false
+
+env:
+  MODE: ${{ inputs.mode }}
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}  # 다시 실행 · 기다린 실행도 지금 갈래 끝을 받게(기본은 실행이 만들어질 때의 커밋)
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78  # v7.6.0
+        with:
+          version: "0.13.6"
+
+      - name: 다시 보내기
+        if: env.MODE == 'resend'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: uv run --frozen python -m trendbot resend
+
+      - name: 고르기 준비
+        if: env.MODE != 'resend'
+        env:
+          # 공개 API 읽기(계정 나이 · README) 한도를 넓히는 실행마다의 토큰 — 따로 넣을 비밀값은 없다
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$MODE" = "preview" ]; then
+            uv run --frozen python -m trendbot prepare --preview
+          else
+            uv run --frozen python -m trendbot prepare
+          fi
+
+      - name: 요약
+        if: env.MODE != 'resend' && hashFiles('work/skip') == ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TRENDBOT_MODEL: ${{ vars.TRENDBOT_MODEL }}
+        run: uv run --frozen python -m trendbot summarize
+
+      - name: 보내기
+        if: env.MODE != 'resend' && hashFiles('work/skip') == ''
+        env:
+          # 미리보기에는 웹훅 · 봇 토큰을 주지 않는다
+          SLACK_WEBHOOK_URL: ${{ env.MODE == 'post' && secrets.SLACK_WEBHOOK_URL || '' }}
+          # 10:00 예약용(chat:write). 비어 있으면 예약 없이 바로 올린다
+          SLACK_BOT_TOKEN: ${{ env.MODE == 'post' && secrets.SLACK_BOT_TOKEN || '' }}
+          SLACK_CHANNEL_ID: ${{ vars.SLACK_CHANNEL_ID }}
+        run: |
+          if [ "$MODE" = "preview" ]; then
+            uv run --frozen python -m trendbot send --preview
+          else
+            uv run --frozen python -m trendbot send
+          fi
+
+      - name: 실패 알림
+        if: (failure() || cancelled()) && env.MODE == 'post'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: uv run --frozen python -m trendbot notify-failure "$RUN_URL"

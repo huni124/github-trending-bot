@@ -1,0 +1,17 @@
+{
+  "name": "trending-trigger",
+  "private": true,
+  "type": "module",
+  "description": "GitHub 트렌딩 봇 바깥 예약 — 클라우드플레어 워커가 GitHub 게시 실행을 제때 시킨다",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.170.0"
+  }
+}

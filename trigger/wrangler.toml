@@ -1,0 +1,27 @@
+# GitHub 트렌딩 봇 바깥 예약 워커 — GitHub 예약이 늦거나 빠져서, 이 워커가 제때 GitHub 게시 실행을 시킨다.
+# 변수([vars])는 이 파일에만 둔다 — 대시보드에서 바꾸면 다음 배포(npx wrangler deploy)가 지운다.
+# 비밀값(GH_TOKEN · SLACK_WEBHOOK_URL)은 `npx wrangler secret put`으로만 넣는다(README «바깥 예약»).
+name = "trending-trigger"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+# 바깥 주소 없음 — 예약으로만 돈다
+workers_dev = false
+preview_urls = false
+
+[vars]
+GH_REPO = "huni124/github-trending-bot"
+GH_REF = "main"
+# 워커용 GitHub 열쇠가 끝나는 날(KST). 열쇠를 바꾸면 새 날짜로 고쳐 배포한다 — 14일 전부터 평일 10:15에 채널 알림
+GH_TOKEN_EXPIRES = "2027-12-07"
+
+# 크론(UTC) 한 칸 — 평일 KST 09:00~10:45에 15분마다 깨어나 src/plan.ts의 slotJobs가 할 일을 고른다
+# (09:30 · 09:45 · 10:00 게시, 10:15 알림. 무료 크론 계정당 5칸 중 한 칸)
+[triggers]
+crons = ["0,15,30,45 0-1 * * MON-FRI"]
+
+# Workers 로그(무료). 실행 추적은 명시해서 끈다 — 바깥 요청 주소(웹훅 주소는 그 자체가 비밀값)가 남지 않게
+[observability.logs]
+enabled = true
+
+[observability.traces]
+enabled = false

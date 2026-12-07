@@ -1,0 +1,31 @@
+[project]
+name = "trendbot"
+version = "0.1.0"
+description = "평일 아침 GitHub Trending에서 새로 뜬 저장소를 골라 슬랙에 소개하는 봇"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.17.0",
+    "holidays>=0.110",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "pyyaml>=6.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
