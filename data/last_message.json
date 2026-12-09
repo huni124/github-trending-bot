@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 8일(화)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 9일(수)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/wrong-nebula/sculta|wrong-nebula/sculta>* ⭐ 12,706 · 생긴 지 6일 · Rust\nAI 에이전트가 3D 모델을 만들 수 있게 해 주는 순수 Rust 헤드리스 모델링 엔진이에요. 선언형 파이프 언어로 불리언·베벨 같은 작업을 이어 붙이고, MCP 서버와 CLI, GLB·STEP·STL 내보내기, GPU 없는 미리보기 렌더링을 지원해요. 무거운 Blender 없이 에이전트에게 3D 모델링을 맡기고 싶을 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/tt-a1i/archify|tt-a1i/archify>* ⭐ 오늘 +712 · JavaScript\n아이디어나 계획, 코드베이스를 인터랙티브 HTML 다이어그램이나 한 페이지 답변으로 만들어 주는 에이전트 스킬이에요. 10가지 다이어그램 유형과 아키텍처 진단, PR 워크스루를 지원해요. Claude Code나 Codex에서 저장소 구조를 시각화해 공유할 때 쓸 만해요.",
+        "text": "1. *<https://github.com/erkamyaman/sleepytoken|erkamyaman/sleepytoken>* ⭐ 202 · 생긴 지 1일 · Rust\n남은 AI 구독 사용량으로 밤새 코딩 에이전트를 돌려 주는 CLI예요. 노트·에이전트 세션·TODO·이슈에서 아이디어를 골라 SPEC.md로 정리하고, 한 에이전트가 한도에 걸리면 다른 에이전트가 이어받아요. Claude Code·Codex에 남는 사용량을 버리지 않고 쓰고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/sai2fast/zword|sai2fast/zword>* ⭐ 372 · 생긴 지 1일 · Rust\nAI 에이전트용 리버스 엔지니어링 엔진이에요. 바이너리 전체를 타입이 붙은 C 의사코드로 디컴파일하고, MCP 서버로 함수 찾기·호출자 추적·버전 간 비교를 한 번의 호출로 처리해요. Claude Code에 붙여 바이너리나 펌웨어를 빠르게 분석하고 싶을 때 쓸 만해요.",
+        "text": "2. *<https://github.com/chengqing198-lang/paper-ai-detector|chengqing198-lang/paper-ai-detector>* ⭐ 264 · 생긴 지 2일 · Python\n영어·중국어 학술 논문이 AI로 쓰였을 가능성을 CPU만으로 오프라인에서 판정하는 탐지 도구예요. 문단 단위로 AI 의심 구간을 짚어 주고, CLI·로컬 웹 UI·MCP 서버를 함께 제공해요. 원고나 기술 문서에 AI가 쓴 글이 섞였는지 내부에서 점검할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/EL4CTEO/rust-blender-mcp|EL4CTEO/rust-blender-mcp>* ⭐ 731 · 생긴 지 5일 · Rust\nRust로 만든 Blender MCP 서버로, AI 에이전트가 모델링·재질·UV·애니메이션·렌더링을 21개 타입 도구로 다룰 수 있어요. 모든 변경은 트랜잭션으로 처리돼 실패하면 롤백되고, Python 실행은 정책에 따라 제한할 수 있어요. Claude Code로 Blender 작업을 자동화할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/ruvnet/ruflo|ruvnet/ruflo>* ⭐ 오늘 +129 · TypeScript\nClaude Code와 Codex에 붙여 쓰는 에이전트 메타 하네스예요. npx ruflo init 한 번으로 에이전트, 훅, 메모리, MCP 서버를 프로젝트에 넣어 주고, 콘솔에서는 실행 로그와 토큰 사용량을 확인할 수 있어요. 여러 에이전트가 함께 리뷰나 테스트 작성을 맡는 흐름을 만들어 보고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/jackwener/OpenCLI|jackwener/OpenCLI>* ⭐ 오늘 +124 · JavaScript\n웹사이트를 CLI 명령으로 바꾸고, 로그인된 Chrome을 AI 에이전트가 직접 조작하게 해 주는 브라우저 자동화 도구예요. 페이지 이동, 폼 입력, 클릭, 데이터 추출을 JSON 출력으로 지원하고 Claude Code용 스킬도 제공해요. 에이전트에게 웹 작업을 맡기거나 사이트 어댑터를 만들 때 쓸 만해요.",
+        "text": "4. *<https://github.com/NVlabs/nanolize|NVlabs/nanolize>* ⭐ 476 · 생긴 지 5일 · Python\nClaude Code·Codex·Gemini 같은 코딩 에이전트에 플러그인이나 MCP 서버로 붙여서 저장소를 더 작은 코드로 다시 쓰게 하는 도구예요. 남길 기능을 고르면 동작 검사를 통과하는지 확인하고, 작업은 원본을 건드리지 않고 별도 브랜치에서 진행해요. 덩치가 커진 코드베이스를 에이전트가 적은 토큰으로 다루게 하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills|sakuraoxo-clio/weiyu-vibevideo-skills>* ⭐ 300 · 생긴 지 3일 · TypeScript\nClaude Code·Codex가 토크·인터뷰 영상을 전사, 컷 편집, 자막 작업 후 세로 숏폼으로 꾸미게 하는 Remotion 기반 스킬 모음이에요. 인물 뒤 큰 글자와 원형 창 관계도 스타일을 지원해요. 숏폼 편집 자동화를 시험해 볼 때 쓸 만한데, 상업적 이용은 금지예요.",
+        "text": "5. *<https://github.com/sarwarner/dark-social-attribution|sarwarner/dark-social-attribution>* ⭐ 251 · 생긴 지 4일 · Python\nUTM으로 잡히지 않는 다크 소셜 유입을 시계열 신호로 추정하는 Claude Code 스킬이에요. 게시물 시점과 트래픽 이상치를 맞춰 반응 지연, 다크 리프트, 신뢰도 점수를 계산하고 PII가 든 입력은 거부해요. 소셜 홍보 효과를 데이터로 따져볼 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/QwinkleTee/fastsh|QwinkleTee/fastsh>* ⭐ 155 · 생긴 지 2일 · Rust\nWindows에서 AI 코딩 에이전트의 명령 실행을 상주 프로세스 하나로 처리하는 Rust 단일 exe MCP 서버예요. rg·jq·sed 같은 내장 명령, 일괄 실행, 웹 페이지 요약 기능을 지원해요. Windows에서 Claude Code나 Codex가 느리게 돌 때 쓸 만해요.",
+        "text": "6. *<https://github.com/shuo4476-ship-it/muse-active-learning|shuo4476-ship-it/muse-active-learning>* ⭐ 179 · 생긴 지 3일\nMuse 에이전트가 막히면 기억을 먼저 찾고, 없으면 GitHub에서 방법을 찾아 이유와 한계를 설명한 뒤 확인을 받고 써 보게 하는 스킬이에요. 만족한 방법은 메모리에 쌓이고 자주 쓰면 스킬 승격을 제안해요. 에이전트가 배운 걸 쌓아 가게 하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/agnogad/ohmyrust|agnogad/ohmyrust>* ⭐ 229 · 생긴 지 3일 · JavaScript\nClaude Code·Codex 같은 AI 코딩 에이전트에 붙이는 Rust 스킬이자 의존성 없는 CLI 도구 모음이에요. RUSTC_WRAPPER 충돌 진단, 엄격한 Clippy 린트 설정 생성, fmt·clippy·테스트를 한 번에 돌리는 검증 게이트를 지원해요. 에이전트로 Rust 프로젝트를 개발할 때 품질과 빌드 캐시를 관리하기에 쓸 만해요.",
+        "text": "7. *<https://github.com/computer-agent-labs/dew|computer-agent-labs/dew>* ⭐ 119 · 생긴 지 2일 · Swift\nClaude Code·Codex 같은 에이전트가 dew 명령으로 실제 탭과 로그인 상태를 그대로 쓰는 macOS 브라우저예요. 페이지 열기·클릭·입력·JS 실행·콘솔과 네트워크 확인·스크린샷을 지원하고, 사이트마다 먼저 허락을 받아요. 에이전트에게 로그인된 웹 작업을 맡길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/DrCintas/quantum-safe|DrCintas/quantum-safe>* ⭐ 228 · 생긴 지 3일 · Python\n코드베이스의 암호화를 ML-KEM·ML-DSA 같은 양자내성 암호로 옮겨 주는 Claude Code용 에이전트 스킬이에요. 표준 라이브러리만 쓰는 스캐너로 취약한 암호를 찾고, 테스트와 TLS 핸드셰이크 검사로 확인해요. 앱을 깨뜨리지 않고 PQC 전환을 점검·적용할 때 쓸 만해요.",
+        "text": "8. *<https://github.com/Eas00000n/persona-loop|Eas00000n/persona-loop>* ⭐ 154 · 생긴 지 3일 · Python\nClaude Code·Codex에 붙이는 스킬로, 실제 모델로 수백 개 응답을 만든 뒤 인설정을 못 보는 리뷰어 에이전트가 블라인드 심사해 문제 문장을 찾아 고쳐요. 사람이 직접 하는 블라인드 테스트 페이지도 지원해요. AI 캐릭터 말투가 너무 AI 같을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/sidharthrajaram/walle|sidharthrajaram/walle>* ⭐ 531 · 생긴 지 7일 · Swift\nClaude Code·Codex가 작업하면서 남긴 스냅샷, /tmp 임시 클론, 오래된 워크트리를 찾아 정리해 주는 macOS용 CLI·스킬·메뉴 막대 앱이에요. 사용 중이거나 아직 푸시하지 않은 파일은 지우지 않고, 남겨 둘 경로를 기억해요. 에이전트 때문에 디스크가 자꾸 찰 때 쓸 만해요.",
+        "text": "9. *<https://github.com/kuraneko1/gemini-desktop-commander-mcp|kuraneko1/gemini-desktop-commander-mcp>* ⭐ 186 · 생긴 지 4일 · Python\nGemini 커스텀 앱에 Desktop Commander MCP 서버를 연결해 주는 OAuth 인증 프록시예요. 파이썬 파일 하나로 인증을 대신 처리하고, Tailscale Funnel로 외부에 공개해요. Gemini에서 집 PC의 파일 조작과 터미널 실행을 쓰고 싶을 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/boracomet/go-anything|boracomet/go-anything>* ⭐ 316 · 생긴 지 7일 · Go\n기존 앱을 Go로 한 단위씩 옮기면서 원본 동작을 기록해 두고, 결과가 같은지 매 단계 검증하는 CLI예요. TS·Python·Java 등 여러 언어를 지원하고 Claude Code·Codex용 MCP 서버와 스킬도 제공해요. 느린 서비스를 Go로 조금씩 이전할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 8일(화)*\n\n1. *<https://github.com/wrong-nebula/sculta|wrong-nebula/sculta>* ⭐ 12,706 · 생긴 지 6일 · Rust\nAI 에이전트가 3D 모델을 만들 수 있게 해 주는 순수 Rust 헤드리스 모델링 엔진이에요. 선언형 파이프 언어로 불리언·베벨 같은 작업을 이어 붙이고, MCP 서버와 CLI, GLB·STEP·STL 내보내기, GPU 없는 미리보기 렌더링을 지원해요. 무거운 Blender 없이 에이전트에게 3D 모델링을 맡기고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/tt-a1i/archify|tt-a1i/archify>* ⭐ 오늘 +712 · JavaScript\n아이디어나 계획, 코드베이스를 인터랙티브 HTML 다이어그램이나 한 페이지 답변으로 만들어 주는 에이전트 스킬이에요. 10가지 다이어그램 유형과 아키텍처 진단, PR 워크스루를 지원해요. Claude Code나 Codex에서 저장소 구조를 시각화해 공유할 때 쓸 만해요.\n\n3. *<https://github.com/sai2fast/zword|sai2fast/zword>* ⭐ 372 · 생긴 지 1일 · Rust\nAI 에이전트용 리버스 엔지니어링 엔진이에요. 바이너리 전체를 타입이 붙은 C 의사코드로 디컴파일하고, MCP 서버로 함수 찾기·호출자 추적·버전 간 비교를 한 번의 호출로 처리해요. Claude Code에 붙여 바이너리나 펌웨어를 빠르게 분석하고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/EL4CTEO/rust-blender-mcp|EL4CTEO/rust-blender-mcp>* ⭐ 731 · 생긴 지 5일 · Rust\nRust로 만든 Blender MCP 서버로, AI 에이전트가 모델링·재질·UV·애니메이션·렌더링을 21개 타입 도구로 다룰 수 있어요. 모든 변경은 트랜잭션으로 처리돼 실패하면 롤백되고, Python 실행은 정책에 따라 제한할 수 있어요. Claude Code로 Blender 작업을 자동화할 때 쓸 만해요.\n\n5. *<https://github.com/jackwener/OpenCLI|jackwener/OpenCLI>* ⭐ 오늘 +124 · JavaScript\n웹사이트를 CLI 명령으로 바꾸고, 로그인된 Chrome을 AI 에이전트가 직접 조작하게 해 주는 브라우저 자동화 도구예요. 페이지 이동, 폼 입력, 클릭, 데이터 추출을 JSON 출력으로 지원하고 Claude Code용 스킬도 제공해요. 에이전트에게 웹 작업을 맡기거나 사이트 어댑터를 만들 때 쓸 만해요.\n\n6. *<https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills|sakuraoxo-clio/weiyu-vibevideo-skills>* ⭐ 300 · 생긴 지 3일 · TypeScript\nClaude Code·Codex가 토크·인터뷰 영상을 전사, 컷 편집, 자막 작업 후 세로 숏폼으로 꾸미게 하는 Remotion 기반 스킬 모음이에요. 인물 뒤 큰 글자와 원형 창 관계도 스타일을 지원해요. 숏폼 편집 자동화를 시험해 볼 때 쓸 만한데, 상업적 이용은 금지예요.\n\n7. *<https://github.com/QwinkleTee/fastsh|QwinkleTee/fastsh>* ⭐ 155 · 생긴 지 2일 · Rust\nWindows에서 AI 코딩 에이전트의 명령 실행을 상주 프로세스 하나로 처리하는 Rust 단일 exe MCP 서버예요. rg·jq·sed 같은 내장 명령, 일괄 실행, 웹 페이지 요약 기능을 지원해요. Windows에서 Claude Code나 Codex가 느리게 돌 때 쓸 만해요.\n\n8. *<https://github.com/agnogad/ohmyrust|agnogad/ohmyrust>* ⭐ 229 · 생긴 지 3일 · JavaScript\nClaude Code·Codex 같은 AI 코딩 에이전트에 붙이는 Rust 스킬이자 의존성 없는 CLI 도구 모음이에요. RUSTC_WRAPPER 충돌 진단, 엄격한 Clippy 린트 설정 생성, fmt·clippy·테스트를 한 번에 돌리는 검증 게이트를 지원해요. 에이전트로 Rust 프로젝트를 개발할 때 품질과 빌드 캐시를 관리하기에 쓸 만해요.\n\n9. *<https://github.com/DrCintas/quantum-safe|DrCintas/quantum-safe>* ⭐ 228 · 생긴 지 3일 · Python\n코드베이스의 암호화를 ML-KEM·ML-DSA 같은 양자내성 암호로 옮겨 주는 Claude Code용 에이전트 스킬이에요. 표준 라이브러리만 쓰는 스캐너로 취약한 암호를 찾고, 테스트와 TLS 핸드셰이크 검사로 확인해요. 앱을 깨뜨리지 않고 PQC 전환을 점검·적용할 때 쓸 만해요.\n\n10. *<https://github.com/sidharthrajaram/walle|sidharthrajaram/walle>* ⭐ 531 · 생긴 지 7일 · Swift\nClaude Code·Codex가 작업하면서 남긴 스냅샷, /tmp 임시 클론, 오래된 워크트리를 찾아 정리해 주는 macOS용 CLI·스킬·메뉴 막대 앱이에요. 사용 중이거나 아직 푸시하지 않은 파일은 지우지 않고, 남겨 둘 경로를 기억해요. 에이전트 때문에 디스크가 자꾸 찰 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 9일(수)*\n\n1. *<https://github.com/erkamyaman/sleepytoken|erkamyaman/sleepytoken>* ⭐ 202 · 생긴 지 1일 · Rust\n남은 AI 구독 사용량으로 밤새 코딩 에이전트를 돌려 주는 CLI예요. 노트·에이전트 세션·TODO·이슈에서 아이디어를 골라 SPEC.md로 정리하고, 한 에이전트가 한도에 걸리면 다른 에이전트가 이어받아요. Claude Code·Codex에 남는 사용량을 버리지 않고 쓰고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/chengqing198-lang/paper-ai-detector|chengqing198-lang/paper-ai-detector>* ⭐ 264 · 생긴 지 2일 · Python\n영어·중국어 학술 논문이 AI로 쓰였을 가능성을 CPU만으로 오프라인에서 판정하는 탐지 도구예요. 문단 단위로 AI 의심 구간을 짚어 주고, CLI·로컬 웹 UI·MCP 서버를 함께 제공해요. 원고나 기술 문서에 AI가 쓴 글이 섞였는지 내부에서 점검할 때 쓸 만해요.\n\n3. *<https://github.com/ruvnet/ruflo|ruvnet/ruflo>* ⭐ 오늘 +129 · TypeScript\nClaude Code와 Codex에 붙여 쓰는 에이전트 메타 하네스예요. npx ruflo init 한 번으로 에이전트, 훅, 메모리, MCP 서버를 프로젝트에 넣어 주고, 콘솔에서는 실행 로그와 토큰 사용량을 확인할 수 있어요. 여러 에이전트가 함께 리뷰나 테스트 작성을 맡는 흐름을 만들어 보고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/NVlabs/nanolize|NVlabs/nanolize>* ⭐ 476 · 생긴 지 5일 · Python\nClaude Code·Codex·Gemini 같은 코딩 에이전트에 플러그인이나 MCP 서버로 붙여서 저장소를 더 작은 코드로 다시 쓰게 하는 도구예요. 남길 기능을 고르면 동작 검사를 통과하는지 확인하고, 작업은 원본을 건드리지 않고 별도 브랜치에서 진행해요. 덩치가 커진 코드베이스를 에이전트가 적은 토큰으로 다루게 하고 싶을 때 쓸 만해요.\n\n5. *<https://github.com/sarwarner/dark-social-attribution|sarwarner/dark-social-attribution>* ⭐ 251 · 생긴 지 4일 · Python\nUTM으로 잡히지 않는 다크 소셜 유입을 시계열 신호로 추정하는 Claude Code 스킬이에요. 게시물 시점과 트래픽 이상치를 맞춰 반응 지연, 다크 리프트, 신뢰도 점수를 계산하고 PII가 든 입력은 거부해요. 소셜 홍보 효과를 데이터로 따져볼 때 쓸 만해요.\n\n6. *<https://github.com/shuo4476-ship-it/muse-active-learning|shuo4476-ship-it/muse-active-learning>* ⭐ 179 · 생긴 지 3일\nMuse 에이전트가 막히면 기억을 먼저 찾고, 없으면 GitHub에서 방법을 찾아 이유와 한계를 설명한 뒤 확인을 받고 써 보게 하는 스킬이에요. 만족한 방법은 메모리에 쌓이고 자주 쓰면 스킬 승격을 제안해요. 에이전트가 배운 걸 쌓아 가게 하고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/computer-agent-labs/dew|computer-agent-labs/dew>* ⭐ 119 · 생긴 지 2일 · Swift\nClaude Code·Codex 같은 에이전트가 dew 명령으로 실제 탭과 로그인 상태를 그대로 쓰는 macOS 브라우저예요. 페이지 열기·클릭·입력·JS 실행·콘솔과 네트워크 확인·스크린샷을 지원하고, 사이트마다 먼저 허락을 받아요. 에이전트에게 로그인된 웹 작업을 맡길 때 쓸 만해요.\n\n8. *<https://github.com/Eas00000n/persona-loop|Eas00000n/persona-loop>* ⭐ 154 · 생긴 지 3일 · Python\nClaude Code·Codex에 붙이는 스킬로, 실제 모델로 수백 개 응답을 만든 뒤 인설정을 못 보는 리뷰어 에이전트가 블라인드 심사해 문제 문장을 찾아 고쳐요. 사람이 직접 하는 블라인드 테스트 페이지도 지원해요. AI 캐릭터 말투가 너무 AI 같을 때 쓸 만해요.\n\n9. *<https://github.com/kuraneko1/gemini-desktop-commander-mcp|kuraneko1/gemini-desktop-commander-mcp>* ⭐ 186 · 생긴 지 4일 · Python\nGemini 커스텀 앱에 Desktop Commander MCP 서버를 연결해 주는 OAuth 인증 프록시예요. 파이썬 파일 하나로 인증을 대신 처리하고, Tailscale Funnel로 외부에 공개해요. Gemini에서 집 PC의 파일 조작과 터미널 실행을 쓰고 싶을 때 쓸 만해요.\n\n10. *<https://github.com/boracomet/go-anything|boracomet/go-anything>* ⭐ 316 · 생긴 지 7일 · Go\n기존 앱을 Go로 한 단위씩 옮기면서 원본 동작을 기록해 두고, 결과가 같은지 매 단계 검증하는 CLI예요. TS·Python·Java 등 여러 언어를 지원하고 Claude Code·Codex용 MCP 서버와 스킬도 제공해요. 느린 서비스를 Go로 조금씩 이전할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
