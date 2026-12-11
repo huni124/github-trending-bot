@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 10일(목)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 11일(금)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/hindsightai/hindsight|hindsightai/hindsight>* ⭐ 오늘 +1,573 · Python\nAI 에이전트에 장기 기억을 붙여 주는 메모리 시스템이에요. retain·recall·reflect 세 가지 API로 기억을 저장하고 찾아 쓰고, Claude Code·Codex·Cursor 같은 코딩 에이전트와 MCP 서버 연동도 지원해요. 에이전트가 이전 대화와 작업 맥락을 기억하게 하고 싶을 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/langbot-app/LangBot|langbot-app/LangBot>* ⭐ 오늘 +265 · Python\nLLM을 Slack · Discord · Telegram 등 여러 메신저에 연결해 AI 봇을 만들고 운영하는 오픈소스 플랫폼이에요. 지식베이스(RAG), 시각적 워크플로, 플러그인과 MCP를 지원하고 웹 패널로 관리해요. 사내 메신저에 업무 자동화 봇을 붙일 때 쓸 만해요.",
+        "text": "1. *<https://github.com/zed-industries/gpui|zed-industries/gpui>* ⭐ 오늘 +948 · Rust\nZed 팀이 만든 Rust용 GPU 가속 UI 프레임워크예요. macOS · Windows · Linux와 WebAssembly를 지원하고, Tailwind처럼 읽히는 스타일 메서드와 Flexbox 레이아웃을 제공해요. Rust로 빠른 네이티브 데스크톱 앱을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/elastic/elasticsearch|elastic/elasticsearch>* ⭐ 오늘 +202 · Java\n분산형 RESTful 검색·분석 엔진이자 벡터 데이터베이스예요. 전문 검색, 벡터 검색, 로그·메트릭 분석을 지원하고 start-local 스크립트로 Kibana와 함께 Docker 로컬 환경을 바로 띄울 수 있어요. RAG나 검색 기능, 로그 분석 기반이 필요할 때 쓸 만해요.",
+        "text": "2. *<https://github.com/NousResearch/hermes-agent|NousResearch/hermes-agent>* ⭐ 오늘 +384 · Python\n터미널과 텔레그램·슬랙 등 메신저에서 쓰는 셀프 호스팅 AI 에이전트 CLI예요. 작업 경험으로 스킬을 만들고 개선하며, 크론 예약 자동화와 Docker·SSH 같은 실행 환경을 지원해요. 모델 종속 없이 업무 자동화 에이전트를 직접 굴리고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/rancher/rancher|rancher/rancher>* ⭐ 오늘 +169 · Go\n여러 환경의 쿠버네티스를 한곳에서 운영·관리하는 오픈소스 컨테이너 관리 플랫폼이에요. 도커 명령 한 줄로 서버를 띄운 뒤 브라우저에서 바로 접속해 쓸 수 있어요. 여러 클러스터와 프로덕션 컨테이너 운영을 팀 단위로 관리해야 할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/maobao-ai/banana3-25d-parallax|maobao-ai/banana3-25d-parallax>* ⭐ 517 · 생긴 지 2일 · Python\n이미지 한 장을 3~6개의 투명 RGBA 레이어로 나눈 뒤 60fps 2.5D 패럴랙스 영상으로 만드는 Antigravity 에이전트 스킬이에요. 가려진 배경을 자동으로 채우고, OpenCV·FFmpeg로 입체감을 세 단계로 조절해요. 정지 이미지로 짧은 홍보 영상을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/mksglu/context-mode|mksglu/context-mode>* ⭐ 오늘 +114 · JavaScript\n코딩 에이전트가 받는 도구 출력을 로컬 샌드박스에서 처리해서 컨텍스트 창에 들어가지 않게 막아 주는 플러그인이에요. 전체 출력은 SQLite FTS5 인덱스에 저장해 두고, 에이전트가 요청한 부분만 넘겨줘요. Claude Code·Codex 등에서 긴 세션을 돌리다 컨텍스트가 빨리 차서 곤란할 때 쓸 만해요.",
+        "text": "4. *<https://github.com/MiniMax-AI/minimax-code|MiniMax-AI/minimax-code>* ⭐ 오늘 +201 · TypeScript\n터미널 TUI, 헤드리스 CLI, TypeScript·Python SDK, ACP 서버를 갖춘 오픈소스 AI 코딩 에이전트예요. MiniMax 계정이나 OpenAI·Anthropic·Gemini 키로 쓸 수 있고 MCP, 플러그인, 서브에이전트를 지원해요. CI에서 코드 리뷰를 자동으로 돌리거나 에디터에 에이전트를 붙일 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/AIFansX/Antigravity-Chrome|AIFansX/Antigravity-Chrome>* ⭐ 121 · 생긴 지 2일 · JavaScript\n로그인된 기존 Chrome을 Claude Desktop · Codex · Cursor 같은 AI 에이전트가 조작하게 해 주는 MV3 확장 기반 로컬 MCP 서버예요. 여러 단계를 한 번에 실행하는 워크플로, 압축 스냅샷, 결제 페이지 차단과 도메인 허용 · 차단 목록을 지원해요. 로그인이 필요한 페이지 작업을 자동화할 때 쓸 만해요.",
+        "text": "5. *<https://github.com/Jaksenc/icon-design|Jaksenc/icon-design>* ⭐ 233 · 생긴 지 2일 · Python\nClaude Code·Codex·Cursor에서 앱 아이콘을 맞추거나 새로 그려 주는 스킬이에요. 기존 아이콘 라이브러리 획 두께에 맞춰 그리고, 라이트·다크 배경에서 결과를 확인한 뒤 돌려줘요. 번들된 Python 도구로 SVG 점검과 비교 갤러리도 쓸 수 있어요. UI 아이콘을 추가하거나 다듬을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/mingzi206-gh/GemBridge|mingzi206-gh/GemBridge>* ⭐ 242 · 생긴 지 4일 · Python\nGemini Web·Claude Web 같은 클라우드 AI 클라이언트가 HTTPS로 로컬 저장소에서 작업하게 해 주는 원격 MCP 서버예요. OAuth 2.1 인증, 파일 수정 전 자동 스냅샷과 롤백, 기존 로컬 MCP 서버를 묶어 주는 허브를 지원해요. 웹 AI 채팅에서 내 코드를 바로 고치고 싶을 때 쓸 만해요.",
+        "text": "6. *<https://github.com/bubugx/lumo|bubugx/lumo>* ⭐ 130 · 생긴 지 3일 · Rust\nClaude Code·Codex·Gemini CLI 등 여러 코딩 에이전트를 한곳에 연결해 쓰는 로컬 우선 데스크톱 AI 작업대예요. 역할별 에이전트 협업, 플러그인·MCP·Skills 확장, 정기 작업 결과의 Slack 알림을 지원해요. 여러 에이전트를 한 화면에서 다루고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/Justin-sky/experience-engine-skill|Justin-sky/experience-engine-skill>* ⭐ 178 · 생긴 지 3일 · PowerShell\n책 『Designing Games(체험 엔진)』의 게임 디자인 원칙을 정리한 AI 코딩 에이전트용 스킬이에요. 메카닉 우아함 점검, 가치 곡선 포지셔닝, PvP 보상 행렬 분석과 그레이박스 검증 단계 제안을 지원해요. 게임 프로토타입을 만들면서 에이전트에게 디자인 리뷰를 맡기고 싶을 때 쓸 만해요.",
+        "text": "7. *<https://github.com/EH-bitcoin/true-story-video|EH-bitcoin/true-story-video>* ⭐ 129 · 생긴 지 3일 · Python\n1차 사료를 바탕으로 AI 에이전트가 짧은 다큐멘터리 영상을 만들게 해 주는 에이전트 스킬이에요. 재생용 MP4와 편집용 ZIP을 함께 만들고, FFmpeg 기반 로컬 검수 스크립트로 결과물을 점검해요. 기록 자료로 짧은 설명 영상을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/lurkar/just-add-z|lurkar/just-add-z>* ⭐ 157 · 생긴 지 3일 · JavaScript\nClaude Code에서 /3d로 여는 로컬 3D 작업실 플러그인이에요. 그림 한 장이나 여러 각도 그림으로 3D 모델을 만들고, Mixamo 이름 체계로 뼈대를 넣고, 말로 설명한 동작을 붙인 뒤 GLB·FBX·USDZ로 내보내요. Blender 없이 채팅으로 게임용 캐릭터를 빠르게 만들어 볼 때 쓸 만해요.",
+        "text": "8. *<https://github.com/chingswy/unrender|chingswy/unrender>* ⭐ 194 · 생긴 지 5일 · Python\n사진을 Blender Python 코드로 바꿔 Cycles로 사실적으로 렌더링하는 Claude Code · Codex용 에이전트 스킬이에요. 3D 복원 없이 카메라·배치·형상·재질을 단계별로 코드로 만들고 사진과 비교하며 다듬어요. 사진으로 편집 가능한 3D 장면이나 턴테이블 영상을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/kaomei/explainer-video|kaomei/explainer-video>* ⭐ 184 · 생긴 지 4일 · HTML\nClaude Code·Codex·Cursor에 붙여 Three.js·WebGL 코드로 1080p 영상을 만드는 스킬이에요. 템플릿 100가지와 내레이션·자막을 지원하고, npx 한 줄로 GitHub 저장소 소개 영상도 만들어요. 출시 영상을 API 비용 없이 만들 때 쓸 만해요.",
+        "text": "9. *<https://github.com/liangdabiao/glm-image-skills|liangdabiao/glm-image-skills>* ⭐ 223 · 생긴 지 6일 · Python\nGLM 같은 비전 모델용 에이전트 스킬 모음이에요. 사진 한 장을 구도·색상·역추론 프롬프트가 담긴 분석 보드로 만들고, 참고 이미지 화풍을 재사용할 수 있는 프롬프트와 스타일 프로필로 정리해 줘요. 이미지 화풍을 분석하거나 같은 스타일로 그림을 계속 만들고 싶을 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/michaelheina/threejs-cinematic-skill-for-agents|michaelheina/threejs-cinematic-skill-for-agents>* ⭐ 248 · 생긴 지 7일 · JavaScript\n참고 이미지를 주면 AI 코딩 에이전트가 영화처럼 보이는 실시간 three.js 장면을 만들게 돕는 스킬이에요. 필름 렌즈 후처리, 볼류메트릭 구름, 카메라 연출, 헤드리스 테스트와 4K 오프라인 렌더 방법을 담았어요. Claude Code나 Codex로 three.js 연출 작업을 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 10일(목)*\n\n1. *<https://github.com/hindsightai/hindsight|hindsightai/hindsight>* ⭐ 오늘 +1,573 · Python\nAI 에이전트에 장기 기억을 붙여 주는 메모리 시스템이에요. retain·recall·reflect 세 가지 API로 기억을 저장하고 찾아 쓰고, Claude Code·Codex·Cursor 같은 코딩 에이전트와 MCP 서버 연동도 지원해요. 에이전트가 이전 대화와 작업 맥락을 기억하게 하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/langbot-app/LangBot|langbot-app/LangBot>* ⭐ 오늘 +265 · Python\nLLM을 Slack · Discord · Telegram 등 여러 메신저에 연결해 AI 봇을 만들고 운영하는 오픈소스 플랫폼이에요. 지식베이스(RAG), 시각적 워크플로, 플러그인과 MCP를 지원하고 웹 패널로 관리해요. 사내 메신저에 업무 자동화 봇을 붙일 때 쓸 만해요.\n\n3. *<https://github.com/elastic/elasticsearch|elastic/elasticsearch>* ⭐ 오늘 +202 · Java\n분산형 RESTful 검색·분석 엔진이자 벡터 데이터베이스예요. 전문 검색, 벡터 검색, 로그·메트릭 분석을 지원하고 start-local 스크립트로 Kibana와 함께 Docker 로컬 환경을 바로 띄울 수 있어요. RAG나 검색 기능, 로그 분석 기반이 필요할 때 쓸 만해요.\n\n4. *<https://github.com/rancher/rancher|rancher/rancher>* ⭐ 오늘 +169 · Go\n여러 환경의 쿠버네티스를 한곳에서 운영·관리하는 오픈소스 컨테이너 관리 플랫폼이에요. 도커 명령 한 줄로 서버를 띄운 뒤 브라우저에서 바로 접속해 쓸 수 있어요. 여러 클러스터와 프로덕션 컨테이너 운영을 팀 단위로 관리해야 할 때 쓸 만해요.\n\n5. *<https://github.com/mksglu/context-mode|mksglu/context-mode>* ⭐ 오늘 +114 · JavaScript\n코딩 에이전트가 받는 도구 출력을 로컬 샌드박스에서 처리해서 컨텍스트 창에 들어가지 않게 막아 주는 플러그인이에요. 전체 출력은 SQLite FTS5 인덱스에 저장해 두고, 에이전트가 요청한 부분만 넘겨줘요. Claude Code·Codex 등에서 긴 세션을 돌리다 컨텍스트가 빨리 차서 곤란할 때 쓸 만해요.\n\n6. *<https://github.com/AIFansX/Antigravity-Chrome|AIFansX/Antigravity-Chrome>* ⭐ 121 · 생긴 지 2일 · JavaScript\n로그인된 기존 Chrome을 Claude Desktop · Codex · Cursor 같은 AI 에이전트가 조작하게 해 주는 MV3 확장 기반 로컬 MCP 서버예요. 여러 단계를 한 번에 실행하는 워크플로, 압축 스냅샷, 결제 페이지 차단과 도메인 허용 · 차단 목록을 지원해요. 로그인이 필요한 페이지 작업을 자동화할 때 쓸 만해요.\n\n7. *<https://github.com/mingzi206-gh/GemBridge|mingzi206-gh/GemBridge>* ⭐ 242 · 생긴 지 4일 · Python\nGemini Web·Claude Web 같은 클라우드 AI 클라이언트가 HTTPS로 로컬 저장소에서 작업하게 해 주는 원격 MCP 서버예요. OAuth 2.1 인증, 파일 수정 전 자동 스냅샷과 롤백, 기존 로컬 MCP 서버를 묶어 주는 허브를 지원해요. 웹 AI 채팅에서 내 코드를 바로 고치고 싶을 때 쓸 만해요.\n\n8. *<https://github.com/Justin-sky/experience-engine-skill|Justin-sky/experience-engine-skill>* ⭐ 178 · 생긴 지 3일 · PowerShell\n책 『Designing Games(체험 엔진)』의 게임 디자인 원칙을 정리한 AI 코딩 에이전트용 스킬이에요. 메카닉 우아함 점검, 가치 곡선 포지셔닝, PvP 보상 행렬 분석과 그레이박스 검증 단계 제안을 지원해요. 게임 프로토타입을 만들면서 에이전트에게 디자인 리뷰를 맡기고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/lurkar/just-add-z|lurkar/just-add-z>* ⭐ 157 · 생긴 지 3일 · JavaScript\nClaude Code에서 /3d로 여는 로컬 3D 작업실 플러그인이에요. 그림 한 장이나 여러 각도 그림으로 3D 모델을 만들고, Mixamo 이름 체계로 뼈대를 넣고, 말로 설명한 동작을 붙인 뒤 GLB·FBX·USDZ로 내보내요. Blender 없이 채팅으로 게임용 캐릭터를 빠르게 만들어 볼 때 쓸 만해요.\n\n10. *<https://github.com/kaomei/explainer-video|kaomei/explainer-video>* ⭐ 184 · 생긴 지 4일 · HTML\nClaude Code·Codex·Cursor에 붙여 Three.js·WebGL 코드로 1080p 영상을 만드는 스킬이에요. 템플릿 100가지와 내레이션·자막을 지원하고, npx 한 줄로 GitHub 저장소 소개 영상도 만들어요. 출시 영상을 API 비용 없이 만들 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 11일(금)*\n\n1. *<https://github.com/zed-industries/gpui|zed-industries/gpui>* ⭐ 오늘 +948 · Rust\nZed 팀이 만든 Rust용 GPU 가속 UI 프레임워크예요. macOS · Windows · Linux와 WebAssembly를 지원하고, Tailwind처럼 읽히는 스타일 메서드와 Flexbox 레이아웃을 제공해요. Rust로 빠른 네이티브 데스크톱 앱을 만들 때 쓸 만해요.\n\n2. *<https://github.com/NousResearch/hermes-agent|NousResearch/hermes-agent>* ⭐ 오늘 +384 · Python\n터미널과 텔레그램·슬랙 등 메신저에서 쓰는 셀프 호스팅 AI 에이전트 CLI예요. 작업 경험으로 스킬을 만들고 개선하며, 크론 예약 자동화와 Docker·SSH 같은 실행 환경을 지원해요. 모델 종속 없이 업무 자동화 에이전트를 직접 굴리고 싶을 때 쓸 만해요.\n\n3. *<https://github.com/maobao-ai/banana3-25d-parallax|maobao-ai/banana3-25d-parallax>* ⭐ 517 · 생긴 지 2일 · Python\n이미지 한 장을 3~6개의 투명 RGBA 레이어로 나눈 뒤 60fps 2.5D 패럴랙스 영상으로 만드는 Antigravity 에이전트 스킬이에요. 가려진 배경을 자동으로 채우고, OpenCV·FFmpeg로 입체감을 세 단계로 조절해요. 정지 이미지로 짧은 홍보 영상을 만들 때 쓸 만해요.\n\n4. *<https://github.com/MiniMax-AI/minimax-code|MiniMax-AI/minimax-code>* ⭐ 오늘 +201 · TypeScript\n터미널 TUI, 헤드리스 CLI, TypeScript·Python SDK, ACP 서버를 갖춘 오픈소스 AI 코딩 에이전트예요. MiniMax 계정이나 OpenAI·Anthropic·Gemini 키로 쓸 수 있고 MCP, 플러그인, 서브에이전트를 지원해요. CI에서 코드 리뷰를 자동으로 돌리거나 에디터에 에이전트를 붙일 때 쓸 만해요.\n\n5. *<https://github.com/Jaksenc/icon-design|Jaksenc/icon-design>* ⭐ 233 · 생긴 지 2일 · Python\nClaude Code·Codex·Cursor에서 앱 아이콘을 맞추거나 새로 그려 주는 스킬이에요. 기존 아이콘 라이브러리 획 두께에 맞춰 그리고, 라이트·다크 배경에서 결과를 확인한 뒤 돌려줘요. 번들된 Python 도구로 SVG 점검과 비교 갤러리도 쓸 수 있어요. UI 아이콘을 추가하거나 다듬을 때 쓸 만해요.\n\n6. *<https://github.com/bubugx/lumo|bubugx/lumo>* ⭐ 130 · 생긴 지 3일 · Rust\nClaude Code·Codex·Gemini CLI 등 여러 코딩 에이전트를 한곳에 연결해 쓰는 로컬 우선 데스크톱 AI 작업대예요. 역할별 에이전트 협업, 플러그인·MCP·Skills 확장, 정기 작업 결과의 Slack 알림을 지원해요. 여러 에이전트를 한 화면에서 다루고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/EH-bitcoin/true-story-video|EH-bitcoin/true-story-video>* ⭐ 129 · 생긴 지 3일 · Python\n1차 사료를 바탕으로 AI 에이전트가 짧은 다큐멘터리 영상을 만들게 해 주는 에이전트 스킬이에요. 재생용 MP4와 편집용 ZIP을 함께 만들고, FFmpeg 기반 로컬 검수 스크립트로 결과물을 점검해요. 기록 자료로 짧은 설명 영상을 만들 때 쓸 만해요.\n\n8. *<https://github.com/chingswy/unrender|chingswy/unrender>* ⭐ 194 · 생긴 지 5일 · Python\n사진을 Blender Python 코드로 바꿔 Cycles로 사실적으로 렌더링하는 Claude Code · Codex용 에이전트 스킬이에요. 3D 복원 없이 카메라·배치·형상·재질을 단계별로 코드로 만들고 사진과 비교하며 다듬어요. 사진으로 편집 가능한 3D 장면이나 턴테이블 영상을 만들 때 쓸 만해요.\n\n9. *<https://github.com/liangdabiao/glm-image-skills|liangdabiao/glm-image-skills>* ⭐ 223 · 생긴 지 6일 · Python\nGLM 같은 비전 모델용 에이전트 스킬 모음이에요. 사진 한 장을 구도·색상·역추론 프롬프트가 담긴 분석 보드로 만들고, 참고 이미지 화풍을 재사용할 수 있는 프롬프트와 스타일 프로필로 정리해 줘요. 이미지 화풍을 분석하거나 같은 스타일로 그림을 계속 만들고 싶을 때 쓸 만해요.\n\n10. *<https://github.com/michaelheina/threejs-cinematic-skill-for-agents|michaelheina/threejs-cinematic-skill-for-agents>* ⭐ 248 · 생긴 지 7일 · JavaScript\n참고 이미지를 주면 AI 코딩 에이전트가 영화처럼 보이는 실시간 three.js 장면을 만들게 돕는 스킬이에요. 필름 렌즈 후처리, 볼류메트릭 구름, 카메라 연출, 헤드리스 테스트와 4K 오프라인 렌더 방법을 담았어요. Claude Code나 Codex로 three.js 연출 작업을 할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
