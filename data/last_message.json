@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 14일(월)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 15일(화)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/DietrichGebert/ponytail|DietrichGebert/ponytail>* ⭐ 오늘 +1,316 · JavaScript\nClaude Code 같은 AI 코딩 에이전트가 필요한 코드만 쓰도록 이끄는 스킬이에요. 새로 짜기 전에 기존 코드·표준 라이브러리부터 찾고, /ponytail-review·audit로 리뷰와 저장소 점검을 지원해요. 에이전트가 만든 코드가 너무 길어질 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/cloudflare/security-audit-skill|cloudflare/security-audit-skill>* ⭐ 오늘 +820 · JavaScript\nClaude Code·Codex 같은 코딩 에이전트에 붙여 코드베이스 보안 감사를 맡기는 스킬이에요. 유닛별 리뷰를 한 뒤 발견한 결함마다 독립된 검증을 한 번 더 거치고, 베이스라인을 기준으로 CI에서 변경분을 리뷰해 SARIF 같은 리포트로 내보내요. 릴리스 전 점검이나 PR마다 하는 보안 리뷰에 쓸 만해요.",
+        "text": "1. *<https://github.com/heygen-com/hyperframes|heygen-com/hyperframes>* ⭐ 오늘 +1,514 · TypeScript\nHTML·CSS·JS와 미디어를 결정적인 MP4 영상으로 렌더링하는 오픈소스 영상 프레임워크예요. hyperframes CLI로 쓰거나 Claude Code·Codex·Cursor에 스킬로 붙일 수 있고, React 없이 동작해요. 에이전트로 제품 소개 영상이나 자막 입힌 영상을 코드로 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/hejingzhouai/geminidock|hejingzhouai/geminidock>* ⭐ 683 · 생긴 지 2일 · Python\nmacOS Gemini.app 작업 모드를 백그라운드 CLI·MCP 서브에이전트로 바꿔 Claude Code·Codex 등에서 부르는 도구예요. 창을 띄우지 않고 작업 전달·결과 회수·후속 질문을 지원해요. 테스트 보강이나 문서 작업을 Gemini에 나눠 맡길 때 쓸 만해요.",
+        "text": "2. *<https://github.com/Alishahryar1/free-claude-code|Alishahryar1/free-claude-code>* ⭐ 오늘 +496 · Python\nClaude Code·Codex·Aider 같은 코딩 에이전트를 여러 모델 제공자로 연결해 주는 로컬 프록시예요. Anthropic·OpenAI·Gemini 형식 API를 지원하고, 자동 재시도와 모델 폴백 기능도 있어요. 에이전트를 다른 모델이나 무료 티어로 돌려 보고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/zhenbai123/GPT-code-video-skills|zhenbai123/GPT-code-video-skills>* ⭐ 440 · 생긴 지 2일 · Python\nClaude Code·Codex 같은 AI 코딩 에이전트에 붙이는 영상 제작 스킬이에요. 참고 영상을 ffmpeg로 컷 분할하고 키프레임을 뽑아 스토리보드와 VIDEO.md 프롬프트 초안을 만들어 줘요. 영상 스킬 목록 검색 CLI도 있어서 코드로 영상을 만들거나 레퍼런스를 분석할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/Genymobile/scrcpy|Genymobile/scrcpy>* ⭐ 오늘 +174 · C\nUSB나 TCP/IP로 연결한 안드로이드 기기 화면과 소리를 PC로 미러링하고 키보드·마우스로 조작하는 도구예요. 루트 권한이나 기기에 앱을 설치할 필요가 없고, 녹화와 양방향 복사·붙여넣기를 지원해요. 앱을 개발하면서 실제 기기로 테스트하거나 시연할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/cayden970207/nb3-pixel-character-craft|cayden970207/nb3-pixel-character-craft>* ⭐ 209 · 생긴 지 1일 · Python\nNano Banana 3로 2D 게임 캐릭터 픽셀 스프라이트를 만드는 에이전트 스킬이에요. 스타일 스타터 12종과 CC0 8방향·4방향 마네킹, 프레임 추출과 좌우 반전 자동 합치기 CLI를 담았어요. 인디 게임용 걷기·달리기 스프라이트 시트를 빠르게 뽑을 때 쓸 만해요.",
+        "text": "4. *<https://github.com/openai/skills|openai/skills>* ⭐ 오늘 +95 · Python\nCodex에서 쓸 수 있는 에이전트 스킬을 모아 둔 OpenAI의 카탈로그예요. curated·experimental 스킬을 $skill-installer로 이름이나 GitHub URL을 넣어 설치할 수 있어요. 지금은 지원이 끝나 plugins 저장소로 옮겨 갔으니, 스킬 구성 예시를 참고할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/AlexsJones/llmfit|AlexsJones/llmfit>* ⭐ 오늘 +202 · Rust\nCPU·RAM·GPU·VRAM을 감지해서 내 하드웨어에서 잘 돌아갈 오픈소스 LLM과 양자화 옵션을 추천해 주는 Rust 터미널 도구예요. TUI, JSON 출력 CLI, REST API를 지원하고, Ollama·llama.cpp 같은 런타임에서 실제 tok/s를 측정할 수 있어요. 로컬 모델을 고르기 전에 확인할 때 쓸 만해요.",
+        "text": "5. *<https://github.com/anomalyco/baku|anomalyco/baku>* ⭐ 629 · 생긴 지 7일 · Rust\nAI 에이전트가 헤드리스 Blender를 CLI와 MCP로 다룰 수 있게 해 주는 도구예요. Python 대신 JavaScript 기반 Psychoscript로 bpy API를 호출하고, 스냅샷과 롤백, 격리된 GPU 렌더 워커를 지원해요. 에이전트에게 3D 장면 편집과 렌더링을 맡기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/sahenjp/RustXNG|sahenjp/RustXNG>* ⭐ 143 · 생긴 지 1일 · Rust\n여러 검색 제공자 결과를 하나의 순위로 합치고, 페이지 본문을 마크다운으로 뽑아 주는 Rust 기반 셀프호스팅 메타검색 엔진이에요. 단일 바이너리로 돌아가고 HTTP API와 MCP(search·read_page·scrape_page)를 지원해요. AI 에이전트에 웹 검색과 페이지 읽기를 붙일 때 쓸 만해요.",
+        "text": "6. *<https://github.com/future-agi/omega|future-agi/omega>* ⭐ 359 · 생긴 지 5일 · TypeScript\n장시간 실행되는 자율 AI 에이전트와 멀티 에이전트 팀을 만드는 TypeScript 프레임워크예요. 스케줄·웹훅 이벤트로 깨어나 크래시 후에도 이어 실행하고, 메모리와 MCP 커넥터를 함께 제공해요. 며칠씩 이어지는 에이전트 작업을 직접 구축할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/mikutyan4/P-Accept|mikutyan4/P-Accept>* ⭐ 657 · 생긴 지 6일 · Python\nAI 논문 초안을 같은 학회 이전 해 채택 논문 약 10편과 블라인드로 비교해 채택 확률과 위치를 추정하는 도구예요. ICLR·NeurIPS 등 학회 프리셋, PDF 리포트, Claude Code·Codex용 스킬 설치를 지원해요. 투고 전에 논문의 약점을 점검할 때 쓸 만해요.",
+        "text": "7. *<https://github.com/shino369/live2d-from-image|shino369/live2d-from-image>* ⭐ 156 · 생긴 지 3일 · Python\n일러스트나 레이어 PSD로 Live2D 아바타를 만드는 AI 코딩 에이전트용 스킬이에요. PSD2Live로 Cubism 5 모델, VTube Studio 폴더, WebGL 미리보기를 내보내고 레이어 정렬과 모션 점검을 도와요. 캐릭터 그림을 움직이는 아바타로 옮길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/papapitufo/atlas|papapitufo/atlas>* ⭐ 755 · 생긴 지 7일 · JavaScript\n코드베이스를 기능별로 묶은 중첩 박스 지도로 그려 주는 Claude Code 플러그인이에요. 실제 import·DB 테이블·외부 서비스 연결을 보여 주고, 커밋이나 Claude 작업 단위로 바뀐 부분과 diff를 짚어 줘요. 낯선 저장소 구조를 파악하거나 에이전트가 고친 곳을 검토할 때 쓸 만해요.",
+        "text": "8. *<https://github.com/HyunSeob/droidpod|HyunSeob/droidpod>* ⭐ 256 · 생긴 지 5일 · Java\n남는 안드로이드 폰을 원격 MCP 서버로 바꿔서 AI 에이전트가 앱을 열고 화면을 읽고 알림에 답장하게 해 주는 APK예요. PC나 루팅 없이 Tailscale과 OAuth로 연결하고, Pause와 Revoke All로 접근을 바로 끊을 수 있어요. 실제 기기에서 에이전트에게 모바일 작업을 맡겨 보고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/KeygraphHQ/shannon|KeygraphHQ/shannon>* ⭐ 오늘 +83 · TypeScript\n웹앱과 API의 소스 코드를 분석해 공격 경로를 찾고 실제 익스플로잇으로 검증된 취약점만 리포트로 내주는 자율형 AI 펜테스트 도구예요. 인증 로그인·TOTP 테스트, SARIF 출력, GitHub Actions 연동을 지원해요. 스테이징 환경 취약점을 배포 전에 점검할 때 쓸 만해요.",
+        "text": "9. *<https://github.com/maobao-ai/banana3-3d-poster|maobao-ai/banana3-3d-poster>* ⭐ 199 · 생긴 지 4일 · Python\n상품 사진이나 인물 사진 한 장을 RGBA 레이어로 분리해 60fps 3D 타이포그래피 모션 포스터로 만드는 Antigravity 에이전트 스킬이에요. 셀링포인트 문구를 만들어 주고, 50종 폰트와 3단계 입체감 강도 중에서 고를 수 있어요. 커머스 홍보 영상을 빠르게 만들어야 할 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/0xSero/claude-exit|0xSero/claude-exit>* ⭐ 214 · 생긴 지 5일 · Shell\nClaude Code 세션 기록과 설정을 백업·검증한 뒤 관련 소프트웨어를 모두 지우는 셸 스크립트 모음이에요. 체크섬으로 검증된 백업이 있어야 삭제가 진행되고, GPG 암호화와 복원 스크립트도 지원해요. 30일 자동 삭제 전에 대화 기록을 보관해 두고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 14일(월)*\n\n1. *<https://github.com/DietrichGebert/ponytail|DietrichGebert/ponytail>* ⭐ 오늘 +1,316 · JavaScript\nClaude Code 같은 AI 코딩 에이전트가 필요한 코드만 쓰도록 이끄는 스킬이에요. 새로 짜기 전에 기존 코드·표준 라이브러리부터 찾고, /ponytail-review·audit로 리뷰와 저장소 점검을 지원해요. 에이전트가 만든 코드가 너무 길어질 때 쓸 만해요.\n\n2. *<https://github.com/cloudflare/security-audit-skill|cloudflare/security-audit-skill>* ⭐ 오늘 +820 · JavaScript\nClaude Code·Codex 같은 코딩 에이전트에 붙여 코드베이스 보안 감사를 맡기는 스킬이에요. 유닛별 리뷰를 한 뒤 발견한 결함마다 독립된 검증을 한 번 더 거치고, 베이스라인을 기준으로 CI에서 변경분을 리뷰해 SARIF 같은 리포트로 내보내요. 릴리스 전 점검이나 PR마다 하는 보안 리뷰에 쓸 만해요.\n\n3. *<https://github.com/hejingzhouai/geminidock|hejingzhouai/geminidock>* ⭐ 683 · 생긴 지 2일 · Python\nmacOS Gemini.app 작업 모드를 백그라운드 CLI·MCP 서브에이전트로 바꿔 Claude Code·Codex 등에서 부르는 도구예요. 창을 띄우지 않고 작업 전달·결과 회수·후속 질문을 지원해요. 테스트 보강이나 문서 작업을 Gemini에 나눠 맡길 때 쓸 만해요.\n\n4. *<https://github.com/zhenbai123/GPT-code-video-skills|zhenbai123/GPT-code-video-skills>* ⭐ 440 · 생긴 지 2일 · Python\nClaude Code·Codex 같은 AI 코딩 에이전트에 붙이는 영상 제작 스킬이에요. 참고 영상을 ffmpeg로 컷 분할하고 키프레임을 뽑아 스토리보드와 VIDEO.md 프롬프트 초안을 만들어 줘요. 영상 스킬 목록 검색 CLI도 있어서 코드로 영상을 만들거나 레퍼런스를 분석할 때 쓸 만해요.\n\n5. *<https://github.com/cayden970207/nb3-pixel-character-craft|cayden970207/nb3-pixel-character-craft>* ⭐ 209 · 생긴 지 1일 · Python\nNano Banana 3로 2D 게임 캐릭터 픽셀 스프라이트를 만드는 에이전트 스킬이에요. 스타일 스타터 12종과 CC0 8방향·4방향 마네킹, 프레임 추출과 좌우 반전 자동 합치기 CLI를 담았어요. 인디 게임용 걷기·달리기 스프라이트 시트를 빠르게 뽑을 때 쓸 만해요.\n\n6. *<https://github.com/AlexsJones/llmfit|AlexsJones/llmfit>* ⭐ 오늘 +202 · Rust\nCPU·RAM·GPU·VRAM을 감지해서 내 하드웨어에서 잘 돌아갈 오픈소스 LLM과 양자화 옵션을 추천해 주는 Rust 터미널 도구예요. TUI, JSON 출력 CLI, REST API를 지원하고, Ollama·llama.cpp 같은 런타임에서 실제 tok/s를 측정할 수 있어요. 로컬 모델을 고르기 전에 확인할 때 쓸 만해요.\n\n7. *<https://github.com/sahenjp/RustXNG|sahenjp/RustXNG>* ⭐ 143 · 생긴 지 1일 · Rust\n여러 검색 제공자 결과를 하나의 순위로 합치고, 페이지 본문을 마크다운으로 뽑아 주는 Rust 기반 셀프호스팅 메타검색 엔진이에요. 단일 바이너리로 돌아가고 HTTP API와 MCP(search·read_page·scrape_page)를 지원해요. AI 에이전트에 웹 검색과 페이지 읽기를 붙일 때 쓸 만해요.\n\n8. *<https://github.com/mikutyan4/P-Accept|mikutyan4/P-Accept>* ⭐ 657 · 생긴 지 6일 · Python\nAI 논문 초안을 같은 학회 이전 해 채택 논문 약 10편과 블라인드로 비교해 채택 확률과 위치를 추정하는 도구예요. ICLR·NeurIPS 등 학회 프리셋, PDF 리포트, Claude Code·Codex용 스킬 설치를 지원해요. 투고 전에 논문의 약점을 점검할 때 쓸 만해요.\n\n9. *<https://github.com/papapitufo/atlas|papapitufo/atlas>* ⭐ 755 · 생긴 지 7일 · JavaScript\n코드베이스를 기능별로 묶은 중첩 박스 지도로 그려 주는 Claude Code 플러그인이에요. 실제 import·DB 테이블·외부 서비스 연결을 보여 주고, 커밋이나 Claude 작업 단위로 바뀐 부분과 diff를 짚어 줘요. 낯선 저장소 구조를 파악하거나 에이전트가 고친 곳을 검토할 때 쓸 만해요.\n\n10. *<https://github.com/KeygraphHQ/shannon|KeygraphHQ/shannon>* ⭐ 오늘 +83 · TypeScript\n웹앱과 API의 소스 코드를 분석해 공격 경로를 찾고 실제 익스플로잇으로 검증된 취약점만 리포트로 내주는 자율형 AI 펜테스트 도구예요. 인증 로그인·TOTP 테스트, SARIF 출력, GitHub Actions 연동을 지원해요. 스테이징 환경 취약점을 배포 전에 점검할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 15일(화)*\n\n1. *<https://github.com/heygen-com/hyperframes|heygen-com/hyperframes>* ⭐ 오늘 +1,514 · TypeScript\nHTML·CSS·JS와 미디어를 결정적인 MP4 영상으로 렌더링하는 오픈소스 영상 프레임워크예요. hyperframes CLI로 쓰거나 Claude Code·Codex·Cursor에 스킬로 붙일 수 있고, React 없이 동작해요. 에이전트로 제품 소개 영상이나 자막 입힌 영상을 코드로 만들 때 쓸 만해요.\n\n2. *<https://github.com/Alishahryar1/free-claude-code|Alishahryar1/free-claude-code>* ⭐ 오늘 +496 · Python\nClaude Code·Codex·Aider 같은 코딩 에이전트를 여러 모델 제공자로 연결해 주는 로컬 프록시예요. Anthropic·OpenAI·Gemini 형식 API를 지원하고, 자동 재시도와 모델 폴백 기능도 있어요. 에이전트를 다른 모델이나 무료 티어로 돌려 보고 싶을 때 쓸 만해요.\n\n3. *<https://github.com/Genymobile/scrcpy|Genymobile/scrcpy>* ⭐ 오늘 +174 · C\nUSB나 TCP/IP로 연결한 안드로이드 기기 화면과 소리를 PC로 미러링하고 키보드·마우스로 조작하는 도구예요. 루트 권한이나 기기에 앱을 설치할 필요가 없고, 녹화와 양방향 복사·붙여넣기를 지원해요. 앱을 개발하면서 실제 기기로 테스트하거나 시연할 때 쓸 만해요.\n\n4. *<https://github.com/openai/skills|openai/skills>* ⭐ 오늘 +95 · Python\nCodex에서 쓸 수 있는 에이전트 스킬을 모아 둔 OpenAI의 카탈로그예요. curated·experimental 스킬을 $skill-installer로 이름이나 GitHub URL을 넣어 설치할 수 있어요. 지금은 지원이 끝나 plugins 저장소로 옮겨 갔으니, 스킬 구성 예시를 참고할 때 쓸 만해요.\n\n5. *<https://github.com/anomalyco/baku|anomalyco/baku>* ⭐ 629 · 생긴 지 7일 · Rust\nAI 에이전트가 헤드리스 Blender를 CLI와 MCP로 다룰 수 있게 해 주는 도구예요. Python 대신 JavaScript 기반 Psychoscript로 bpy API를 호출하고, 스냅샷과 롤백, 격리된 GPU 렌더 워커를 지원해요. 에이전트에게 3D 장면 편집과 렌더링을 맡기고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/future-agi/omega|future-agi/omega>* ⭐ 359 · 생긴 지 5일 · TypeScript\n장시간 실행되는 자율 AI 에이전트와 멀티 에이전트 팀을 만드는 TypeScript 프레임워크예요. 스케줄·웹훅 이벤트로 깨어나 크래시 후에도 이어 실행하고, 메모리와 MCP 커넥터를 함께 제공해요. 며칠씩 이어지는 에이전트 작업을 직접 구축할 때 쓸 만해요.\n\n7. *<https://github.com/shino369/live2d-from-image|shino369/live2d-from-image>* ⭐ 156 · 생긴 지 3일 · Python\n일러스트나 레이어 PSD로 Live2D 아바타를 만드는 AI 코딩 에이전트용 스킬이에요. PSD2Live로 Cubism 5 모델, VTube Studio 폴더, WebGL 미리보기를 내보내고 레이어 정렬과 모션 점검을 도와요. 캐릭터 그림을 움직이는 아바타로 옮길 때 쓸 만해요.\n\n8. *<https://github.com/HyunSeob/droidpod|HyunSeob/droidpod>* ⭐ 256 · 생긴 지 5일 · Java\n남는 안드로이드 폰을 원격 MCP 서버로 바꿔서 AI 에이전트가 앱을 열고 화면을 읽고 알림에 답장하게 해 주는 APK예요. PC나 루팅 없이 Tailscale과 OAuth로 연결하고, Pause와 Revoke All로 접근을 바로 끊을 수 있어요. 실제 기기에서 에이전트에게 모바일 작업을 맡겨 보고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/maobao-ai/banana3-3d-poster|maobao-ai/banana3-3d-poster>* ⭐ 199 · 생긴 지 4일 · Python\n상품 사진이나 인물 사진 한 장을 RGBA 레이어로 분리해 60fps 3D 타이포그래피 모션 포스터로 만드는 Antigravity 에이전트 스킬이에요. 셀링포인트 문구를 만들어 주고, 50종 폰트와 3단계 입체감 강도 중에서 고를 수 있어요. 커머스 홍보 영상을 빠르게 만들어야 할 때 쓸 만해요.\n\n10. *<https://github.com/0xSero/claude-exit|0xSero/claude-exit>* ⭐ 214 · 생긴 지 5일 · Shell\nClaude Code 세션 기록과 설정을 백업·검증한 뒤 관련 소프트웨어를 모두 지우는 셸 스크립트 모음이에요. 체크섬으로 검증된 백업이 있어야 삭제가 진행되고, GPG 암호화와 복원 스크립트도 지원해요. 30일 자동 삭제 전에 대화 기록을 보관해 두고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
