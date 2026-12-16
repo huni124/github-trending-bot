@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 15일(화)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 16일(수)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/heygen-com/hyperframes|heygen-com/hyperframes>* ⭐ 오늘 +1,514 · TypeScript\nHTML·CSS·JS와 미디어를 결정적인 MP4 영상으로 렌더링하는 오픈소스 영상 프레임워크예요. hyperframes CLI로 쓰거나 Claude Code·Codex·Cursor에 스킬로 붙일 수 있고, React 없이 동작해요. 에이전트로 제품 소개 영상이나 자막 입힌 영상을 코드로 만들 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/Alishahryar1/free-claude-code|Alishahryar1/free-claude-code>* ⭐ 오늘 +496 · Python\nClaude Code·Codex·Aider 같은 코딩 에이전트를 여러 모델 제공자로 연결해 주는 로컬 프록시예요. Anthropic·OpenAI·Gemini 형식 API를 지원하고, 자동 재시도와 모델 폴백 기능도 있어요. 에이전트를 다른 모델이나 무료 티어로 돌려 보고 싶을 때 쓸 만해요.",
+        "text": "1. *<https://github.com/walidboulanouar/freefall|walidboulanouar/freefall>* ⭐ 6,602 · 생긴 지 2일 · Python\n말로 지시하면 화면을 보고 클릭·입력까지 해 주는 macOS용 음성·화면 에이전트예요. OpenAI·Anthropic·Gemini·Ollama 등 원하는 모델을 쓸 수 있고, MCP 서버로 Claude Code·Codex에서도 불러 쓸 수 있어요. 반복되는 GUI 작업을 음성으로 자동화하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/Genymobile/scrcpy|Genymobile/scrcpy>* ⭐ 오늘 +174 · C\nUSB나 TCP/IP로 연결한 안드로이드 기기 화면과 소리를 PC로 미러링하고 키보드·마우스로 조작하는 도구예요. 루트 권한이나 기기에 앱을 설치할 필요가 없고, 녹화와 양방향 복사·붙여넣기를 지원해요. 앱을 개발하면서 실제 기기로 테스트하거나 시연할 때 쓸 만해요.",
+        "text": "2. *<https://github.com/mattpocock/skills|mattpocock/skills>* ⭐ 오늘 +953 · Shell\nClaude Code·Codex·Copilot 같은 코딩 에이전트에 붙여 쓰는 엔지니어링 스킬 모음이에요. 요구사항을 캐묻는 grill-me, TDD 루프, 버그 진단, 아키텍처 점검 스킬을 제공해요. 에이전트와 작업 방향을 먼저 맞추고 코드 품질을 챙기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/openai/skills|openai/skills>* ⭐ 오늘 +95 · Python\nCodex에서 쓸 수 있는 에이전트 스킬을 모아 둔 OpenAI의 카탈로그예요. curated·experimental 스킬을 $skill-installer로 이름이나 GitHub URL을 넣어 설치할 수 있어요. 지금은 지원이 끝나 plugins 저장소로 옮겨 갔으니, 스킬 구성 예시를 참고할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/obra/superpowers|obra/superpowers>* ⭐ 오늘 +588 · Shell\nClaude Code·Codex·Cursor 같은 코딩 에이전트에 붙이는 스킬 프레임워크예요. 브레인스토밍으로 설계를 다듬고 구현 계획을 세운 뒤 서브에이전트가 TDD로 작업과 코드 리뷰를 이어 가요. 에이전트가 계획 없이 바로 코드부터 짜는 게 아쉬울 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/anomalyco/baku|anomalyco/baku>* ⭐ 629 · 생긴 지 7일 · Rust\nAI 에이전트가 헤드리스 Blender를 CLI와 MCP로 다룰 수 있게 해 주는 도구예요. Python 대신 JavaScript 기반 Psychoscript로 bpy API를 호출하고, 스냅샷과 롤백, 격리된 GPU 렌더 워커를 지원해요. 에이전트에게 3D 장면 편집과 렌더링을 맡기고 싶을 때 쓸 만해요.",
+        "text": "4. *<https://github.com/current/matter|current/matter>* ⭐ 215 · 생긴 지 1일 · TypeScript\nClaude Code·Codex·Cursor 같은 로컬 코딩 에이전트를 맥·브라우저·폰에서 한 창으로 다루는 워크스페이스예요. 각 CLI를 내 구독으로 실행하고, 질문·승인이 필요한 스레드를 먼저 보여줘요. 여러 에이전트를 동시에 돌리며 자리를 비울 때도 챙기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/future-agi/omega|future-agi/omega>* ⭐ 359 · 생긴 지 5일 · TypeScript\n장시간 실행되는 자율 AI 에이전트와 멀티 에이전트 팀을 만드는 TypeScript 프레임워크예요. 스케줄·웹훅 이벤트로 깨어나 크래시 후에도 이어 실행하고, 메모리와 MCP 커넥터를 함께 제공해요. 며칠씩 이어지는 에이전트 작업을 직접 구축할 때 쓸 만해요.",
+        "text": "5. *<https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive>* ⭐ 186 · 생긴 지 1일 · Python\n로컬 모델만으로 음성으로 컴퓨터를 조작하는 macOS·Windows·Linux용 에이전트 도구예요. 결정 모델이 화면을 보고 클릭·입력·스크롤을 하고, 클릭 없이 위치만 짚어 주는 안내 모드와 MCP 서버도 지원해요. 화면과 음성을 외부로 보내지 않고 데스크톱 자동화를 에이전트에 붙이고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/shino369/live2d-from-image|shino369/live2d-from-image>* ⭐ 156 · 생긴 지 3일 · Python\n일러스트나 레이어 PSD로 Live2D 아바타를 만드는 AI 코딩 에이전트용 스킬이에요. PSD2Live로 Cubism 5 모델, VTube Studio 폴더, WebGL 미리보기를 내보내고 레이어 정렬과 모션 점검을 도와요. 캐릭터 그림을 움직이는 아바타로 옮길 때 쓸 만해요.",
+        "text": "6. *<https://github.com/openai/plugins|openai/plugins>* ⭐ 오늘 +106 · JavaScript\nCodex에 붙여 쓸 수 있는 플러그인 예제를 모아 둔 공식 저장소예요. Figma, Notion, iOS·macOS 앱 빌드, Expo, Netlify 등 스킬과 MCP를 묶은 플러그인을 마켓플레이스 형태로 제공해요. Codex에 업무 도구를 연결하거나 직접 플러그인을 만들 때 참고하기 좋아요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/HyunSeob/droidpod|HyunSeob/droidpod>* ⭐ 256 · 생긴 지 5일 · Java\n남는 안드로이드 폰을 원격 MCP 서버로 바꿔서 AI 에이전트가 앱을 열고 화면을 읽고 알림에 답장하게 해 주는 APK예요. PC나 루팅 없이 Tailscale과 OAuth로 연결하고, Pause와 Revoke All로 접근을 바로 끊을 수 있어요. 실제 기기에서 에이전트에게 모바일 작업을 맡겨 보고 싶을 때 쓸 만해요.",
+        "text": "7. *<https://github.com/CharlieDreemur/Anyone3D|CharlieDreemur/Anyone3D>* ⭐ 101 · 생긴 지 1일 · Python\n인물 사진 한 장을 Blender에서 편집할 수 있는 3D 머리로 만들어 주는 Codex용 에이전트 스킬이에요. 표정 시트 생성, 얼굴 피팅, 입 안 형상과 smile · jawOpen 셰이프 키 제작을 지원해요. 3D 캐릭터나 디지털 휴먼 시안을 빠르게 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/maobao-ai/banana3-3d-poster|maobao-ai/banana3-3d-poster>* ⭐ 199 · 생긴 지 4일 · Python\n상품 사진이나 인물 사진 한 장을 RGBA 레이어로 분리해 60fps 3D 타이포그래피 모션 포스터로 만드는 Antigravity 에이전트 스킬이에요. 셀링포인트 문구를 만들어 주고, 50종 폰트와 3단계 입체감 강도 중에서 고를 수 있어요. 커머스 홍보 영상을 빠르게 만들어야 할 때 쓸 만해요.",
+        "text": "8. *<https://github.com/DrHazemAli/well-architected|DrHazemAli/well-architected>* ⭐ 129 · 생긴 지 2일 · Python\nAI 코딩 에이전트에 아키텍처 판단을 더해 주는 스킬 모음이자 CLI예요. Claude Code·Codex·Cursor 등에서 쓰는 스킬 138개와 결정적 검사, 비밀값·위험 명령을 막는 훅, 작업을 맞는 스킬로 연결하는 wa CLI를 제공해요. 에이전트가 짠 코드의 설계 품질을 점검하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/0xSero/claude-exit|0xSero/claude-exit>* ⭐ 214 · 생긴 지 5일 · Shell\nClaude Code 세션 기록과 설정을 백업·검증한 뒤 관련 소프트웨어를 모두 지우는 셸 스크립트 모음이에요. 체크섬으로 검증된 백업이 있어야 삭제가 진행되고, GPG 암호화와 복원 스크립트도 지원해요. 30일 자동 삭제 전에 대화 기록을 보관해 두고 싶을 때 쓸 만해요.",
+        "text": "9. *<https://github.com/grahamhelton/atel|grahamhelton/atel>* ⭐ 201 · 생긴 지 4일 · Go\nPi·omp·Codex 같은 코딩 에이전트의 프롬프트, 도구 호출 인자와 결과를 프로젝트마다 .atel/ 안의 SQLite에 기록하는 Go CLI예요. 세션 타임라인 조회, 도구 호출 짝지어 보기, 검색을 지원해요. 에이전트가 어디서 막혔는지 되짚거나 반복 작업을 도구로 만들 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/amElnagdy/design-hillclimb|amElnagdy/design-hillclimb>* ⭐ 186 · 생긴 지 4일 · JavaScript\n코딩 에이전트가 UI 화면 하나를 여러 라운드에 걸쳐 개선하게 하는 스킬이에요. 다른 회사 AI 모델들이 스크린샷을 블라인드로 채점해 문제를 짚고, 에이전트가 고친 버전이 지면 되돌려요. 에이전트가 자기 작업을 스스로 평가하지 않게 하면서 화면 디자인을 다듬고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 15일(화)*\n\n1. *<https://github.com/heygen-com/hyperframes|heygen-com/hyperframes>* ⭐ 오늘 +1,514 · TypeScript\nHTML·CSS·JS와 미디어를 결정적인 MP4 영상으로 렌더링하는 오픈소스 영상 프레임워크예요. hyperframes CLI로 쓰거나 Claude Code·Codex·Cursor에 스킬로 붙일 수 있고, React 없이 동작해요. 에이전트로 제품 소개 영상이나 자막 입힌 영상을 코드로 만들 때 쓸 만해요.\n\n2. *<https://github.com/Alishahryar1/free-claude-code|Alishahryar1/free-claude-code>* ⭐ 오늘 +496 · Python\nClaude Code·Codex·Aider 같은 코딩 에이전트를 여러 모델 제공자로 연결해 주는 로컬 프록시예요. Anthropic·OpenAI·Gemini 형식 API를 지원하고, 자동 재시도와 모델 폴백 기능도 있어요. 에이전트를 다른 모델이나 무료 티어로 돌려 보고 싶을 때 쓸 만해요.\n\n3. *<https://github.com/Genymobile/scrcpy|Genymobile/scrcpy>* ⭐ 오늘 +174 · C\nUSB나 TCP/IP로 연결한 안드로이드 기기 화면과 소리를 PC로 미러링하고 키보드·마우스로 조작하는 도구예요. 루트 권한이나 기기에 앱을 설치할 필요가 없고, 녹화와 양방향 복사·붙여넣기를 지원해요. 앱을 개발하면서 실제 기기로 테스트하거나 시연할 때 쓸 만해요.\n\n4. *<https://github.com/openai/skills|openai/skills>* ⭐ 오늘 +95 · Python\nCodex에서 쓸 수 있는 에이전트 스킬을 모아 둔 OpenAI의 카탈로그예요. curated·experimental 스킬을 $skill-installer로 이름이나 GitHub URL을 넣어 설치할 수 있어요. 지금은 지원이 끝나 plugins 저장소로 옮겨 갔으니, 스킬 구성 예시를 참고할 때 쓸 만해요.\n\n5. *<https://github.com/anomalyco/baku|anomalyco/baku>* ⭐ 629 · 생긴 지 7일 · Rust\nAI 에이전트가 헤드리스 Blender를 CLI와 MCP로 다룰 수 있게 해 주는 도구예요. Python 대신 JavaScript 기반 Psychoscript로 bpy API를 호출하고, 스냅샷과 롤백, 격리된 GPU 렌더 워커를 지원해요. 에이전트에게 3D 장면 편집과 렌더링을 맡기고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/future-agi/omega|future-agi/omega>* ⭐ 359 · 생긴 지 5일 · TypeScript\n장시간 실행되는 자율 AI 에이전트와 멀티 에이전트 팀을 만드는 TypeScript 프레임워크예요. 스케줄·웹훅 이벤트로 깨어나 크래시 후에도 이어 실행하고, 메모리와 MCP 커넥터를 함께 제공해요. 며칠씩 이어지는 에이전트 작업을 직접 구축할 때 쓸 만해요.\n\n7. *<https://github.com/shino369/live2d-from-image|shino369/live2d-from-image>* ⭐ 156 · 생긴 지 3일 · Python\n일러스트나 레이어 PSD로 Live2D 아바타를 만드는 AI 코딩 에이전트용 스킬이에요. PSD2Live로 Cubism 5 모델, VTube Studio 폴더, WebGL 미리보기를 내보내고 레이어 정렬과 모션 점검을 도와요. 캐릭터 그림을 움직이는 아바타로 옮길 때 쓸 만해요.\n\n8. *<https://github.com/HyunSeob/droidpod|HyunSeob/droidpod>* ⭐ 256 · 생긴 지 5일 · Java\n남는 안드로이드 폰을 원격 MCP 서버로 바꿔서 AI 에이전트가 앱을 열고 화면을 읽고 알림에 답장하게 해 주는 APK예요. PC나 루팅 없이 Tailscale과 OAuth로 연결하고, Pause와 Revoke All로 접근을 바로 끊을 수 있어요. 실제 기기에서 에이전트에게 모바일 작업을 맡겨 보고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/maobao-ai/banana3-3d-poster|maobao-ai/banana3-3d-poster>* ⭐ 199 · 생긴 지 4일 · Python\n상품 사진이나 인물 사진 한 장을 RGBA 레이어로 분리해 60fps 3D 타이포그래피 모션 포스터로 만드는 Antigravity 에이전트 스킬이에요. 셀링포인트 문구를 만들어 주고, 50종 폰트와 3단계 입체감 강도 중에서 고를 수 있어요. 커머스 홍보 영상을 빠르게 만들어야 할 때 쓸 만해요.\n\n10. *<https://github.com/0xSero/claude-exit|0xSero/claude-exit>* ⭐ 214 · 생긴 지 5일 · Shell\nClaude Code 세션 기록과 설정을 백업·검증한 뒤 관련 소프트웨어를 모두 지우는 셸 스크립트 모음이에요. 체크섬으로 검증된 백업이 있어야 삭제가 진행되고, GPG 암호화와 복원 스크립트도 지원해요. 30일 자동 삭제 전에 대화 기록을 보관해 두고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 16일(수)*\n\n1. *<https://github.com/walidboulanouar/freefall|walidboulanouar/freefall>* ⭐ 6,602 · 생긴 지 2일 · Python\n말로 지시하면 화면을 보고 클릭·입력까지 해 주는 macOS용 음성·화면 에이전트예요. OpenAI·Anthropic·Gemini·Ollama 등 원하는 모델을 쓸 수 있고, MCP 서버로 Claude Code·Codex에서도 불러 쓸 수 있어요. 반복되는 GUI 작업을 음성으로 자동화하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/mattpocock/skills|mattpocock/skills>* ⭐ 오늘 +953 · Shell\nClaude Code·Codex·Copilot 같은 코딩 에이전트에 붙여 쓰는 엔지니어링 스킬 모음이에요. 요구사항을 캐묻는 grill-me, TDD 루프, 버그 진단, 아키텍처 점검 스킬을 제공해요. 에이전트와 작업 방향을 먼저 맞추고 코드 품질을 챙기고 싶을 때 쓸 만해요.\n\n3. *<https://github.com/obra/superpowers|obra/superpowers>* ⭐ 오늘 +588 · Shell\nClaude Code·Codex·Cursor 같은 코딩 에이전트에 붙이는 스킬 프레임워크예요. 브레인스토밍으로 설계를 다듬고 구현 계획을 세운 뒤 서브에이전트가 TDD로 작업과 코드 리뷰를 이어 가요. 에이전트가 계획 없이 바로 코드부터 짜는 게 아쉬울 때 쓸 만해요.\n\n4. *<https://github.com/current/matter|current/matter>* ⭐ 215 · 생긴 지 1일 · TypeScript\nClaude Code·Codex·Cursor 같은 로컬 코딩 에이전트를 맥·브라우저·폰에서 한 창으로 다루는 워크스페이스예요. 각 CLI를 내 구독으로 실행하고, 질문·승인이 필요한 스레드를 먼저 보여줘요. 여러 에이전트를 동시에 돌리며 자리를 비울 때도 챙기고 싶을 때 쓸 만해요.\n\n5. *<https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive>* ⭐ 186 · 생긴 지 1일 · Python\n로컬 모델만으로 음성으로 컴퓨터를 조작하는 macOS·Windows·Linux용 에이전트 도구예요. 결정 모델이 화면을 보고 클릭·입력·스크롤을 하고, 클릭 없이 위치만 짚어 주는 안내 모드와 MCP 서버도 지원해요. 화면과 음성을 외부로 보내지 않고 데스크톱 자동화를 에이전트에 붙이고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/openai/plugins|openai/plugins>* ⭐ 오늘 +106 · JavaScript\nCodex에 붙여 쓸 수 있는 플러그인 예제를 모아 둔 공식 저장소예요. Figma, Notion, iOS·macOS 앱 빌드, Expo, Netlify 등 스킬과 MCP를 묶은 플러그인을 마켓플레이스 형태로 제공해요. Codex에 업무 도구를 연결하거나 직접 플러그인을 만들 때 참고하기 좋아요.\n\n7. *<https://github.com/CharlieDreemur/Anyone3D|CharlieDreemur/Anyone3D>* ⭐ 101 · 생긴 지 1일 · Python\n인물 사진 한 장을 Blender에서 편집할 수 있는 3D 머리로 만들어 주는 Codex용 에이전트 스킬이에요. 표정 시트 생성, 얼굴 피팅, 입 안 형상과 smile · jawOpen 셰이프 키 제작을 지원해요. 3D 캐릭터나 디지털 휴먼 시안을 빠르게 만들 때 쓸 만해요.\n\n8. *<https://github.com/DrHazemAli/well-architected|DrHazemAli/well-architected>* ⭐ 129 · 생긴 지 2일 · Python\nAI 코딩 에이전트에 아키텍처 판단을 더해 주는 스킬 모음이자 CLI예요. Claude Code·Codex·Cursor 등에서 쓰는 스킬 138개와 결정적 검사, 비밀값·위험 명령을 막는 훅, 작업을 맞는 스킬로 연결하는 wa CLI를 제공해요. 에이전트가 짠 코드의 설계 품질을 점검하고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/grahamhelton/atel|grahamhelton/atel>* ⭐ 201 · 생긴 지 4일 · Go\nPi·omp·Codex 같은 코딩 에이전트의 프롬프트, 도구 호출 인자와 결과를 프로젝트마다 .atel/ 안의 SQLite에 기록하는 Go CLI예요. 세션 타임라인 조회, 도구 호출 짝지어 보기, 검색을 지원해요. 에이전트가 어디서 막혔는지 되짚거나 반복 작업을 도구로 만들 때 쓸 만해요.\n\n10. *<https://github.com/amElnagdy/design-hillclimb|amElnagdy/design-hillclimb>* ⭐ 186 · 생긴 지 4일 · JavaScript\n코딩 에이전트가 UI 화면 하나를 여러 라운드에 걸쳐 개선하게 하는 스킬이에요. 다른 회사 AI 모델들이 스크린샷을 블라인드로 채점해 문제를 짚고, 에이전트가 고친 버전이 지면 되돌려요. 에이전트가 자기 작업을 스스로 평가하지 않게 하면서 화면 디자인을 다듬고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
