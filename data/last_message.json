@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 16일(수)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 17일(목)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/walidboulanouar/freefall|walidboulanouar/freefall>* ⭐ 6,602 · 생긴 지 2일 · Python\n말로 지시하면 화면을 보고 클릭·입력까지 해 주는 macOS용 음성·화면 에이전트예요. OpenAI·Anthropic·Gemini·Ollama 등 원하는 모델을 쓸 수 있고, MCP 서버로 Claude Code·Codex에서도 불러 쓸 수 있어요. 반복되는 GUI 작업을 음성으로 자동화하고 싶을 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/mattpocock/skills|mattpocock/skills>* ⭐ 오늘 +953 · Shell\nClaude Code·Codex·Copilot 같은 코딩 에이전트에 붙여 쓰는 엔지니어링 스킬 모음이에요. 요구사항을 캐묻는 grill-me, TDD 루프, 버그 진단, 아키텍처 점검 스킬을 제공해요. 에이전트와 작업 방향을 먼저 맞추고 코드 품질을 챙기고 싶을 때 쓸 만해요.",
+        "text": "1. *<https://github.com/lymvista/DeskDive|lymvista/DeskDive>* ⭐ 1,154 · 생긴 지 2일 · Rust\nAI 모델이 화면을 캡처하고 마우스·키보드를 직접 조작하게 해 주는 Rust 데스크톱 제어 도구예요. DeepSeek, Gemini, Ollama, OpenAI 호환 엔드포인트를 지원하고 Claude Code·Codex용 MCP 서버를 내장했어요. 즉시 중단 기능과 위험 동작 확인 단계가 있어 에이전트에게 데스크톱 작업을 맡길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/obra/superpowers|obra/superpowers>* ⭐ 오늘 +588 · Shell\nClaude Code·Codex·Cursor 같은 코딩 에이전트에 붙이는 스킬 프레임워크예요. 브레인스토밍으로 설계를 다듬고 구현 계획을 세운 뒤 서브에이전트가 TDD로 작업과 코드 리뷰를 이어 가요. 에이전트가 계획 없이 바로 코드부터 짜는 게 아쉬울 때 쓸 만해요.",
+        "text": "2. *<https://github.com/Zaneris/passenger|Zaneris/passenger>* ⭐ 오늘 +523 · C#\nC#·.NET용 무료 오픈소스 IDE로, 윈도우·macOS·리눅스에서 돌아가요. 되감기 디버깅과 핫 리로드, CPU·메모리 프로파일러, XAML 미리보기를 지원하고 MCP로 코딩 에이전트도 붙일 수 있어요. 맥에서 .NET 개발 환경이 필요할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/current/matter|current/matter>* ⭐ 215 · 생긴 지 1일 · TypeScript\nClaude Code·Codex·Cursor 같은 로컬 코딩 에이전트를 맥·브라우저·폰에서 한 창으로 다루는 워크스페이스예요. 각 CLI를 내 구독으로 실행하고, 질문·승인이 필요한 스레드를 먼저 보여줘요. 여러 에이전트를 동시에 돌리며 자리를 비울 때도 챙기고 싶을 때 쓸 만해요.",
+        "text": "3. *<https://github.com/icodehq/icode-dive|icodehq/icode-dive>* ⭐ 507 · 생긴 지 2일 · Go\n음성으로 데스크톱 조작과 Claude Code·Codex 같은 코딩 에이전트 호출을 한 흐름에서 처리하는 로컬 우선 컴퓨터 사용 하네스예요. 부작용이 있는 동작은 정책에 따라 승인을 받거나 실행 없이 계획만 보여 주고, 모든 단계를 로컬에 기록해요. 말로 에이전트에게 작업을 맡기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive>* ⭐ 186 · 생긴 지 1일 · Python\n로컬 모델만으로 음성으로 컴퓨터를 조작하는 macOS·Windows·Linux용 에이전트 도구예요. 결정 모델이 화면을 보고 클릭·입력·스크롤을 하고, 클릭 없이 위치만 짚어 주는 안내 모드와 MCP 서버도 지원해요. 화면과 음성을 외부로 보내지 않고 데스크톱 자동화를 에이전트에 붙이고 싶을 때 쓸 만해요.",
+        "text": "4. *<https://github.com/TiElixir/blender-anything|TiElixir/blender-anything>* ⭐ 250 · 생긴 지 1일 · Python\n휴대폰으로 찍은 영상으로 공간을 실제 크기 그대로 Blender에 다시 만들어 주는 Claude Code 플러그인이에요. 카메라 경로를 풀고 조명을 맞추며, 각 물체가 측정한 것인지 추정한 것인지 오차와 함께 알려줘요. 방이나 매장, 건물 외관을 3D로 옮겨야 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/openai/plugins|openai/plugins>* ⭐ 오늘 +106 · JavaScript\nCodex에 붙여 쓸 수 있는 플러그인 예제를 모아 둔 공식 저장소예요. Figma, Notion, iOS·macOS 앱 빌드, Expo, Netlify 등 스킬과 MCP를 묶은 플러그인을 마켓플레이스 형태로 제공해요. Codex에 업무 도구를 연결하거나 직접 플러그인을 만들 때 참고하기 좋아요.",
+        "text": "5. *<https://github.com/kunchenguid/reav|kunchenguid/reav>* ⭐ 300 · 생긴 지 5일 · Python\n영상의 컷, 화면 구성, 음향 같은 연출을 타임코드 근거와 함께 분석하는 에이전트 스킬이에요. 컷 수·샷 길이·음량을 측정해 스튜디오 화면과 분석 문서를 만들고, 비슷한 영상을 만들 수 있는 레시피도 써 줘요. 레퍼런스 영상의 편집 방식을 데이터로 파악하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/CharlieDreemur/Anyone3D|CharlieDreemur/Anyone3D>* ⭐ 101 · 생긴 지 1일 · Python\n인물 사진 한 장을 Blender에서 편집할 수 있는 3D 머리로 만들어 주는 Codex용 에이전트 스킬이에요. 표정 시트 생성, 얼굴 피팅, 입 안 형상과 smile · jawOpen 셰이프 키 제작을 지원해요. 3D 캐릭터나 디지털 휴먼 시안을 빠르게 만들 때 쓸 만해요.",
+        "text": "6. *<https://github.com/n4wmachine/creator-distill|n4wmachine/creator-distill>* ⭐ 114 · 생긴 지 2일 · Python\n유튜브 채널 영상을 추출해서 크리에이터의 판단 규칙과 플레이북을 지식 베이스로 정리해 주는 에이전트 스킬이에요. yt-dlp로 자막을 뽑고, 새 영상만 골라 증분 업데이트하는 기능도 지원해요. 현장 전문가의 노하우를 Claude Code에서 /creator 명령으로 불러와 내 계획을 검토받고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,27 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/DrHazemAli/well-architected|DrHazemAli/well-architected>* ⭐ 129 · 생긴 지 2일 · Python\nAI 코딩 에이전트에 아키텍처 판단을 더해 주는 스킬 모음이자 CLI예요. Claude Code·Codex·Cursor 등에서 쓰는 스킬 138개와 결정적 검사, 비밀값·위험 명령을 막는 훅, 작업을 맞는 스킬로 연결하는 wa CLI를 제공해요. 에이전트가 짠 코드의 설계 품질을 점검하고 싶을 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "9. *<https://github.com/grahamhelton/atel|grahamhelton/atel>* ⭐ 201 · 생긴 지 4일 · Go\nPi·omp·Codex 같은 코딩 에이전트의 프롬프트, 도구 호출 인자와 결과를 프로젝트마다 .atel/ 안의 SQLite에 기록하는 Go CLI예요. 세션 타임라인 조회, 도구 호출 짝지어 보기, 검색을 지원해요. 에이전트가 어디서 막혔는지 되짚거나 반복 작업을 도구로 만들 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "10. *<https://github.com/amElnagdy/design-hillclimb|amElnagdy/design-hillclimb>* ⭐ 186 · 생긴 지 4일 · JavaScript\n코딩 에이전트가 UI 화면 하나를 여러 라운드에 걸쳐 개선하게 하는 스킬이에요. 다른 회사 AI 모델들이 스크린샷을 블라인드로 채점해 문제를 짚고, 에이전트가 고친 버전이 지면 되돌려요. 에이전트가 자기 작업을 스스로 평가하지 않게 하면서 화면 디자인을 다듬고 싶을 때 쓸 만해요.",
+        "text": "7. *<https://github.com/aquasecurity/trivy|aquasecurity/trivy>* ⭐ 오늘 +48 · Go\n컨테이너 이미지, 파일시스템, Git 저장소, 쿠버네티스 등을 검사하는 보안 스캐너예요. 알려진 취약점(CVE), IaC 설정 오류, 시크릿 노출, 라이선스를 찾고 SBOM도 만들어 줘요. brew나 Docker로 바로 설치할 수 있고 GitHub Actions와도 연동돼서 CI에서 보안 점검을 자동화할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +84,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 16일(수)*\n\n1. *<https://github.com/walidboulanouar/freefall|walidboulanouar/freefall>* ⭐ 6,602 · 생긴 지 2일 · Python\n말로 지시하면 화면을 보고 클릭·입력까지 해 주는 macOS용 음성·화면 에이전트예요. OpenAI·Anthropic·Gemini·Ollama 등 원하는 모델을 쓸 수 있고, MCP 서버로 Claude Code·Codex에서도 불러 쓸 수 있어요. 반복되는 GUI 작업을 음성으로 자동화하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/mattpocock/skills|mattpocock/skills>* ⭐ 오늘 +953 · Shell\nClaude Code·Codex·Copilot 같은 코딩 에이전트에 붙여 쓰는 엔지니어링 스킬 모음이에요. 요구사항을 캐묻는 grill-me, TDD 루프, 버그 진단, 아키텍처 점검 스킬을 제공해요. 에이전트와 작업 방향을 먼저 맞추고 코드 품질을 챙기고 싶을 때 쓸 만해요.\n\n3. *<https://github.com/obra/superpowers|obra/superpowers>* ⭐ 오늘 +588 · Shell\nClaude Code·Codex·Cursor 같은 코딩 에이전트에 붙이는 스킬 프레임워크예요. 브레인스토밍으로 설계를 다듬고 구현 계획을 세운 뒤 서브에이전트가 TDD로 작업과 코드 리뷰를 이어 가요. 에이전트가 계획 없이 바로 코드부터 짜는 게 아쉬울 때 쓸 만해요.\n\n4. *<https://github.com/current/matter|current/matter>* ⭐ 215 · 생긴 지 1일 · TypeScript\nClaude Code·Codex·Cursor 같은 로컬 코딩 에이전트를 맥·브라우저·폰에서 한 창으로 다루는 워크스페이스예요. 각 CLI를 내 구독으로 실행하고, 질문·승인이 필요한 스레드를 먼저 보여줘요. 여러 에이전트를 동시에 돌리며 자리를 비울 때도 챙기고 싶을 때 쓸 만해요.\n\n5. *<https://github.com/EschatiaLabs/localdive|EschatiaLabs/localdive>* ⭐ 186 · 생긴 지 1일 · Python\n로컬 모델만으로 음성으로 컴퓨터를 조작하는 macOS·Windows·Linux용 에이전트 도구예요. 결정 모델이 화면을 보고 클릭·입력·스크롤을 하고, 클릭 없이 위치만 짚어 주는 안내 모드와 MCP 서버도 지원해요. 화면과 음성을 외부로 보내지 않고 데스크톱 자동화를 에이전트에 붙이고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/openai/plugins|openai/plugins>* ⭐ 오늘 +106 · JavaScript\nCodex에 붙여 쓸 수 있는 플러그인 예제를 모아 둔 공식 저장소예요. Figma, Notion, iOS·macOS 앱 빌드, Expo, Netlify 등 스킬과 MCP를 묶은 플러그인을 마켓플레이스 형태로 제공해요. Codex에 업무 도구를 연결하거나 직접 플러그인을 만들 때 참고하기 좋아요.\n\n7. *<https://github.com/CharlieDreemur/Anyone3D|CharlieDreemur/Anyone3D>* ⭐ 101 · 생긴 지 1일 · Python\n인물 사진 한 장을 Blender에서 편집할 수 있는 3D 머리로 만들어 주는 Codex용 에이전트 스킬이에요. 표정 시트 생성, 얼굴 피팅, 입 안 형상과 smile · jawOpen 셰이프 키 제작을 지원해요. 3D 캐릭터나 디지털 휴먼 시안을 빠르게 만들 때 쓸 만해요.\n\n8. *<https://github.com/DrHazemAli/well-architected|DrHazemAli/well-architected>* ⭐ 129 · 생긴 지 2일 · Python\nAI 코딩 에이전트에 아키텍처 판단을 더해 주는 스킬 모음이자 CLI예요. Claude Code·Codex·Cursor 등에서 쓰는 스킬 138개와 결정적 검사, 비밀값·위험 명령을 막는 훅, 작업을 맞는 스킬로 연결하는 wa CLI를 제공해요. 에이전트가 짠 코드의 설계 품질을 점검하고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/grahamhelton/atel|grahamhelton/atel>* ⭐ 201 · 생긴 지 4일 · Go\nPi·omp·Codex 같은 코딩 에이전트의 프롬프트, 도구 호출 인자와 결과를 프로젝트마다 .atel/ 안의 SQLite에 기록하는 Go CLI예요. 세션 타임라인 조회, 도구 호출 짝지어 보기, 검색을 지원해요. 에이전트가 어디서 막혔는지 되짚거나 반복 작업을 도구로 만들 때 쓸 만해요.\n\n10. *<https://github.com/amElnagdy/design-hillclimb|amElnagdy/design-hillclimb>* ⭐ 186 · 생긴 지 4일 · JavaScript\n코딩 에이전트가 UI 화면 하나를 여러 라운드에 걸쳐 개선하게 하는 스킬이에요. 다른 회사 AI 모델들이 스크린샷을 블라인드로 채점해 문제를 짚고, 에이전트가 고친 버전이 지면 되돌려요. 에이전트가 자기 작업을 스스로 평가하지 않게 하면서 화면 디자인을 다듬고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 17일(목)*\n\n1. *<https://github.com/lymvista/DeskDive|lymvista/DeskDive>* ⭐ 1,154 · 생긴 지 2일 · Rust\nAI 모델이 화면을 캡처하고 마우스·키보드를 직접 조작하게 해 주는 Rust 데스크톱 제어 도구예요. DeepSeek, Gemini, Ollama, OpenAI 호환 엔드포인트를 지원하고 Claude Code·Codex용 MCP 서버를 내장했어요. 즉시 중단 기능과 위험 동작 확인 단계가 있어 에이전트에게 데스크톱 작업을 맡길 때 쓸 만해요.\n\n2. *<https://github.com/Zaneris/passenger|Zaneris/passenger>* ⭐ 오늘 +523 · C#\nC#·.NET용 무료 오픈소스 IDE로, 윈도우·macOS·리눅스에서 돌아가요. 되감기 디버깅과 핫 리로드, CPU·메모리 프로파일러, XAML 미리보기를 지원하고 MCP로 코딩 에이전트도 붙일 수 있어요. 맥에서 .NET 개발 환경이 필요할 때 쓸 만해요.\n\n3. *<https://github.com/icodehq/icode-dive|icodehq/icode-dive>* ⭐ 507 · 생긴 지 2일 · Go\n음성으로 데스크톱 조작과 Claude Code·Codex 같은 코딩 에이전트 호출을 한 흐름에서 처리하는 로컬 우선 컴퓨터 사용 하네스예요. 부작용이 있는 동작은 정책에 따라 승인을 받거나 실행 없이 계획만 보여 주고, 모든 단계를 로컬에 기록해요. 말로 에이전트에게 작업을 맡기고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/TiElixir/blender-anything|TiElixir/blender-anything>* ⭐ 250 · 생긴 지 1일 · Python\n휴대폰으로 찍은 영상으로 공간을 실제 크기 그대로 Blender에 다시 만들어 주는 Claude Code 플러그인이에요. 카메라 경로를 풀고 조명을 맞추며, 각 물체가 측정한 것인지 추정한 것인지 오차와 함께 알려줘요. 방이나 매장, 건물 외관을 3D로 옮겨야 할 때 쓸 만해요.\n\n5. *<https://github.com/kunchenguid/reav|kunchenguid/reav>* ⭐ 300 · 생긴 지 5일 · Python\n영상의 컷, 화면 구성, 음향 같은 연출을 타임코드 근거와 함께 분석하는 에이전트 스킬이에요. 컷 수·샷 길이·음량을 측정해 스튜디오 화면과 분석 문서를 만들고, 비슷한 영상을 만들 수 있는 레시피도 써 줘요. 레퍼런스 영상의 편집 방식을 데이터로 파악하고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/n4wmachine/creator-distill|n4wmachine/creator-distill>* ⭐ 114 · 생긴 지 2일 · Python\n유튜브 채널 영상을 추출해서 크리에이터의 판단 규칙과 플레이북을 지식 베이스로 정리해 주는 에이전트 스킬이에요. yt-dlp로 자막을 뽑고, 새 영상만 골라 증분 업데이트하는 기능도 지원해요. 현장 전문가의 노하우를 Claude Code에서 /creator 명령으로 불러와 내 계획을 검토받고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/aquasecurity/trivy|aquasecurity/trivy>* ⭐ 오늘 +48 · Go\n컨테이너 이미지, 파일시스템, Git 저장소, 쿠버네티스 등을 검사하는 보안 스캐너예요. 알려진 취약점(CVE), IaC 설정 오류, 시크릿 노출, 라이선스를 찾고 SBOM도 만들어 줘요. brew나 Docker로 바로 설치할 수 있고 GitHub Actions와도 연동돼서 CI에서 보안 점검을 자동화할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
