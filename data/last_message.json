@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 17일(목)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 18일(금)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/lymvista/DeskDive|lymvista/DeskDive>* ⭐ 1,154 · 생긴 지 2일 · Rust\nAI 모델이 화면을 캡처하고 마우스·키보드를 직접 조작하게 해 주는 Rust 데스크톱 제어 도구예요. DeepSeek, Gemini, Ollama, OpenAI 호환 엔드포인트를 지원하고 Claude Code·Codex용 MCP 서버를 내장했어요. 즉시 중단 기능과 위험 동작 확인 단계가 있어 에이전트에게 데스크톱 작업을 맡길 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/Zaneris/passenger|Zaneris/passenger>* ⭐ 오늘 +523 · C#\nC#·.NET용 무료 오픈소스 IDE로, 윈도우·macOS·리눅스에서 돌아가요. 되감기 디버깅과 핫 리로드, CPU·메모리 프로파일러, XAML 미리보기를 지원하고 MCP로 코딩 에이전트도 붙일 수 있어요. 맥에서 .NET 개발 환경이 필요할 때 쓸 만해요.",
+        "text": "1. *<https://github.com/gofiber/fiber|gofiber/fiber>* ⭐ 오늘 +385 · Go\nExpress 스타일 API로 Go 웹 서버를 만드는 Fasthttp 기반 웹 프레임워크예요. 라우팅·미들웨어·정적 파일 서빙에 WebSocket과 SSE를 지원하고, 기존 net/http 핸들러도 그대로 붙일 수 있어요. Node.js에서 Go로 넘어와 API 서버를 빠르게 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/icodehq/icode-dive|icodehq/icode-dive>* ⭐ 507 · 생긴 지 2일 · Go\n음성으로 데스크톱 조작과 Claude Code·Codex 같은 코딩 에이전트 호출을 한 흐름에서 처리하는 로컬 우선 컴퓨터 사용 하네스예요. 부작용이 있는 동작은 정책에 따라 승인을 받거나 실행 없이 계획만 보여 주고, 모든 단계를 로컬에 기록해요. 말로 에이전트에게 작업을 맡기고 싶을 때 쓸 만해요.",
+        "text": "2. *<https://github.com/xzx34/PaperDraw|xzx34/PaperDraw>* ⭐ 617 · 생긴 지 2일 · Python\nClaude Code나 Codex 같은 에이전트로 LaTeX 논문의 Figure 1, 실험 그림과 표를 그리는 하네스예요. 여러 모델이 따로 그린 초안 가운데 사람이 하나를 고르면 다듬고 교정한 뒤 논문에 넣어 줘요. 논문 그림을 여러 번 고쳐 가며 완성해야 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/TiElixir/blender-anything|TiElixir/blender-anything>* ⭐ 250 · 생긴 지 1일 · Python\n휴대폰으로 찍은 영상으로 공간을 실제 크기 그대로 Blender에 다시 만들어 주는 Claude Code 플러그인이에요. 카메라 경로를 풀고 조명을 맞추며, 각 물체가 측정한 것인지 추정한 것인지 오차와 함께 알려줘요. 방이나 매장, 건물 외관을 3D로 옮겨야 할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/google-gemini/gemini-skills|google-gemini/gemini-skills>* ⭐ 오늘 +265 · Python\nGemini API · SDK로 앱을 만들 때 최신 사용법과 모범 사례를 AI 코딩 에이전트에 넣어 주는 스킬 모음이에요. 텍스트 · 이미지 생성, RAG, Live API 같은 주제별 스킬을 Claude Code · Codex · Cursor에 플러그인으로 설치할 수 있어요. 에이전트가 Gemini API 코드를 옛날 방식으로 짤 때 붙여 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/kunchenguid/reav|kunchenguid/reav>* ⭐ 300 · 생긴 지 5일 · Python\n영상의 컷, 화면 구성, 음향 같은 연출을 타임코드 근거와 함께 분석하는 에이전트 스킬이에요. 컷 수·샷 길이·음량을 측정해 스튜디오 화면과 분석 문서를 만들고, 비슷한 영상을 만들 수 있는 레시피도 써 줘요. 레퍼런스 영상의 편집 방식을 데이터로 파악하고 싶을 때 쓸 만해요.",
+        "text": "4. *<https://github.com/web-casa/divemakeup|web-casa/divemakeup>* ⭐ 170 · 생긴 지 1일 · Go\n화면을 보면서 음성과 실시간 주석으로 데스크톱 작업을 안내하는 Go 기반 AI 튜터 겸 Computer Use 에이전트예요. 기본은 읽기 전용이고, MCP 서버로 Claude Desktop·Cursor·Codex에 붙일 수 있어요. 에이전트에 화면 관찰과 승인 기반 데스크톱 조작을 더할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/n4wmachine/creator-distill|n4wmachine/creator-distill>* ⭐ 114 · 생긴 지 2일 · Python\n유튜브 채널 영상을 추출해서 크리에이터의 판단 규칙과 플레이북을 지식 베이스로 정리해 주는 에이전트 스킬이에요. yt-dlp로 자막을 뽑고, 새 영상만 골라 증분 업데이트하는 기능도 지원해요. 현장 전문가의 노하우를 Claude Code에서 /creator 명령으로 불러와 내 계획을 검토받고 싶을 때 쓸 만해요.",
+        "text": "5. *<https://github.com/voyager-so/physika|voyager-so/physika>* ⭐ 320 · 생긴 지 2일 · Python\nBlender용 강체 · 파괴 물리 엔진으로, Claude Code 같은 코딩 에이전트가 장면을 만들고 베이크한 뒤 프레임을 보며 고치게 해요. 재질 프리셋 파괴, 파편 · 먼지, JSON 오류 보고를 지원해요. 에이전트로 3D 파괴 장면을 자동 제작할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,17 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/aquasecurity/trivy|aquasecurity/trivy>* ⭐ 오늘 +48 · Go\n컨테이너 이미지, 파일시스템, Git 저장소, 쿠버네티스 등을 검사하는 보안 스캐너예요. 알려진 취약점(CVE), IaC 설정 오류, 시크릿 노출, 라이선스를 찾고 SBOM도 만들어 줘요. brew나 Docker로 바로 설치할 수 있고 GitHub Actions와도 연동돼서 CI에서 보안 점검을 자동화할 때 쓸 만해요.",
+        "text": "6. *<https://github.com/Prithvi-Web/cinematic-city-blender|Prithvi-Web/cinematic-city-blender>* ⭐ 228 · 생긴 지 2일 · Python\nBlender 장면을 코드로 만들어 실사풍 영상을 렌더링하는 Claude Code 스킬이에요. 실제 영상에서 카메라와 태양 방향을 찾아내는 도구, 재질 49종과 지붕 소품 35종, 렌더 스크립트를 담고 있어요. 코드로 3D 장면이나 시네마틱 컷을 만들 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "7. *<https://github.com/nafisfaysal/OpenSkydive|nafisfaysal/OpenSkydive>* ⭐ 142 · 생긴 지 3일 · Swift\nmacOS에서 음성이나 텍스트로 요청하면 화면을 읽고 클릭 대상을 보여 준 뒤 승인을 받아 실행하는 데스크톱 제어 도구예요. Apple Intelligence·Qwen·Ollama로 로컬 실행하거나 OpenAI·Claude·Gemini를 연결할 수 있어요. Mac 반복 작업을 자동화해 볼 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -84,5 +84,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 17일(목)*\n\n1. *<https://github.com/lymvista/DeskDive|lymvista/DeskDive>* ⭐ 1,154 · 생긴 지 2일 · Rust\nAI 모델이 화면을 캡처하고 마우스·키보드를 직접 조작하게 해 주는 Rust 데스크톱 제어 도구예요. DeepSeek, Gemini, Ollama, OpenAI 호환 엔드포인트를 지원하고 Claude Code·Codex용 MCP 서버를 내장했어요. 즉시 중단 기능과 위험 동작 확인 단계가 있어 에이전트에게 데스크톱 작업을 맡길 때 쓸 만해요.\n\n2. *<https://github.com/Zaneris/passenger|Zaneris/passenger>* ⭐ 오늘 +523 · C#\nC#·.NET용 무료 오픈소스 IDE로, 윈도우·macOS·리눅스에서 돌아가요. 되감기 디버깅과 핫 리로드, CPU·메모리 프로파일러, XAML 미리보기를 지원하고 MCP로 코딩 에이전트도 붙일 수 있어요. 맥에서 .NET 개발 환경이 필요할 때 쓸 만해요.\n\n3. *<https://github.com/icodehq/icode-dive|icodehq/icode-dive>* ⭐ 507 · 생긴 지 2일 · Go\n음성으로 데스크톱 조작과 Claude Code·Codex 같은 코딩 에이전트 호출을 한 흐름에서 처리하는 로컬 우선 컴퓨터 사용 하네스예요. 부작용이 있는 동작은 정책에 따라 승인을 받거나 실행 없이 계획만 보여 주고, 모든 단계를 로컬에 기록해요. 말로 에이전트에게 작업을 맡기고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/TiElixir/blender-anything|TiElixir/blender-anything>* ⭐ 250 · 생긴 지 1일 · Python\n휴대폰으로 찍은 영상으로 공간을 실제 크기 그대로 Blender에 다시 만들어 주는 Claude Code 플러그인이에요. 카메라 경로를 풀고 조명을 맞추며, 각 물체가 측정한 것인지 추정한 것인지 오차와 함께 알려줘요. 방이나 매장, 건물 외관을 3D로 옮겨야 할 때 쓸 만해요.\n\n5. *<https://github.com/kunchenguid/reav|kunchenguid/reav>* ⭐ 300 · 생긴 지 5일 · Python\n영상의 컷, 화면 구성, 음향 같은 연출을 타임코드 근거와 함께 분석하는 에이전트 스킬이에요. 컷 수·샷 길이·음량을 측정해 스튜디오 화면과 분석 문서를 만들고, 비슷한 영상을 만들 수 있는 레시피도 써 줘요. 레퍼런스 영상의 편집 방식을 데이터로 파악하고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/n4wmachine/creator-distill|n4wmachine/creator-distill>* ⭐ 114 · 생긴 지 2일 · Python\n유튜브 채널 영상을 추출해서 크리에이터의 판단 규칙과 플레이북을 지식 베이스로 정리해 주는 에이전트 스킬이에요. yt-dlp로 자막을 뽑고, 새 영상만 골라 증분 업데이트하는 기능도 지원해요. 현장 전문가의 노하우를 Claude Code에서 /creator 명령으로 불러와 내 계획을 검토받고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/aquasecurity/trivy|aquasecurity/trivy>* ⭐ 오늘 +48 · Go\n컨테이너 이미지, 파일시스템, Git 저장소, 쿠버네티스 등을 검사하는 보안 스캐너예요. 알려진 취약점(CVE), IaC 설정 오류, 시크릿 노출, 라이선스를 찾고 SBOM도 만들어 줘요. brew나 Docker로 바로 설치할 수 있고 GitHub Actions와도 연동돼서 CI에서 보안 점검을 자동화할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 18일(금)*\n\n1. *<https://github.com/gofiber/fiber|gofiber/fiber>* ⭐ 오늘 +385 · Go\nExpress 스타일 API로 Go 웹 서버를 만드는 Fasthttp 기반 웹 프레임워크예요. 라우팅·미들웨어·정적 파일 서빙에 WebSocket과 SSE를 지원하고, 기존 net/http 핸들러도 그대로 붙일 수 있어요. Node.js에서 Go로 넘어와 API 서버를 빠르게 만들 때 쓸 만해요.\n\n2. *<https://github.com/xzx34/PaperDraw|xzx34/PaperDraw>* ⭐ 617 · 생긴 지 2일 · Python\nClaude Code나 Codex 같은 에이전트로 LaTeX 논문의 Figure 1, 실험 그림과 표를 그리는 하네스예요. 여러 모델이 따로 그린 초안 가운데 사람이 하나를 고르면 다듬고 교정한 뒤 논문에 넣어 줘요. 논문 그림을 여러 번 고쳐 가며 완성해야 할 때 쓸 만해요.\n\n3. *<https://github.com/google-gemini/gemini-skills|google-gemini/gemini-skills>* ⭐ 오늘 +265 · Python\nGemini API · SDK로 앱을 만들 때 최신 사용법과 모범 사례를 AI 코딩 에이전트에 넣어 주는 스킬 모음이에요. 텍스트 · 이미지 생성, RAG, Live API 같은 주제별 스킬을 Claude Code · Codex · Cursor에 플러그인으로 설치할 수 있어요. 에이전트가 Gemini API 코드를 옛날 방식으로 짤 때 붙여 쓸 만해요.\n\n4. *<https://github.com/web-casa/divemakeup|web-casa/divemakeup>* ⭐ 170 · 생긴 지 1일 · Go\n화면을 보면서 음성과 실시간 주석으로 데스크톱 작업을 안내하는 Go 기반 AI 튜터 겸 Computer Use 에이전트예요. 기본은 읽기 전용이고, MCP 서버로 Claude Desktop·Cursor·Codex에 붙일 수 있어요. 에이전트에 화면 관찰과 승인 기반 데스크톱 조작을 더할 때 쓸 만해요.\n\n5. *<https://github.com/voyager-so/physika|voyager-so/physika>* ⭐ 320 · 생긴 지 2일 · Python\nBlender용 강체 · 파괴 물리 엔진으로, Claude Code 같은 코딩 에이전트가 장면을 만들고 베이크한 뒤 프레임을 보며 고치게 해요. 재질 프리셋 파괴, 파편 · 먼지, JSON 오류 보고를 지원해요. 에이전트로 3D 파괴 장면을 자동 제작할 때 쓸 만해요.\n\n6. *<https://github.com/Prithvi-Web/cinematic-city-blender|Prithvi-Web/cinematic-city-blender>* ⭐ 228 · 생긴 지 2일 · Python\nBlender 장면을 코드로 만들어 실사풍 영상을 렌더링하는 Claude Code 스킬이에요. 실제 영상에서 카메라와 태양 방향을 찾아내는 도구, 재질 49종과 지붕 소품 35종, 렌더 스크립트를 담고 있어요. 코드로 3D 장면이나 시네마틱 컷을 만들 때 쓸 만해요.\n\n7. *<https://github.com/nafisfaysal/OpenSkydive|nafisfaysal/OpenSkydive>* ⭐ 142 · 생긴 지 3일 · Swift\nmacOS에서 음성이나 텍스트로 요청하면 화면을 읽고 클릭 대상을 보여 준 뒤 승인을 받아 실행하는 데스크톱 제어 도구예요. Apple Intelligence·Qwen·Ollama로 로컬 실행하거나 OpenAI·Claude·Gemini를 연결할 수 있어요. Mac 반복 작업을 자동화해 볼 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
