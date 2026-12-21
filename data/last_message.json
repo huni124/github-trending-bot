@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 18일(금)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 21일(월)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/gofiber/fiber|gofiber/fiber>* ⭐ 오늘 +385 · Go\nExpress 스타일 API로 Go 웹 서버를 만드는 Fasthttp 기반 웹 프레임워크예요. 라우팅·미들웨어·정적 파일 서빙에 WebSocket과 SSE를 지원하고, 기존 net/http 핸들러도 그대로 붙일 수 있어요. Node.js에서 Go로 넘어와 API 서버를 빠르게 만들 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/xzx34/PaperDraw|xzx34/PaperDraw>* ⭐ 617 · 생긴 지 2일 · Python\nClaude Code나 Codex 같은 에이전트로 LaTeX 논문의 Figure 1, 실험 그림과 표를 그리는 하네스예요. 여러 모델이 따로 그린 초안 가운데 사람이 하나를 고르면 다듬고 교정한 뒤 논문에 넣어 줘요. 논문 그림을 여러 번 고쳐 가며 완성해야 할 때 쓸 만해요.",
+        "text": "1. *<https://github.com/Leonxlnx/cinetic|Leonxlnx/cinetic>* ⭐ 오늘 +1,369 · TypeScript\n코딩 에이전트가 출시 영상이나 기능 데모 같은 모션 디자인 영상을 코드로 만들게 해 주는 스킬이에요. 대본 작성, 애니메이션, 음악 편집, 내보내기 점검을 도와주고 수정할 수 있는 소스 코드도 함께 줘요. Claude Code나 Codex로 제품 소개 영상을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/google-gemini/gemini-skills|google-gemini/gemini-skills>* ⭐ 오늘 +265 · Python\nGemini API · SDK로 앱을 만들 때 최신 사용법과 모범 사례를 AI 코딩 에이전트에 넣어 주는 스킬 모음이에요. 텍스트 · 이미지 생성, RAG, Live API 같은 주제별 스킬을 Claude Code · Codex · Cursor에 플러그인으로 설치할 수 있어요. 에이전트가 Gemini API 코드를 옛날 방식으로 짤 때 붙여 쓸 만해요.",
+        "text": "2. *<https://github.com/Bndrwe/bob|Bndrwe/bob>* ⭐ 2,373 · 생긴 지 3일 · Python\nAI 에이전트가 짧은 스크립트로 3D 모델링, 조명, 패스 트레이싱 렌더링을 하는 의존성 없는 단일 바이너리 도구예요. 부품마다 닫힌 솔리드 여부, 구멍, 부피 같은 검사 결과를 돌려주고 GLB·STL·OBJ 내보내기와 MCP 서버를 지원해요. 에이전트에게 3D 프린트용 부품이나 제품 렌더 이미지를 맡길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/web-casa/divemakeup|web-casa/divemakeup>* ⭐ 170 · 생긴 지 1일 · Go\n화면을 보면서 음성과 실시간 주석으로 데스크톱 작업을 안내하는 Go 기반 AI 튜터 겸 Computer Use 에이전트예요. 기본은 읽기 전용이고, MCP 서버로 Claude Desktop·Cursor·Codex에 붙일 수 있어요. 에이전트에 화면 관찰과 승인 기반 데스크톱 조작을 더할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/debpalash/VoiceStudio|debpalash/VoiceStudio>* ⭐ 오늘 +659 · Python\n음성 복제, 음성 디자인, 영상 더빙, 받아쓰기·전사를 내 기기에서 로컬로 돌리는 음성 AI 스튜디오예요. 로컬 API와 MCP, 감시 폴더로 작업을 자동화할 수 있어요. 기본 모델 가중치는 비상업 라이선스라 내부 음성 작업이나 데모에 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/voyager-so/physika|voyager-so/physika>* ⭐ 320 · 생긴 지 2일 · Python\nBlender용 강체 · 파괴 물리 엔진으로, Claude Code 같은 코딩 에이전트가 장면을 만들고 베이크한 뒤 프레임을 보며 고치게 해요. 재질 프리셋 파괴, 파편 · 먼지, JSON 오류 보고를 지원해요. 에이전트로 3D 파괴 장면을 자동 제작할 때 쓸 만해요.",
+        "text": "4. *<https://github.com/sickn33/agentic-awesome-skills|sickn33/agentic-awesome-skills>* ⭐ 오늘 +613 · Python\nClaude Code, Codex, Cursor, Gemini CLI 같은 AI 코딩 에이전트에 설치해 쓰는 SKILL.md 스킬 라이브러리예요. PR 리뷰부터 DB 마이그레이션 계획까지 3,800개가 넘는 스킬을 담았고, AAS Core로 카탈로그 검색과 설치 계획 미리보기를 지원해요. 에이전트에 반복 작업 방식을 붙이고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/Prithvi-Web/cinematic-city-blender|Prithvi-Web/cinematic-city-blender>* ⭐ 228 · 생긴 지 2일 · Python\nBlender 장면을 코드로 만들어 실사풍 영상을 렌더링하는 Claude Code 스킬이에요. 실제 영상에서 카메라와 태양 방향을 찾아내는 도구, 재질 49종과 지붕 소품 35종, 렌더 스크립트를 담고 있어요. 코드로 3D 장면이나 시네마틱 컷을 만들 때 쓸 만해요.",
+        "text": "5. *<https://github.com/openhackai/OpenHack|openhackai/OpenHack>* ⭐ 오늘 +511 · TypeScript\n로컬에서 돌리는 AI 보안 스캐너예요. 소스 코드를 리뷰해 검증된 취약점과 PoC를 보여 주고, 권한을 받은 웹 앱은 Docker 샌드박스에서 외부 점검해요. Claude Code·Codex 로그인이나 API 키로 연결해 우리 코드의 취약점을 점검할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,37 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/nafisfaysal/OpenSkydive|nafisfaysal/OpenSkydive>* ⭐ 142 · 생긴 지 3일 · Swift\nmacOS에서 음성이나 텍스트로 요청하면 화면을 읽고 클릭 대상을 보여 준 뒤 승인을 받아 실행하는 데스크톱 제어 도구예요. Apple Intelligence·Qwen·Ollama로 로컬 실행하거나 OpenAI·Claude·Gemini를 연결할 수 있어요. Mac 반복 작업을 자동화해 볼 때 쓸 만해요.",
+        "text": "6. *<https://github.com/HiveForensics-AI/knolo-core|HiveForensics-AI/knolo-core>* ⭐ 오늘 +327 · JavaScript\nAI 에이전트끼리 지식을 나눌 수 있게 지식을 검증 가능한 Knowledge Image 파일로 묶어 주는 프레임워크예요. 다이제스트로 고정한 이미지를 MCP로 로컬에 마운트하고, 쿼리마다 영수증을 남겨 어떤 근거를 썼는지 확인할 수 있어요. 벡터 DB 없이 에이전트 지식을 재현 가능하게 관리하고 싶을 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "7. *<https://github.com/1jehuang/jcode|1jehuang/jcode>* ⭐ 오늘 +180 · Rust\nRust로 만든 코딩 에이전트 하네스예요. 백그라운드 프로세스 하나를 공유해 여러 에이전트를 병렬로 돌리고, 같은 저장소에서 작업하는 에이전트끼리 파일 변경 알림과 메시지를 주고받게 해 줘요. 여러 에이전트를 동시에 띄워 협업시키는 개발 워크플로에 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "8. *<https://github.com/tt-a1i/html-canvas|tt-a1i/html-canvas>* ⭐ 194 · 생긴 지 2일 · JavaScript\n여러 HTML 프로토타입을 로컬 캔버스에 나란히 놓고 비교하면서, 원하는 위치에 피드백을 핀으로 남기는 도구예요. 남긴 피드백은 코딩 에이전트가 feedback.md나 CLI로 읽을 수 있고, 리뷰를 HTML 파일 하나로 내보낼 수도 있어요. 에이전트가 만든 UI 시안을 고르고 다음 버전을 맡길 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "9. *<https://github.com/DanteboIz420/immersive-section-skill|DanteboIz420/immersive-section-skill>* ⭐ 226 · 생긴 지 3일\n참고 이미지 한 장과 대충 적은 아이디어로 스크롤에 따라 움직이는 3D 웹사이트 섹션을 만들어 주는 Claude·ChatGPT용 스킬이에요. Claude Code 플러그인이나 npx skills로 설치할 수 있고, 모바일과 모션 줄이기 설정도 지원해요. 랜딩 페이지에 인상적인 스크롤 연출을 빠르게 넣고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -84,5 +104,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 18일(금)*\n\n1. *<https://github.com/gofiber/fiber|gofiber/fiber>* ⭐ 오늘 +385 · Go\nExpress 스타일 API로 Go 웹 서버를 만드는 Fasthttp 기반 웹 프레임워크예요. 라우팅·미들웨어·정적 파일 서빙에 WebSocket과 SSE를 지원하고, 기존 net/http 핸들러도 그대로 붙일 수 있어요. Node.js에서 Go로 넘어와 API 서버를 빠르게 만들 때 쓸 만해요.\n\n2. *<https://github.com/xzx34/PaperDraw|xzx34/PaperDraw>* ⭐ 617 · 생긴 지 2일 · Python\nClaude Code나 Codex 같은 에이전트로 LaTeX 논문의 Figure 1, 실험 그림과 표를 그리는 하네스예요. 여러 모델이 따로 그린 초안 가운데 사람이 하나를 고르면 다듬고 교정한 뒤 논문에 넣어 줘요. 논문 그림을 여러 번 고쳐 가며 완성해야 할 때 쓸 만해요.\n\n3. *<https://github.com/google-gemini/gemini-skills|google-gemini/gemini-skills>* ⭐ 오늘 +265 · Python\nGemini API · SDK로 앱을 만들 때 최신 사용법과 모범 사례를 AI 코딩 에이전트에 넣어 주는 스킬 모음이에요. 텍스트 · 이미지 생성, RAG, Live API 같은 주제별 스킬을 Claude Code · Codex · Cursor에 플러그인으로 설치할 수 있어요. 에이전트가 Gemini API 코드를 옛날 방식으로 짤 때 붙여 쓸 만해요.\n\n4. *<https://github.com/web-casa/divemakeup|web-casa/divemakeup>* ⭐ 170 · 생긴 지 1일 · Go\n화면을 보면서 음성과 실시간 주석으로 데스크톱 작업을 안내하는 Go 기반 AI 튜터 겸 Computer Use 에이전트예요. 기본은 읽기 전용이고, MCP 서버로 Claude Desktop·Cursor·Codex에 붙일 수 있어요. 에이전트에 화면 관찰과 승인 기반 데스크톱 조작을 더할 때 쓸 만해요.\n\n5. *<https://github.com/voyager-so/physika|voyager-so/physika>* ⭐ 320 · 생긴 지 2일 · Python\nBlender용 강체 · 파괴 물리 엔진으로, Claude Code 같은 코딩 에이전트가 장면을 만들고 베이크한 뒤 프레임을 보며 고치게 해요. 재질 프리셋 파괴, 파편 · 먼지, JSON 오류 보고를 지원해요. 에이전트로 3D 파괴 장면을 자동 제작할 때 쓸 만해요.\n\n6. *<https://github.com/Prithvi-Web/cinematic-city-blender|Prithvi-Web/cinematic-city-blender>* ⭐ 228 · 생긴 지 2일 · Python\nBlender 장면을 코드로 만들어 실사풍 영상을 렌더링하는 Claude Code 스킬이에요. 실제 영상에서 카메라와 태양 방향을 찾아내는 도구, 재질 49종과 지붕 소품 35종, 렌더 스크립트를 담고 있어요. 코드로 3D 장면이나 시네마틱 컷을 만들 때 쓸 만해요.\n\n7. *<https://github.com/nafisfaysal/OpenSkydive|nafisfaysal/OpenSkydive>* ⭐ 142 · 생긴 지 3일 · Swift\nmacOS에서 음성이나 텍스트로 요청하면 화면을 읽고 클릭 대상을 보여 준 뒤 승인을 받아 실행하는 데스크톱 제어 도구예요. Apple Intelligence·Qwen·Ollama로 로컬 실행하거나 OpenAI·Claude·Gemini를 연결할 수 있어요. Mac 반복 작업을 자동화해 볼 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 21일(월)*\n\n1. *<https://github.com/Leonxlnx/cinetic|Leonxlnx/cinetic>* ⭐ 오늘 +1,369 · TypeScript\n코딩 에이전트가 출시 영상이나 기능 데모 같은 모션 디자인 영상을 코드로 만들게 해 주는 스킬이에요. 대본 작성, 애니메이션, 음악 편집, 내보내기 점검을 도와주고 수정할 수 있는 소스 코드도 함께 줘요. Claude Code나 Codex로 제품 소개 영상을 만들 때 쓸 만해요.\n\n2. *<https://github.com/Bndrwe/bob|Bndrwe/bob>* ⭐ 2,373 · 생긴 지 3일 · Python\nAI 에이전트가 짧은 스크립트로 3D 모델링, 조명, 패스 트레이싱 렌더링을 하는 의존성 없는 단일 바이너리 도구예요. 부품마다 닫힌 솔리드 여부, 구멍, 부피 같은 검사 결과를 돌려주고 GLB·STL·OBJ 내보내기와 MCP 서버를 지원해요. 에이전트에게 3D 프린트용 부품이나 제품 렌더 이미지를 맡길 때 쓸 만해요.\n\n3. *<https://github.com/debpalash/VoiceStudio|debpalash/VoiceStudio>* ⭐ 오늘 +659 · Python\n음성 복제, 음성 디자인, 영상 더빙, 받아쓰기·전사를 내 기기에서 로컬로 돌리는 음성 AI 스튜디오예요. 로컬 API와 MCP, 감시 폴더로 작업을 자동화할 수 있어요. 기본 모델 가중치는 비상업 라이선스라 내부 음성 작업이나 데모에 쓸 만해요.\n\n4. *<https://github.com/sickn33/agentic-awesome-skills|sickn33/agentic-awesome-skills>* ⭐ 오늘 +613 · Python\nClaude Code, Codex, Cursor, Gemini CLI 같은 AI 코딩 에이전트에 설치해 쓰는 SKILL.md 스킬 라이브러리예요. PR 리뷰부터 DB 마이그레이션 계획까지 3,800개가 넘는 스킬을 담았고, AAS Core로 카탈로그 검색과 설치 계획 미리보기를 지원해요. 에이전트에 반복 작업 방식을 붙이고 싶을 때 쓸 만해요.\n\n5. *<https://github.com/openhackai/OpenHack|openhackai/OpenHack>* ⭐ 오늘 +511 · TypeScript\n로컬에서 돌리는 AI 보안 스캐너예요. 소스 코드를 리뷰해 검증된 취약점과 PoC를 보여 주고, 권한을 받은 웹 앱은 Docker 샌드박스에서 외부 점검해요. Claude Code·Codex 로그인이나 API 키로 연결해 우리 코드의 취약점을 점검할 때 쓸 만해요.\n\n6. *<https://github.com/HiveForensics-AI/knolo-core|HiveForensics-AI/knolo-core>* ⭐ 오늘 +327 · JavaScript\nAI 에이전트끼리 지식을 나눌 수 있게 지식을 검증 가능한 Knowledge Image 파일로 묶어 주는 프레임워크예요. 다이제스트로 고정한 이미지를 MCP로 로컬에 마운트하고, 쿼리마다 영수증을 남겨 어떤 근거를 썼는지 확인할 수 있어요. 벡터 DB 없이 에이전트 지식을 재현 가능하게 관리하고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/1jehuang/jcode|1jehuang/jcode>* ⭐ 오늘 +180 · Rust\nRust로 만든 코딩 에이전트 하네스예요. 백그라운드 프로세스 하나를 공유해 여러 에이전트를 병렬로 돌리고, 같은 저장소에서 작업하는 에이전트끼리 파일 변경 알림과 메시지를 주고받게 해 줘요. 여러 에이전트를 동시에 띄워 협업시키는 개발 워크플로에 쓸 만해요.\n\n8. *<https://github.com/tt-a1i/html-canvas|tt-a1i/html-canvas>* ⭐ 194 · 생긴 지 2일 · JavaScript\n여러 HTML 프로토타입을 로컬 캔버스에 나란히 놓고 비교하면서, 원하는 위치에 피드백을 핀으로 남기는 도구예요. 남긴 피드백은 코딩 에이전트가 feedback.md나 CLI로 읽을 수 있고, 리뷰를 HTML 파일 하나로 내보낼 수도 있어요. 에이전트가 만든 UI 시안을 고르고 다음 버전을 맡길 때 쓸 만해요.\n\n9. *<https://github.com/DanteboIz420/immersive-section-skill|DanteboIz420/immersive-section-skill>* ⭐ 226 · 생긴 지 3일\n참고 이미지 한 장과 대충 적은 아이디어로 스크롤에 따라 움직이는 3D 웹사이트 섹션을 만들어 주는 Claude·ChatGPT용 스킬이에요. Claude Code 플러그인이나 npx skills로 설치할 수 있고, 모바일과 모션 줄이기 설정도 지원해요. 랜딩 페이지에 인상적인 스크롤 연출을 빠르게 넣고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
