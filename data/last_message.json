@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 23일(수)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 24일(목)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/NVIDIA/NOCA|NVIDIA/NOCA>* ⭐ 오늘 +2,518 · Python\n격리된 VM에서 데스크톱·브라우저·터미널 작업을 수행하는 컴퓨터 사용 에이전트와 CLI예요. 계획과 실행에 쓸 모델을 따로 정할 수 있고, 도구 승인과 기록된 행동 로그를 CLI로 확인할 수 있어요. 에이전트 보안 정책이나 모델별 컴퓨터 사용 성능을 실험해 볼 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill>* ⭐ 오늘 +432 · Python\nAI 코딩 에이전트에 UI/UX 디자인 지식을 붙여 주는 스킬이에요. 프로젝트 요구사항을 분석해 레이아웃 패턴, 스타일, 색상 팔레트, 폰트 조합, 피해야 할 패턴과 출시 전 체크리스트까지 갖춘 디자인 시스템을 만들어 줘요. 에이전트로 랜딩 페이지나 화면을 만들 때 디자인 방향을 잡기 좋아요.",
+        "text": "1. *<https://github.com/alibaba/open-code-review|alibaba/open-code-review>* ⭐ 오늘 +414 · Go\nGit diff를 읽어 LLM 에이전트가 줄 단위 리뷰 코멘트를 남겨 주는 AI 코드 리뷰 CLI예요. 결정적 파이프라인으로 파일 선택·규칙 매칭을 하고, Claude Code·Codex용 스킬과 ocr scan 전체 파일 점검도 지원해요. 큰 변경도 빠짐없이 리뷰하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/kalil0321/reverse-api-engineer|kalil0321/reverse-api-engineer>* ⭐ 오늘 +324 · Python\n웹사이트에서 오가는 네트워크 트래픽을 HAR로 캡처해서 타입이 있는 API 클라이언트 코드를 만들어 주는 CLI예요. 브라우저는 직접 조작해도 되고 AI 에이전트에게 맡겨도 돼요. Python, TypeScript, Go 등 여러 언어로 뽑을 수 있어요. 공식 API가 없는 사이트를 Claude Code나 Codex에서 연동할 때 쓸 만해요.",
+        "text": "2. *<https://github.com/mrdoob/three.js|mrdoob/three.js>* ⭐ 오늘 +150 · JavaScript\n브라우저에서 3D 장면을 만들고 렌더링하는 범용 JavaScript 라이브러리예요. WebGL · WebGPU 렌더러를 기본으로 지원하고, SVG · CSS3D 렌더러는 애드온으로 쓸 수 있어요. 웹 서비스에 3D 시각화나 인터랙티브 그래픽을 넣을 때 npm으로 바로 설치해 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/earendil-works/pi|earendil-works/pi>* ⭐ 오늘 +321 · TypeScript\n확장 · 스킬 · 프롬프트 템플릿으로 내 워크플로에 맞게 고쳐 쓰는 터미널 코딩 에이전트 CLI예요. 여러 LLM 제공자를 하나로 묶은 API와 에이전트 런타임, TUI 라이브러리도 함께 들어 있어요. 대화형으로 쓰거나 JSON · RPC 모드로 자동화할 때, 직접 에이전트를 만들 때 쓸 만해요.",
+        "text": "3. *<https://github.com/n8n-io/n8n|n8n-io/n8n>* ⭐ 오늘 +139 · TypeScript\n비주얼 캔버스와 코드를 섞어 워크플로와 AI 에이전트를 만드는 자동화 플랫폼이에요. JavaScript·Python 코드, 1500개 이상의 연동, Docker 셀프호스팅을 지원해요. 사내 업무를 자동화하거나 AI 에이전트를 기존 시스템에 연결할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/Jakubantalik/transitions.dev|Jakubantalik/transitions.dev>* ⭐ 오늘 +127 · HTML\n복사해서 바로 붙일 수 있는 CSS 트랜지션 모음이고, CLI와 에이전트 스킬로도 받아 쓸 수 있어요. 스킬을 설치하면 Claude Code·Cursor 같은 코딩 에이전트가 프로젝트에 모션을 직접 적용하고, Refine 패널로 기존 트랜지션도 다듬을 수 있어요. UI 인터랙션을 빠르게 손볼 때 쓸 만해요.",
+        "text": "4. *<https://github.com/thom-heinrich/piratecontextprotocol|thom-heinrich/piratecontextprotocol>* ⭐ 503 · 생긴 지 4일 · Python\n평범한 HTTPS 링크만으로 AI 에이전트가 내 앱의 데이터를 읽고 바꾸게 해 주는 PCP 프로토콜 서버예요. 링크마다 읽기·쓰기 권한을 정하고 언제든 회수할 수 있어요. MCP 결과나 JSON API도 연결할 수 있어요. 플러그인 없이 웹 도구만 있는 에이전트에 데이터를 넘길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/google/skills|google/skills>* ⭐ 오늘 +117 · Python\nGoogle Cloud, GKE, Gemini API 같은 Google 제품을 다루는 AI 코딩 에이전트용 스킬 모음이에요. npx skills add 명령 하나로 필요한 스킬만 골라 설치할 수 있고, 인프라 구성부터 장애 진단, 에이전트 배포까지 폭넓게 다뤄요. 에이전트에게 GCP 작업이나 트러블슈팅을 맡길 때 쓸 만해요.",
+        "text": "5. *<https://github.com/OnlyTerp/TerpPilot|OnlyTerp/TerpPilot>* ⭐ 178 · 생긴 지 2일 · Python\nWindows 앱의 버튼과 입력란을 읽어 음성 명령대로 대신 조작해 주는 오픈소스 음성 비서예요. Claude·ChatGPT 플랜이나 로컬 모델로 돌아가고, 보내기·삭제 같은 작업은 먼저 확인을 받아요. 말로 반복 업무를 처리하거나 Codex에 일을 넘길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/zhu-j-faceonlive/Chotu-TTS|zhu-j-faceonlive/Chotu-TTS>* ⭐ 303 · 생긴 지 3일 · JavaScript\n1MB 크기의 영어 스트리밍 TTS 모델과 Python · 브라우저용 래퍼예요. GPU 없이 CPU 한 코어에서 오프라인으로 돌아가고, OpenAI 호환 음성 엔드포인트 서버 예제도 들어 있어요. LLM 답변을 생성 중에 바로 읽어 주는 음성 에이전트를 만들 때 쓸 만해요.",
+        "text": "6. *<https://github.com/gwevans/skills|gwevans/skills>* ⭐ 105 · 생긴 지 2일\n코딩 에이전트에 붙여 쓰는 스킬 모음이에요. 지금은 deslop-ui 스킬이 들어 있는데, AI가 만든 UI에서 군더더기를 걷어 내도록 글은 줄이고 테두리는 덜 쓰고 레이아웃은 더 낫게 잡는 규칙을 담았어요. npx 명령 한 줄로 설치할 수 있어서 에이전트가 만든 화면을 깔끔하게 다듬고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/MiG-NJU/MiniSkydive|MiG-NJU/MiniSkydive>* ⭐ 675 · 생긴 지 7일 · Python\n음성으로 지시하면 화면을 보면서 마우스·키보드를 실시간으로 조작하는 데스크톱 에이전트예요. OpenAI 호환 비전 LLM, OpenAI Realtime, Gemini Live API를 연결할 수 있고 MCP·스킬 플러그인도 들어 있어요. 코딩 에이전트에 컴퓨터 조작 기능을 붙이고 싶을 때 쓸 만해요.",
+        "text": "7. *<https://github.com/myzhao0114-del/automatic-word|myzhao0114-del/automatic-word>* ⭐ 103 · 생긴 지 2일 · Python\nAI가 Word 문서의 제목·본문·참고문헌 등 구조를 인식한 뒤 변경 내용 추적 모드에서 규격에 맞춰 단계별로 서식을 고치는 도구예요. SCI·APA7·졸업논문·공문 프리셋과 Claude Code·Codex용 스킬·MCP를 지원해요. 논문 투고 서식을 맞출 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/PycKamil/skyfall|PycKamil/skyfall>* ⭐ 368 · 생긴 지 4일 · Swift\nGemma 4 E2B 모델로 macOS 화면을 읽고 다음 동작을 제안하는 로컬 컴퓨터 사용 에이전트예요. 접근성 트리와 스크린샷으로 클릭·입력을 계획하고, 실행 전에 앱별로 허용을 묻고 음성 입력도 지원해요. 화면 데이터를 클라우드에 보내지 않고 Mac 작업을 자동화하고 싶을 때 쓸 만해요.",
+        "text": "8. *<https://github.com/ycwdjb599-hub/anime-character-studio|ycwdjb599-hub/anime-character-studio>* ⭐ 321 · 생긴 지 7일 · Python\n원화나 턴어라운드 영상을 보고 편집 가능한 Blender 캐릭터를 만들어 주는 Codex 스킬이에요. 정면·사선·측면 렌더를 여러 각도로 점검하고 표정 테스트와 리깅 확인까지 단계별로 진행해요. 2D 캐릭터 그림을 Blender 3D 모델로 옮기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/Motionsites-AI/walk-in-skill|Motionsites-AI/walk-in-skill>* ⭐ 178 · 생긴 지 2일\nClaude Code·Codex·Cursor에서 스크롤하면 매장 안으로 걸어 들어가는 듯한 웹사이트를 만들어 주는 스킬이에요. 예제 사이트 여섯 개 중 맞는 동선을 골라 구간을 짜고, 직접 찍은 영상이나 임시 영상으로 사이트를 만들어요. 가게·헬스장·쇼룸 소개 페이지를 빨리 만들 때 쓸 만해요.",
+        "text": "9. *<https://github.com/cayden970207/nb3-pixel-scene-craft|cayden970207/nb3-pixel-scene-craft>* ⭐ 303 · 생긴 지 7일 · Python\nAI 코딩 에이전트에 붙여 3D 그레이박스나 2D 구도를 2:1 등각 픽셀 게임 장면으로 만드는 스킬이에요. 타일 단위 생성과 이음매 보정, 바닥을 건드리지 않는 소품 교체 패치를 지원해요. 픽셀 아트 게임 맵을 AI로 만들고 싶을 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/OskarGroth/ZeroKit|OskarGroth/ZeroKit>* ⭐ 235 · 생긴 지 6일 · Swift\nmacOS·iOS UI를 NSView·UIView 하나 안에서 Metal로 직접 그리는 Swift 라이브러리예요. Liquid Glass, 텍스트 편집기, 레이아웃 엔진을 담았고, 에이전트용 스킬과 MCP 검사기로 히트 영역과 접근성 트리를 확인할 수 있어요. 고주사율 커스텀 UI가 필요할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 23일(수)*\n\n1. *<https://github.com/NVIDIA/NOCA|NVIDIA/NOCA>* ⭐ 오늘 +2,518 · Python\n격리된 VM에서 데스크톱·브라우저·터미널 작업을 수행하는 컴퓨터 사용 에이전트와 CLI예요. 계획과 실행에 쓸 모델을 따로 정할 수 있고, 도구 승인과 기록된 행동 로그를 CLI로 확인할 수 있어요. 에이전트 보안 정책이나 모델별 컴퓨터 사용 성능을 실험해 볼 때 쓸 만해요.\n\n2. *<https://github.com/nextlevelbuilder/ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill>* ⭐ 오늘 +432 · Python\nAI 코딩 에이전트에 UI/UX 디자인 지식을 붙여 주는 스킬이에요. 프로젝트 요구사항을 분석해 레이아웃 패턴, 스타일, 색상 팔레트, 폰트 조합, 피해야 할 패턴과 출시 전 체크리스트까지 갖춘 디자인 시스템을 만들어 줘요. 에이전트로 랜딩 페이지나 화면을 만들 때 디자인 방향을 잡기 좋아요.\n\n3. *<https://github.com/kalil0321/reverse-api-engineer|kalil0321/reverse-api-engineer>* ⭐ 오늘 +324 · Python\n웹사이트에서 오가는 네트워크 트래픽을 HAR로 캡처해서 타입이 있는 API 클라이언트 코드를 만들어 주는 CLI예요. 브라우저는 직접 조작해도 되고 AI 에이전트에게 맡겨도 돼요. Python, TypeScript, Go 등 여러 언어로 뽑을 수 있어요. 공식 API가 없는 사이트를 Claude Code나 Codex에서 연동할 때 쓸 만해요.\n\n4. *<https://github.com/earendil-works/pi|earendil-works/pi>* ⭐ 오늘 +321 · TypeScript\n확장 · 스킬 · 프롬프트 템플릿으로 내 워크플로에 맞게 고쳐 쓰는 터미널 코딩 에이전트 CLI예요. 여러 LLM 제공자를 하나로 묶은 API와 에이전트 런타임, TUI 라이브러리도 함께 들어 있어요. 대화형으로 쓰거나 JSON · RPC 모드로 자동화할 때, 직접 에이전트를 만들 때 쓸 만해요.\n\n5. *<https://github.com/Jakubantalik/transitions.dev|Jakubantalik/transitions.dev>* ⭐ 오늘 +127 · HTML\n복사해서 바로 붙일 수 있는 CSS 트랜지션 모음이고, CLI와 에이전트 스킬로도 받아 쓸 수 있어요. 스킬을 설치하면 Claude Code·Cursor 같은 코딩 에이전트가 프로젝트에 모션을 직접 적용하고, Refine 패널로 기존 트랜지션도 다듬을 수 있어요. UI 인터랙션을 빠르게 손볼 때 쓸 만해요.\n\n6. *<https://github.com/google/skills|google/skills>* ⭐ 오늘 +117 · Python\nGoogle Cloud, GKE, Gemini API 같은 Google 제품을 다루는 AI 코딩 에이전트용 스킬 모음이에요. npx skills add 명령 하나로 필요한 스킬만 골라 설치할 수 있고, 인프라 구성부터 장애 진단, 에이전트 배포까지 폭넓게 다뤄요. 에이전트에게 GCP 작업이나 트러블슈팅을 맡길 때 쓸 만해요.\n\n7. *<https://github.com/zhu-j-faceonlive/Chotu-TTS|zhu-j-faceonlive/Chotu-TTS>* ⭐ 303 · 생긴 지 3일 · JavaScript\n1MB 크기의 영어 스트리밍 TTS 모델과 Python · 브라우저용 래퍼예요. GPU 없이 CPU 한 코어에서 오프라인으로 돌아가고, OpenAI 호환 음성 엔드포인트 서버 예제도 들어 있어요. LLM 답변을 생성 중에 바로 읽어 주는 음성 에이전트를 만들 때 쓸 만해요.\n\n8. *<https://github.com/MiG-NJU/MiniSkydive|MiG-NJU/MiniSkydive>* ⭐ 675 · 생긴 지 7일 · Python\n음성으로 지시하면 화면을 보면서 마우스·키보드를 실시간으로 조작하는 데스크톱 에이전트예요. OpenAI 호환 비전 LLM, OpenAI Realtime, Gemini Live API를 연결할 수 있고 MCP·스킬 플러그인도 들어 있어요. 코딩 에이전트에 컴퓨터 조작 기능을 붙이고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/PycKamil/skyfall|PycKamil/skyfall>* ⭐ 368 · 생긴 지 4일 · Swift\nGemma 4 E2B 모델로 macOS 화면을 읽고 다음 동작을 제안하는 로컬 컴퓨터 사용 에이전트예요. 접근성 트리와 스크린샷으로 클릭·입력을 계획하고, 실행 전에 앱별로 허용을 묻고 음성 입력도 지원해요. 화면 데이터를 클라우드에 보내지 않고 Mac 작업을 자동화하고 싶을 때 쓸 만해요.\n\n10. *<https://github.com/Motionsites-AI/walk-in-skill|Motionsites-AI/walk-in-skill>* ⭐ 178 · 생긴 지 2일\nClaude Code·Codex·Cursor에서 스크롤하면 매장 안으로 걸어 들어가는 듯한 웹사이트를 만들어 주는 스킬이에요. 예제 사이트 여섯 개 중 맞는 동선을 골라 구간을 짜고, 직접 찍은 영상이나 임시 영상으로 사이트를 만들어요. 가게·헬스장·쇼룸 소개 페이지를 빨리 만들 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 24일(목)*\n\n1. *<https://github.com/alibaba/open-code-review|alibaba/open-code-review>* ⭐ 오늘 +414 · Go\nGit diff를 읽어 LLM 에이전트가 줄 단위 리뷰 코멘트를 남겨 주는 AI 코드 리뷰 CLI예요. 결정적 파이프라인으로 파일 선택·규칙 매칭을 하고, Claude Code·Codex용 스킬과 ocr scan 전체 파일 점검도 지원해요. 큰 변경도 빠짐없이 리뷰하고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/mrdoob/three.js|mrdoob/three.js>* ⭐ 오늘 +150 · JavaScript\n브라우저에서 3D 장면을 만들고 렌더링하는 범용 JavaScript 라이브러리예요. WebGL · WebGPU 렌더러를 기본으로 지원하고, SVG · CSS3D 렌더러는 애드온으로 쓸 수 있어요. 웹 서비스에 3D 시각화나 인터랙티브 그래픽을 넣을 때 npm으로 바로 설치해 쓸 만해요.\n\n3. *<https://github.com/n8n-io/n8n|n8n-io/n8n>* ⭐ 오늘 +139 · TypeScript\n비주얼 캔버스와 코드를 섞어 워크플로와 AI 에이전트를 만드는 자동화 플랫폼이에요. JavaScript·Python 코드, 1500개 이상의 연동, Docker 셀프호스팅을 지원해요. 사내 업무를 자동화하거나 AI 에이전트를 기존 시스템에 연결할 때 쓸 만해요.\n\n4. *<https://github.com/thom-heinrich/piratecontextprotocol|thom-heinrich/piratecontextprotocol>* ⭐ 503 · 생긴 지 4일 · Python\n평범한 HTTPS 링크만으로 AI 에이전트가 내 앱의 데이터를 읽고 바꾸게 해 주는 PCP 프로토콜 서버예요. 링크마다 읽기·쓰기 권한을 정하고 언제든 회수할 수 있어요. MCP 결과나 JSON API도 연결할 수 있어요. 플러그인 없이 웹 도구만 있는 에이전트에 데이터를 넘길 때 쓸 만해요.\n\n5. *<https://github.com/OnlyTerp/TerpPilot|OnlyTerp/TerpPilot>* ⭐ 178 · 생긴 지 2일 · Python\nWindows 앱의 버튼과 입력란을 읽어 음성 명령대로 대신 조작해 주는 오픈소스 음성 비서예요. Claude·ChatGPT 플랜이나 로컬 모델로 돌아가고, 보내기·삭제 같은 작업은 먼저 확인을 받아요. 말로 반복 업무를 처리하거나 Codex에 일을 넘길 때 쓸 만해요.\n\n6. *<https://github.com/gwevans/skills|gwevans/skills>* ⭐ 105 · 생긴 지 2일\n코딩 에이전트에 붙여 쓰는 스킬 모음이에요. 지금은 deslop-ui 스킬이 들어 있는데, AI가 만든 UI에서 군더더기를 걷어 내도록 글은 줄이고 테두리는 덜 쓰고 레이아웃은 더 낫게 잡는 규칙을 담았어요. npx 명령 한 줄로 설치할 수 있어서 에이전트가 만든 화면을 깔끔하게 다듬고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/myzhao0114-del/automatic-word|myzhao0114-del/automatic-word>* ⭐ 103 · 생긴 지 2일 · Python\nAI가 Word 문서의 제목·본문·참고문헌 등 구조를 인식한 뒤 변경 내용 추적 모드에서 규격에 맞춰 단계별로 서식을 고치는 도구예요. SCI·APA7·졸업논문·공문 프리셋과 Claude Code·Codex용 스킬·MCP를 지원해요. 논문 투고 서식을 맞출 때 쓸 만해요.\n\n8. *<https://github.com/ycwdjb599-hub/anime-character-studio|ycwdjb599-hub/anime-character-studio>* ⭐ 321 · 생긴 지 7일 · Python\n원화나 턴어라운드 영상을 보고 편집 가능한 Blender 캐릭터를 만들어 주는 Codex 스킬이에요. 정면·사선·측면 렌더를 여러 각도로 점검하고 표정 테스트와 리깅 확인까지 단계별로 진행해요. 2D 캐릭터 그림을 Blender 3D 모델로 옮기고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/cayden970207/nb3-pixel-scene-craft|cayden970207/nb3-pixel-scene-craft>* ⭐ 303 · 생긴 지 7일 · Python\nAI 코딩 에이전트에 붙여 3D 그레이박스나 2D 구도를 2:1 등각 픽셀 게임 장면으로 만드는 스킬이에요. 타일 단위 생성과 이음매 보정, 바닥을 건드리지 않는 소품 교체 패치를 지원해요. 픽셀 아트 게임 맵을 AI로 만들고 싶을 때 쓸 만해요.\n\n10. *<https://github.com/OskarGroth/ZeroKit|OskarGroth/ZeroKit>* ⭐ 235 · 생긴 지 6일 · Swift\nmacOS·iOS UI를 NSView·UIView 하나 안에서 Metal로 직접 그리는 Swift 라이브러리예요. Liquid Glass, 텍스트 편집기, 레이아웃 엔진을 담았고, 에이전트용 스킬과 MCP 검사기로 히트 영역과 접근성 트리를 확인할 수 있어요. 고주사율 커스텀 UI가 필요할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
