@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 28일(월)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 29일(화)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/Panniantong/Agent-Reach|Panniantong/Agent-Reach>* ⭐ 오늘 +1,913 · Python\n에이전트가 YouTube · Reddit · GitHub · B站 · 小红书 등 14개 채널을 검색하고 읽게 해 주는 CLI 도구예요. 자막 추출과 이슈 · PR 읽기를 지원하고, 로그인 정보는 로컬에만 두는 읽기 전용이에요. 커뮤니티 반응이나 영상 요점을 에이전트로 정리할 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/yetone/alma|yetone/alma>* ⭐ 6,877 · 생긴 지 4일 · Go\nClaude Code·Codex·pi 에이전트를 채팅처럼 한데 모아 보여 주는 herdr용 GUI 클라이언트예요. 어느 에이전트가 응답을 기다리는지 알려 주고, 데스크톱이나 휴대폰에서 바로 답할 수 있어요. 여러 코딩 에이전트를 동시에 돌리면서 자리를 자주 비울 때 쓸 만해요.",
+        "text": "1. *<https://github.com/lusor-ai/lusor|lusor-ai/lusor>* ⭐ 오늘 +920 · TypeScript\nAI 코딩 에이전트나 SDK·CLI로 실제 iPhone·Android 앱을 조작하는 모바일 자동화 도구예요. 로컬 기기나 클라우드 폰에서 화면을 마크다운으로 읽고 탭할 수 있고, MCP 서버와 스킬로 Claude Code·Codex에 연결돼요. 실기기에서 앱 QA를 하거나 앱 데이터를 수집할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/Thysrael/Horizon|Thysrael/Horizon>* ⭐ 오늘 +1,579 · Python\nRSS, 해커뉴스, 레딧, X 등 여러 소스의 글을 모아 AI로 거르고 중복을 묶어 매일 브리핑을 만들어 주는 도구예요. 프로필마다 점수 기준과 요약 형식을 정할 수 있고 이메일·웹훅·GitHub Pages로 보내 줘요. 팀이 기술 소식을 정리해 받고 싶을 때 쓸 만해요.",
+        "text": "2. *<https://github.com/NVIDIA/warp|NVIDIA/warp>* ⭐ 오늘 +680 · Python\n파이썬 함수를 JIT 컴파일해 CPU나 GPU에서 도는 커널로 바꿔 주는 NVIDIA의 프레임워크예요. 물리 시뮬레이션 · 로보틱스 · 기하 처리용 기본 기능을 갖췄고, 커널을 미분할 수 있어 PyTorch · JAX와 함께 쓸 수 있어요. 파이썬으로 GPU 연산을 빠르게 짜야 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/context-dot-dev/blood-browser|context-dot-dev/blood-browser>* ⭐ 3,289 · 생긴 지 3일 · JavaScript\nChromium 없이 처음부터 새로 만든 26MB짜리 단일 파일 헤드리스 브라우저예요. JavaScript를 실행한 뒤 HTML·Markdown·스크린샷·PDF를 뽑아 주고, Playwright·Puppeteer·Selenium 연결과 MCP 서버도 지원해요. 가볍게 스크래핑하거나 AI 에이전트에 브라우저를 붙일 때 쓸 만해요.",
+        "text": "3. *<https://github.com/farrashaykar/not-just-x|farrashaykar/not-just-x>* ⭐ 633 · 생긴 지 1일 · JavaScript\n글에서 AI가 쓴 티가 나는 버릇을 찾아 이유를 짚고 고쳐 쓰게 돕는 Claude Code 스킬이에요. 0~100 점수로 문장을 표시하고, 숫자·이름·링크 같은 사실이 바뀌었는지 비교하며, 빠진 정보는 지어내지 않고 빈칸으로 남겨요. 커밋·PR·문서·UI 문구를 다듬을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/opendatalab/MinerU|opendatalab/MinerU>* ⭐ 오늘 +963 · Python\nPDF·Office 문서와 스캔 이미지를 LLM이 읽기 좋은 Markdown이나 구조화된 JSON으로 바꿔 주는 도구예요. OCR을 지원하고 표·수식·그림을 추출하며, 원래 페이지나 블록을 인용할 수 있어요. 에이전트 워크플로나 RAG에 복잡한 문서를 넣어야 할 때 쓸 만해요.",
+        "text": "4. *<https://github.com/AgentlyLabs/OpenFactory|AgentlyLabs/OpenFactory>* ⭐ 937 · 생긴 지 5일 · JavaScript\nClaude Code·Codex·Grok 등 여러 AI 코딩 에이전트를 한 터미널에서 묶어 쓰는 CLI예요. 한 에이전트가 만들고 다른 에이전트가 리뷰하는 워크플로를 파일로 정의하고, 계정별 사용량 한도도 한눈에 보여줘요. 여러 AI 구독을 함께 굴리는 팀에 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/0x0funky/agent-sprite-forge|0x0funky/agent-sprite-forge>* ⭐ 오늘 +770 · Python\nClaude Code · Codex · Grok 같은 AI 코딩 에이전트에 붙여 2D 게임 스프라이트와 맵을 만드는 스킬 모음이에요. 캐릭터 동작 프레임과 8방향 이동, 브라우저용 HTML 게임을 만들고 Godot · Tiled 형식으로 내보내요. 게임 아트 시안이나 프로토타입을 빨리 만들 때 쓸 만해요.",
+        "text": "5. *<https://github.com/every-app/openhawk|every-app/openhawk>* ⭐ 177 · 생긴 지 1일 · TypeScript\nPostHog SDK를 그대로 쓰면서 자기 Cloudflare 계정에 올려 쓰는 오픈소스 제품 분석 도구예요. 이벤트 수집, SQL 대시보드, 에러 추적, 세션 리플레이와 MCP 연결을 지원해요. PostHog 비용을 줄이거나 분석 데이터를 직접 관리하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/google/or-tools|google/or-tools>* ⭐ 오늘 +649 · C++\n구글이 만든 조합 최적화 라이브러리예요. CP-SAT 제약 솔버, 선형계획 솔버, 차량 경로(VRP)·외판원 문제 알고리즘, 그래프 알고리즘을 담고 있고 Python·Java·C#에서도 쓸 수 있어요. 일정 배치나 배송 경로, 자원 할당 같은 최적화 문제를 풀 때 쓸 만해요.",
+        "text": "6. *<https://github.com/samyin999/busy-clawd|samyin999/busy-clawd>* ⭐ 652 · 생긴 지 4일 · TypeScript\nClaude Code 메시지 창 위의 작은 Clawd가 명령 실행, 파일 편집, 서브에이전트 작업 등 지금 Claude가 하는 일을 애니메이션으로 보여주는 플러그인이에요. 데스크톱 앱과 터미널에서 모두 동작하고 의상과 애니메이션을 직접 만들 수도 있어요. 에이전트 진행 상황을 한눈에 보고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/google-gemini/demolab|google-gemini/demolab>* ⭐ 오늘 +504 · JavaScript\nGemini 팀이 만든 코딩 에이전트용 스킬 모음이에요. 병렬 서브에이전트로 출처를 검증해 보고서를 쓰는 딥 리서치, 프런트엔드 디자인, 패럴랙스 웹사이트 제작 스킬 등을 담았어요. Claude Code · Codex · Cursor에 플러그인으로 설치해 리서치나 웹 UI 작업에 쓸 만해요.",
+        "text": "7. *<https://github.com/AliSharjeell/BUADive|AliSharjeell/BUADive>* ⭐ 616 · 생긴 지 4일 · Rust\nWindows·macOS·Linux 데스크톱을 대신 조작해 주는 Rust 기반 컴퓨터 사용 에이전트예요. Codex·Claude Code 같은 기존 CLI 구독을 그대로 연결하고, 작업 중에도 음성으로 지시를 바꾸거나 다른 일을 끼워 넣을 수 있어요. 반복적인 데스크톱 작업을 말로 맡기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/adaptyteam/paywall-expert|adaptyteam/paywall-expert>* ⭐ 1,239 · 생긴 지 4일 · Python\n구독 앱의 페이월 · 가격 결정을 돕는 Claude Code 스킬이에요. A/B 테스트 결과를 출시 · 보류 · 롤백으로 판정하고, 손익분기와 표본 크기는 내장 파이썬 계산기로 구해요. 구독 앱에서 가격 인상이나 페이월 테스트 결과를 판단할 때 쓸 만해요.",
+        "text": "8. *<https://github.com/Abomination81/magic-scraper|Abomination81/magic-scraper>* ⭐ 616 · 생긴 지 5일 · Python\n웹 페이지 · API · 문서를 JSON과 CSV로 뽑아 주는 로컬 Python 스크래퍼예요. 터미널 CLI로 쓸 수도 있고 MCP 서버로 AI 어시스턴트에 붙일 수도 있어요. 필드마다 어디서 왔는지 추적하고, 끊긴 수집도 이어서 할 수 있어요. 여러 페이지에 걸친 카탈로그나 API 데이터를 모을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/pingdotgg/t3os|pingdotgg/t3os>* ⭐ 1,622 · 생긴 지 7일 · Python\nUbuntu 26.04에 Claude Code·Codex와 에이전트용 설정을 얹어 남는 PC를 에이전트 전용 머신으로 만드는 설치 도구예요. 비밀번호 없는 sudo, SSH 키 접속, 크래시 후 자동 재시작을 지원해요. 디스크를 지우는 초기 알파라 남는 PC로 에이전트 작업 머신을 꾸릴 때 쓸 만해요.",
+        "text": "9. *<https://github.com/paipiange2/ai-minigame-publisher|paipiange2/ai-minigame-publisher>* ⭐ 356 · 생긴 지 3일 · JavaScript\nAI 코딩 에이전트에 붙여 미니게임을 TapTap, YouTube Playables, Roblox 등 13개 플랫폼에 배포하는 스킬이에요. 프로젝트 자동 인식, 공식 CLI 설치, 플랫폼별 패키징과 미리보기 업로드를 지원해요. 웹 게임을 여러 플랫폼에 한꺼번에 올릴 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/sherwinvishesh/bungee|sherwinvishesh/bungee>* ⭐ 694 · 생긴 지 6일 · TypeScript\nmacOS·Linux에서 말하거나 입력한 작업을 앱을 직접 클릭·타이핑해 처리하는 오픈소스 데스크톱 에이전트예요. 단계마다 기록을 남겨 snap back으로 되돌릴 수 있고, 로컬 모델이나 자기 키로 클라우드 모델을 써요. Claude Code·Codex에 MCP로 붙여 반복적인 앱 조작을 맡길 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 28일(월)*\n\n1. *<https://github.com/Panniantong/Agent-Reach|Panniantong/Agent-Reach>* ⭐ 오늘 +1,913 · Python\n에이전트가 YouTube · Reddit · GitHub · B站 · 小红书 등 14개 채널을 검색하고 읽게 해 주는 CLI 도구예요. 자막 추출과 이슈 · PR 읽기를 지원하고, 로그인 정보는 로컬에만 두는 읽기 전용이에요. 커뮤니티 반응이나 영상 요점을 에이전트로 정리할 때 쓸 만해요.\n\n2. *<https://github.com/yetone/alma|yetone/alma>* ⭐ 6,877 · 생긴 지 4일 · Go\nClaude Code·Codex·pi 에이전트를 채팅처럼 한데 모아 보여 주는 herdr용 GUI 클라이언트예요. 어느 에이전트가 응답을 기다리는지 알려 주고, 데스크톱이나 휴대폰에서 바로 답할 수 있어요. 여러 코딩 에이전트를 동시에 돌리면서 자리를 자주 비울 때 쓸 만해요.\n\n3. *<https://github.com/Thysrael/Horizon|Thysrael/Horizon>* ⭐ 오늘 +1,579 · Python\nRSS, 해커뉴스, 레딧, X 등 여러 소스의 글을 모아 AI로 거르고 중복을 묶어 매일 브리핑을 만들어 주는 도구예요. 프로필마다 점수 기준과 요약 형식을 정할 수 있고 이메일·웹훅·GitHub Pages로 보내 줘요. 팀이 기술 소식을 정리해 받고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/context-dot-dev/blood-browser|context-dot-dev/blood-browser>* ⭐ 3,289 · 생긴 지 3일 · JavaScript\nChromium 없이 처음부터 새로 만든 26MB짜리 단일 파일 헤드리스 브라우저예요. JavaScript를 실행한 뒤 HTML·Markdown·스크린샷·PDF를 뽑아 주고, Playwright·Puppeteer·Selenium 연결과 MCP 서버도 지원해요. 가볍게 스크래핑하거나 AI 에이전트에 브라우저를 붙일 때 쓸 만해요.\n\n5. *<https://github.com/opendatalab/MinerU|opendatalab/MinerU>* ⭐ 오늘 +963 · Python\nPDF·Office 문서와 스캔 이미지를 LLM이 읽기 좋은 Markdown이나 구조화된 JSON으로 바꿔 주는 도구예요. OCR을 지원하고 표·수식·그림을 추출하며, 원래 페이지나 블록을 인용할 수 있어요. 에이전트 워크플로나 RAG에 복잡한 문서를 넣어야 할 때 쓸 만해요.\n\n6. *<https://github.com/0x0funky/agent-sprite-forge|0x0funky/agent-sprite-forge>* ⭐ 오늘 +770 · Python\nClaude Code · Codex · Grok 같은 AI 코딩 에이전트에 붙여 2D 게임 스프라이트와 맵을 만드는 스킬 모음이에요. 캐릭터 동작 프레임과 8방향 이동, 브라우저용 HTML 게임을 만들고 Godot · Tiled 형식으로 내보내요. 게임 아트 시안이나 프로토타입을 빨리 만들 때 쓸 만해요.\n\n7. *<https://github.com/google/or-tools|google/or-tools>* ⭐ 오늘 +649 · C++\n구글이 만든 조합 최적화 라이브러리예요. CP-SAT 제약 솔버, 선형계획 솔버, 차량 경로(VRP)·외판원 문제 알고리즘, 그래프 알고리즘을 담고 있고 Python·Java·C#에서도 쓸 수 있어요. 일정 배치나 배송 경로, 자원 할당 같은 최적화 문제를 풀 때 쓸 만해요.\n\n8. *<https://github.com/google-gemini/demolab|google-gemini/demolab>* ⭐ 오늘 +504 · JavaScript\nGemini 팀이 만든 코딩 에이전트용 스킬 모음이에요. 병렬 서브에이전트로 출처를 검증해 보고서를 쓰는 딥 리서치, 프런트엔드 디자인, 패럴랙스 웹사이트 제작 스킬 등을 담았어요. Claude Code · Codex · Cursor에 플러그인으로 설치해 리서치나 웹 UI 작업에 쓸 만해요.\n\n9. *<https://github.com/adaptyteam/paywall-expert|adaptyteam/paywall-expert>* ⭐ 1,239 · 생긴 지 4일 · Python\n구독 앱의 페이월 · 가격 결정을 돕는 Claude Code 스킬이에요. A/B 테스트 결과를 출시 · 보류 · 롤백으로 판정하고, 손익분기와 표본 크기는 내장 파이썬 계산기로 구해요. 구독 앱에서 가격 인상이나 페이월 테스트 결과를 판단할 때 쓸 만해요.\n\n10. *<https://github.com/pingdotgg/t3os|pingdotgg/t3os>* ⭐ 1,622 · 생긴 지 7일 · Python\nUbuntu 26.04에 Claude Code·Codex와 에이전트용 설정을 얹어 남는 PC를 에이전트 전용 머신으로 만드는 설치 도구예요. 비밀번호 없는 sudo, SSH 키 접속, 크래시 후 자동 재시작을 지원해요. 디스크를 지우는 초기 알파라 남는 PC로 에이전트 작업 머신을 꾸릴 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 29일(화)*\n\n1. *<https://github.com/lusor-ai/lusor|lusor-ai/lusor>* ⭐ 오늘 +920 · TypeScript\nAI 코딩 에이전트나 SDK·CLI로 실제 iPhone·Android 앱을 조작하는 모바일 자동화 도구예요. 로컬 기기나 클라우드 폰에서 화면을 마크다운으로 읽고 탭할 수 있고, MCP 서버와 스킬로 Claude Code·Codex에 연결돼요. 실기기에서 앱 QA를 하거나 앱 데이터를 수집할 때 쓸 만해요.\n\n2. *<https://github.com/NVIDIA/warp|NVIDIA/warp>* ⭐ 오늘 +680 · Python\n파이썬 함수를 JIT 컴파일해 CPU나 GPU에서 도는 커널로 바꿔 주는 NVIDIA의 프레임워크예요. 물리 시뮬레이션 · 로보틱스 · 기하 처리용 기본 기능을 갖췄고, 커널을 미분할 수 있어 PyTorch · JAX와 함께 쓸 수 있어요. 파이썬으로 GPU 연산을 빠르게 짜야 할 때 쓸 만해요.\n\n3. *<https://github.com/farrashaykar/not-just-x|farrashaykar/not-just-x>* ⭐ 633 · 생긴 지 1일 · JavaScript\n글에서 AI가 쓴 티가 나는 버릇을 찾아 이유를 짚고 고쳐 쓰게 돕는 Claude Code 스킬이에요. 0~100 점수로 문장을 표시하고, 숫자·이름·링크 같은 사실이 바뀌었는지 비교하며, 빠진 정보는 지어내지 않고 빈칸으로 남겨요. 커밋·PR·문서·UI 문구를 다듬을 때 쓸 만해요.\n\n4. *<https://github.com/AgentlyLabs/OpenFactory|AgentlyLabs/OpenFactory>* ⭐ 937 · 생긴 지 5일 · JavaScript\nClaude Code·Codex·Grok 등 여러 AI 코딩 에이전트를 한 터미널에서 묶어 쓰는 CLI예요. 한 에이전트가 만들고 다른 에이전트가 리뷰하는 워크플로를 파일로 정의하고, 계정별 사용량 한도도 한눈에 보여줘요. 여러 AI 구독을 함께 굴리는 팀에 쓸 만해요.\n\n5. *<https://github.com/every-app/openhawk|every-app/openhawk>* ⭐ 177 · 생긴 지 1일 · TypeScript\nPostHog SDK를 그대로 쓰면서 자기 Cloudflare 계정에 올려 쓰는 오픈소스 제품 분석 도구예요. 이벤트 수집, SQL 대시보드, 에러 추적, 세션 리플레이와 MCP 연결을 지원해요. PostHog 비용을 줄이거나 분석 데이터를 직접 관리하고 싶을 때 쓸 만해요.\n\n6. *<https://github.com/samyin999/busy-clawd|samyin999/busy-clawd>* ⭐ 652 · 생긴 지 4일 · TypeScript\nClaude Code 메시지 창 위의 작은 Clawd가 명령 실행, 파일 편집, 서브에이전트 작업 등 지금 Claude가 하는 일을 애니메이션으로 보여주는 플러그인이에요. 데스크톱 앱과 터미널에서 모두 동작하고 의상과 애니메이션을 직접 만들 수도 있어요. 에이전트 진행 상황을 한눈에 보고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/AliSharjeell/BUADive|AliSharjeell/BUADive>* ⭐ 616 · 생긴 지 4일 · Rust\nWindows·macOS·Linux 데스크톱을 대신 조작해 주는 Rust 기반 컴퓨터 사용 에이전트예요. Codex·Claude Code 같은 기존 CLI 구독을 그대로 연결하고, 작업 중에도 음성으로 지시를 바꾸거나 다른 일을 끼워 넣을 수 있어요. 반복적인 데스크톱 작업을 말로 맡기고 싶을 때 쓸 만해요.\n\n8. *<https://github.com/Abomination81/magic-scraper|Abomination81/magic-scraper>* ⭐ 616 · 생긴 지 5일 · Python\n웹 페이지 · API · 문서를 JSON과 CSV로 뽑아 주는 로컬 Python 스크래퍼예요. 터미널 CLI로 쓸 수도 있고 MCP 서버로 AI 어시스턴트에 붙일 수도 있어요. 필드마다 어디서 왔는지 추적하고, 끊긴 수집도 이어서 할 수 있어요. 여러 페이지에 걸친 카탈로그나 API 데이터를 모을 때 쓸 만해요.\n\n9. *<https://github.com/paipiange2/ai-minigame-publisher|paipiange2/ai-minigame-publisher>* ⭐ 356 · 생긴 지 3일 · JavaScript\nAI 코딩 에이전트에 붙여 미니게임을 TapTap, YouTube Playables, Roblox 등 13개 플랫폼에 배포하는 스킬이에요. 프로젝트 자동 인식, 공식 CLI 설치, 플랫폼별 패키징과 미리보기 업로드를 지원해요. 웹 게임을 여러 플랫폼에 한꺼번에 올릴 때 쓸 만해요.\n\n10. *<https://github.com/sherwinvishesh/bungee|sherwinvishesh/bungee>* ⭐ 694 · 생긴 지 6일 · TypeScript\nmacOS·Linux에서 말하거나 입력한 작업을 앱을 직접 클릭·타이핑해 처리하는 오픈소스 데스크톱 에이전트예요. 단계마다 기록을 남겨 snap back으로 되돌릴 수 있고, 로컬 모델이나 자기 키로 클라우드 모델을 써요. Claude Code·Codex에 MCP로 붙여 반복적인 앱 조작을 맡길 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
