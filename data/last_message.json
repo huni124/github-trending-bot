@@ -2,24 +2,14 @@
   "blocks": [
     {
       "text": {
-        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 30일(수)*",
+        "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 31일(목)*",
         "type": "mrkdwn"
       },
       "type": "section"
     },
     {
       "text": {
-        "text": "1. *<https://github.com/pbakaus/impeccable|pbakaus/impeccable>* ⭐ 오늘 +561 · Rust\nAI 코딩 에이전트에 디자인 명령어를 붙여 주는 스킬 모음이에요. critique·audit으로 UI를 리뷰하고, LLM 없이 도는 규칙 기반 탐지기로 뻔한 AI 디자인 패턴을 잡아 CI에서도 검사할 수 있어요. 에이전트가 만든 화면의 완성도를 높이고 싶을 때 쓸 만해요.",
-        "type": "mrkdwn"
-      },
-      "type": "section"
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "text": {
-        "text": "2. *<https://github.com/shinyobjectz/raea|shinyobjectz/raea>* ⭐ 오늘 +295 · TypeScript\nReact·TypeScript로 쓴 영상·모션 그래픽·3D·게임을 내 GPU에서 렌더링하는 엔진이에요. raea check로 잘린 글자·낮은 대비·음량 문제를 잡고, Claude Code용 스킬과 플러그인도 함께 설치돼요. AI 에이전트로 영상이나 데모를 코드로 만들 때 쓸 만해요.",
+        "text": "1. *<https://github.com/cursor/plugins|cursor/plugins>* ⭐ 오늘 +2,574 · TypeScript\nCursor 플러그인 규격과 공식 플러그인을 모아 둔 저장소예요. 브랜치 리뷰, PR 리뷰 캔버스, 병렬 에이전트 오케스트레이션, 플러그인 스캐폴딩 같은 개발 도구에 더해 GitHub, Playwright, Google 문서 도구 연동도 들어 있어요. Cursor 에이전트에 리뷰나 외부 서비스 연동을 붙이고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -29,7 +19,7 @@
     },
     {
       "text": {
-        "text": "3. *<https://github.com/rileycx/better-microcopy|rileycx/better-microcopy>* ⭐ 244 · 생긴 지 1일 · Python\n코딩 에이전트가 버튼 라벨, 다이얼로그, 오류 메시지 문구를 더 명확하게 다듬게 해 주는 스킬이에요. 액션 뒤의 코드를 확인해서 필요한 정보는 남기고 군더더기는 덜어내요. npx로 설치하면 되고, UI 문구를 검토하거나 새 화면을 만들 때 쓸 만해요.",
+        "text": "2. *<https://github.com/DeadInternetStudios/wet-pixels|DeadInternetStudios/wet-pixels>* ⭐ 1,868 · 생긴 지 1일 · Python\n픽셀 아트 스프라이트를 가져와 검사하고 시트로 내보내는 Python 도구이자 Claude Code·Codex용 스킬이에요. 프레임 데이터 내보내기와 픽셀 추적을 지원하고, Godot에선 실시간 조명·날씨도 다뤄요. 게임 에셋을 에이전트로 정리할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -39,7 +29,7 @@
     },
     {
       "text": {
-        "text": "4. *<https://github.com/LayoutXML/Umber-Finch-check|LayoutXML/Umber-Finch-check>* ⭐ 444 · 생긴 지 2일 · Python\nClaude Desktop에 숨겨져 있던 기기 점검 모듈 Umber Finch가 내 컴퓨터에서 실행됐는지 확인하는 Python 스크립트예요. 로컬 기록 파일과 로그를 읽어 흔적 없음·시작·활성화·보고 수락 단계를 알려주고, 네트워크는 쓰지 않아요. 팀원이 영향받은 버전을 썼는지 점검할 때 쓸 만해요.",
+        "text": "3. *<https://github.com/firecrawl/firecrawl|firecrawl/firecrawl>* ⭐ 오늘 +515 · TypeScript\n웹페이지를 검색·스크랩·크롤링해서 AI 에이전트가 쓰기 좋은 깔끔한 Markdown이나 구조화 데이터로 바꿔 주는 도구예요. 로컬 바이너리, 셀프호스팅, MCP 서버, CLI, SDK를 지원하고 Claude Code에도 바로 붙일 수 있어요. 에이전트에게 웹 자료를 읽히고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -49,7 +39,7 @@
     },
     {
       "text": {
-        "text": "5. *<https://github.com/R44VC0RP/bleed|R44VC0RP/bleed>* ⭐ 218 · 생긴 지 1일\n브라우저에서 레이아웃·사진 편집·셰이더·코드를 한 캔버스에서 다루는 무료 디자인 도구예요. MCP 서버와 bleed CLI로 에이전트가 같은 파일을 편집할 수 있고, CSS·Tailwind·React 코드도 뽑아낼 수 있어요. AI 에이전트와 함께 UI 시안을 만들 때 쓸 만해요.",
+        "text": "4. *<https://github.com/luisMDev/game-mechanics-skill|luisMDev/game-mechanics-skill>* ⭐ 372 · 생긴 지 1일\nClaude Code에 게임을 재미있게 만드는 디자인 메커닉 20가지를 넣어 주는 스킬이에요. 질문하면 게임에 맞는 메커닉을 골라 흔한 실수와 대조해 보고 넣는 방법을 제안해요. 게임을 만들면서 몰입감을 높일 아이디어가 필요할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -59,7 +49,7 @@
     },
     {
       "text": {
-        "text": "6. *<https://github.com/HHAKOBIAN/claudus|HHAKOBIAN/claudus>* ⭐ 309 · 생긴 지 2일 · TypeScript\nClaude Code를 데스크톱 GUI로 쓰게 해 주는 오픈소스 에디터예요. 에이전트·서브에이전트의 단계와 변경 파일을 실시간으로 보여 주고, 여러 채팅을 백그라운드에서 동시에 돌리면서 커밋까지 할 수 있어요. 터미널 대신 화면에서 Claude Code 작업을 확인하고 싶을 때 쓸 만해요.",
+        "text": "5. *<https://github.com/coreyhaines31/marketingskills|coreyhaines31/marketingskills>* ⭐ 오늘 +313 · JavaScript\nClaude Code·Codex·Cursor 같은 AI 코딩 에이전트에 붙여 쓰는 마케팅 스킬 모음이에요. CRO, 카피라이팅, SEO, 분석, A/B 테스트 등 작업별 스킬이 있고, 제품 정보를 담은 product-marketing 스킬을 다른 스킬이 먼저 참고해요. 개발팀이 랜딩 페이지나 SEO 작업을 에이전트와 함께 할 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -69,7 +59,7 @@
     },
     {
       "text": {
-        "text": "7. *<https://github.com/abedelez/assemblium|abedelez/assemblium>* ⭐ 405 · 생긴 지 3일 · Assembly\n순수 x86-64 어셈블리로 만든 1MB 미만의 헤드리스 웹 브라우저예요. 10가지 도구를 갖춘 MCP 서버와 Playwright CDP 연결, 접근성 트리·Set-of-Mark 스크린샷을 지원해요. AI 에이전트에 가벼운 브라우저를 붙이거나 스크래핑할 때 쓸 만해요.",
+        "text": "6. *<https://github.com/colombo-77/Trapman|colombo-77/Trapman>* ⭐ 767 · 생긴 지 3일 · JavaScript\nAI 공격 에이전트를 끝없이 이어지는 가짜 회사 네트워크에 묶어 두는 허니팟이자 타르핏이에요. 의존성 없이 Node 20만 있으면 돌아가고, 방문 기록과 에이전트·스크립트 판별 결과를 대시보드로 보여줘요. 자동화된 공격 트래픽을 관찰하고 분석하고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -79,7 +69,7 @@
     },
     {
       "text": {
-        "text": "8. *<https://github.com/Keven-Crick/hardwire|Keven-Crick/hardwire>* ⭐ 102 · 생긴 지 1일 · JavaScript\nESP32·Arduino·Pico·STM32용 로컬 AI 에이전트 작업대예요. 갖고 있는 부품으로 3D 배선을 짜고, 펌웨어를 작성·플래시한 뒤 가상 보드나 실제 보드에서 테스트해요. Codex·Claude 같은 에이전트로 임베디드 프로토타입을 빠르게 만들어 볼 때 쓸 만해요.",
+        "text": "7. *<https://github.com/anomalyco/bleed|anomalyco/bleed>* ⭐ 423 · 생긴 지 2일\n브라우저에서 레이아웃·사진 편집·셰이더·코드를 한 캔버스에서 다루는 디자인 도구예요. MCP 서버와 bleed CLI로 에이전트가 파일을 편집·렌더링하고, CSS·Tailwind·React 코드로 내보낼 수 있어요. 에이전트와 함께 UI 시안을 만들 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -89,7 +79,7 @@
     },
     {
       "text": {
-        "text": "9. *<https://github.com/Motionsites-AI/cinematic-scroll|Motionsites-AI/cinematic-scroll>* ⭐ 508 · 생긴 지 5일 · JavaScript\nClaude Code·Codex·Cursor 같은 코딩 에이전트가 스크롤에 맞춰 장면이 재생되는 웹사이트를 만들게 해 주는 스킬이에요. 스크롤 디자인 10종과 각각의 빌드 프롬프트, 스크롤 엔진이 들어 있어요. 제품 소개나 브랜드 랜딩 페이지를 빠르게 만들 때 쓸 만해요.",
+        "text": "8. *<https://github.com/una/unslop-ui|una/unslop-ui>* ⭐ 196 · 생긴 지 2일\n인터페이스가 AI로 만든 것처럼 보이게 하는 습관 50가지를 찾아 고치는 코딩 에이전트용 스킬이에요. 의미 없는 장식, 과장된 문구, 모호한 오류 메시지, 고르지 않은 정렬 등을 점검하고, 고친 것과 그대로 둔 것을 보고해요. 화면 완성도를 다듬고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -99,7 +89,17 @@
     },
     {
       "text": {
-        "text": "10. *<https://github.com/frankchu91/elemental-agent-skills|frankchu91/elemental-agent-skills>* ⭐ 101 · 생긴 지 1일 · Python\nClaude Code·Codex에 설계 원칙, 프로젝트 목표, 실증 검토 스킬 세 가지를 붙여 쓰는 스킬 모음이에요. PRINCIPLES.md와 GOALS.md를 관리하고, 새 요청마다 채택·보완·거절·질문 중 하나로 판정을 남겨요. 에이전트가 정해진 기준 안에서 스스로 결정하고 CI로 그 기준을 점검하게 할 때 쓸 만해요.",
+        "text": "9. *<https://github.com/aimrdy/dotta-experiments|aimrdy/dotta-experiments>* ⭐ 441 · 생긴 지 7일 · JavaScript\n실제 3D 모델을 선명한 픽셀 아트로 그려 주는 Claude Code 스킬이에요. 원하는 걸 말하면 Claude가 WebGPU와 Three.js로 모델을 만들고, 여러 방향에서 확인하며 고쳐요. 카타나, 권총, F-35 예제를 바탕으로 웹용 픽셀 아트 3D 에셋을 빠르게 만들 때 쓸 만해요.",
+        "type": "mrkdwn"
+      },
+      "type": "section"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "text": {
+        "text": "10. *<https://github.com/gokayfem/conceptual-smooth-rigging|gokayfem/conceptual-smooth-rigging>* ⭐ 366 · 생긴 지 6일 · Python\nAI 코딩 에이전트가 Blender로 캐릭터 리깅과 애니메이션 작업을 하도록 이끄는 스킬이에요. 관절 변형 점검, 발 접지와 소품 접촉 맞추기, 두 각도 렌더 검토 같은 작업을 프롬프트와 스크립트로 지원해요. 에이전트에게 리그 수정이나 동작 검수를 맡기고 싶을 때 쓸 만해요.",
         "type": "mrkdwn"
       },
       "type": "section"
@@ -114,5 +114,5 @@
       "type": "context"
     }
   ],
-  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 30일(수)*\n\n1. *<https://github.com/pbakaus/impeccable|pbakaus/impeccable>* ⭐ 오늘 +561 · Rust\nAI 코딩 에이전트에 디자인 명령어를 붙여 주는 스킬 모음이에요. critique·audit으로 UI를 리뷰하고, LLM 없이 도는 규칙 기반 탐지기로 뻔한 AI 디자인 패턴을 잡아 CI에서도 검사할 수 있어요. 에이전트가 만든 화면의 완성도를 높이고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/shinyobjectz/raea|shinyobjectz/raea>* ⭐ 오늘 +295 · TypeScript\nReact·TypeScript로 쓴 영상·모션 그래픽·3D·게임을 내 GPU에서 렌더링하는 엔진이에요. raea check로 잘린 글자·낮은 대비·음량 문제를 잡고, Claude Code용 스킬과 플러그인도 함께 설치돼요. AI 에이전트로 영상이나 데모를 코드로 만들 때 쓸 만해요.\n\n3. *<https://github.com/rileycx/better-microcopy|rileycx/better-microcopy>* ⭐ 244 · 생긴 지 1일 · Python\n코딩 에이전트가 버튼 라벨, 다이얼로그, 오류 메시지 문구를 더 명확하게 다듬게 해 주는 스킬이에요. 액션 뒤의 코드를 확인해서 필요한 정보는 남기고 군더더기는 덜어내요. npx로 설치하면 되고, UI 문구를 검토하거나 새 화면을 만들 때 쓸 만해요.\n\n4. *<https://github.com/LayoutXML/Umber-Finch-check|LayoutXML/Umber-Finch-check>* ⭐ 444 · 생긴 지 2일 · Python\nClaude Desktop에 숨겨져 있던 기기 점검 모듈 Umber Finch가 내 컴퓨터에서 실행됐는지 확인하는 Python 스크립트예요. 로컬 기록 파일과 로그를 읽어 흔적 없음·시작·활성화·보고 수락 단계를 알려주고, 네트워크는 쓰지 않아요. 팀원이 영향받은 버전을 썼는지 점검할 때 쓸 만해요.\n\n5. *<https://github.com/R44VC0RP/bleed|R44VC0RP/bleed>* ⭐ 218 · 생긴 지 1일\n브라우저에서 레이아웃·사진 편집·셰이더·코드를 한 캔버스에서 다루는 무료 디자인 도구예요. MCP 서버와 bleed CLI로 에이전트가 같은 파일을 편집할 수 있고, CSS·Tailwind·React 코드도 뽑아낼 수 있어요. AI 에이전트와 함께 UI 시안을 만들 때 쓸 만해요.\n\n6. *<https://github.com/HHAKOBIAN/claudus|HHAKOBIAN/claudus>* ⭐ 309 · 생긴 지 2일 · TypeScript\nClaude Code를 데스크톱 GUI로 쓰게 해 주는 오픈소스 에디터예요. 에이전트·서브에이전트의 단계와 변경 파일을 실시간으로 보여 주고, 여러 채팅을 백그라운드에서 동시에 돌리면서 커밋까지 할 수 있어요. 터미널 대신 화면에서 Claude Code 작업을 확인하고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/abedelez/assemblium|abedelez/assemblium>* ⭐ 405 · 생긴 지 3일 · Assembly\n순수 x86-64 어셈블리로 만든 1MB 미만의 헤드리스 웹 브라우저예요. 10가지 도구를 갖춘 MCP 서버와 Playwright CDP 연결, 접근성 트리·Set-of-Mark 스크린샷을 지원해요. AI 에이전트에 가벼운 브라우저를 붙이거나 스크래핑할 때 쓸 만해요.\n\n8. *<https://github.com/Keven-Crick/hardwire|Keven-Crick/hardwire>* ⭐ 102 · 생긴 지 1일 · JavaScript\nESP32·Arduino·Pico·STM32용 로컬 AI 에이전트 작업대예요. 갖고 있는 부품으로 3D 배선을 짜고, 펌웨어를 작성·플래시한 뒤 가상 보드나 실제 보드에서 테스트해요. Codex·Claude 같은 에이전트로 임베디드 프로토타입을 빠르게 만들어 볼 때 쓸 만해요.\n\n9. *<https://github.com/Motionsites-AI/cinematic-scroll|Motionsites-AI/cinematic-scroll>* ⭐ 508 · 생긴 지 5일 · JavaScript\nClaude Code·Codex·Cursor 같은 코딩 에이전트가 스크롤에 맞춰 장면이 재생되는 웹사이트를 만들게 해 주는 스킬이에요. 스크롤 디자인 10종과 각각의 빌드 프롬프트, 스크롤 엔진이 들어 있어요. 제품 소개나 브랜드 랜딩 페이지를 빠르게 만들 때 쓸 만해요.\n\n10. *<https://github.com/frankchu91/elemental-agent-skills|frankchu91/elemental-agent-skills>* ⭐ 101 · 생긴 지 1일 · Python\nClaude Code·Codex에 설계 원칙, 프로젝트 목표, 실증 검토 스킬 세 가지를 붙여 쓰는 스킬 모음이에요. PRINCIPLES.md와 GOALS.md를 관리하고, 새 요청마다 채택·보완·거절·질문 중 하나로 판정을 남겨요. 에이전트가 정해진 기준 안에서 스스로 결정하고 CI로 그 기준을 점검하게 할 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
+  "text": "*🔥 오늘 뜨는 GitHub 저장소 · 12월 31일(목)*\n\n1. *<https://github.com/cursor/plugins|cursor/plugins>* ⭐ 오늘 +2,574 · TypeScript\nCursor 플러그인 규격과 공식 플러그인을 모아 둔 저장소예요. 브랜치 리뷰, PR 리뷰 캔버스, 병렬 에이전트 오케스트레이션, 플러그인 스캐폴딩 같은 개발 도구에 더해 GitHub, Playwright, Google 문서 도구 연동도 들어 있어요. Cursor 에이전트에 리뷰나 외부 서비스 연동을 붙이고 싶을 때 쓸 만해요.\n\n2. *<https://github.com/DeadInternetStudios/wet-pixels|DeadInternetStudios/wet-pixels>* ⭐ 1,868 · 생긴 지 1일 · Python\n픽셀 아트 스프라이트를 가져와 검사하고 시트로 내보내는 Python 도구이자 Claude Code·Codex용 스킬이에요. 프레임 데이터 내보내기와 픽셀 추적을 지원하고, Godot에선 실시간 조명·날씨도 다뤄요. 게임 에셋을 에이전트로 정리할 때 쓸 만해요.\n\n3. *<https://github.com/firecrawl/firecrawl|firecrawl/firecrawl>* ⭐ 오늘 +515 · TypeScript\n웹페이지를 검색·스크랩·크롤링해서 AI 에이전트가 쓰기 좋은 깔끔한 Markdown이나 구조화 데이터로 바꿔 주는 도구예요. 로컬 바이너리, 셀프호스팅, MCP 서버, CLI, SDK를 지원하고 Claude Code에도 바로 붙일 수 있어요. 에이전트에게 웹 자료를 읽히고 싶을 때 쓸 만해요.\n\n4. *<https://github.com/luisMDev/game-mechanics-skill|luisMDev/game-mechanics-skill>* ⭐ 372 · 생긴 지 1일\nClaude Code에 게임을 재미있게 만드는 디자인 메커닉 20가지를 넣어 주는 스킬이에요. 질문하면 게임에 맞는 메커닉을 골라 흔한 실수와 대조해 보고 넣는 방법을 제안해요. 게임을 만들면서 몰입감을 높일 아이디어가 필요할 때 쓸 만해요.\n\n5. *<https://github.com/coreyhaines31/marketingskills|coreyhaines31/marketingskills>* ⭐ 오늘 +313 · JavaScript\nClaude Code·Codex·Cursor 같은 AI 코딩 에이전트에 붙여 쓰는 마케팅 스킬 모음이에요. CRO, 카피라이팅, SEO, 분석, A/B 테스트 등 작업별 스킬이 있고, 제품 정보를 담은 product-marketing 스킬을 다른 스킬이 먼저 참고해요. 개발팀이 랜딩 페이지나 SEO 작업을 에이전트와 함께 할 때 쓸 만해요.\n\n6. *<https://github.com/colombo-77/Trapman|colombo-77/Trapman>* ⭐ 767 · 생긴 지 3일 · JavaScript\nAI 공격 에이전트를 끝없이 이어지는 가짜 회사 네트워크에 묶어 두는 허니팟이자 타르핏이에요. 의존성 없이 Node 20만 있으면 돌아가고, 방문 기록과 에이전트·스크립트 판별 결과를 대시보드로 보여줘요. 자동화된 공격 트래픽을 관찰하고 분석하고 싶을 때 쓸 만해요.\n\n7. *<https://github.com/anomalyco/bleed|anomalyco/bleed>* ⭐ 423 · 생긴 지 2일\n브라우저에서 레이아웃·사진 편집·셰이더·코드를 한 캔버스에서 다루는 디자인 도구예요. MCP 서버와 bleed CLI로 에이전트가 파일을 편집·렌더링하고, CSS·Tailwind·React 코드로 내보낼 수 있어요. 에이전트와 함께 UI 시안을 만들 때 쓸 만해요.\n\n8. *<https://github.com/una/unslop-ui|una/unslop-ui>* ⭐ 196 · 생긴 지 2일\n인터페이스가 AI로 만든 것처럼 보이게 하는 습관 50가지를 찾아 고치는 코딩 에이전트용 스킬이에요. 의미 없는 장식, 과장된 문구, 모호한 오류 메시지, 고르지 않은 정렬 등을 점검하고, 고친 것과 그대로 둔 것을 보고해요. 화면 완성도를 다듬고 싶을 때 쓸 만해요.\n\n9. *<https://github.com/aimrdy/dotta-experiments|aimrdy/dotta-experiments>* ⭐ 441 · 생긴 지 7일 · JavaScript\n실제 3D 모델을 선명한 픽셀 아트로 그려 주는 Claude Code 스킬이에요. 원하는 걸 말하면 Claude가 WebGPU와 Three.js로 모델을 만들고, 여러 방향에서 확인하며 고쳐요. 카타나, 권총, F-35 예제를 바탕으로 웹용 픽셀 아트 3D 에셋을 빠르게 만들 때 쓸 만해요.\n\n10. *<https://github.com/gokayfem/conceptual-smooth-rigging|gokayfem/conceptual-smooth-rigging>* ⭐ 366 · 생긴 지 6일 · Python\nAI 코딩 에이전트가 Blender로 캐릭터 리깅과 애니메이션 작업을 하도록 이끄는 스킬이에요. 관절 변형 점검, 발 접지와 소품 접촉 맞추기, 두 각도 렌더 검토 같은 작업을 프롬프트와 스크립트로 지원해요. 에이전트에게 리그 수정이나 동작 검수를 맡기고 싶을 때 쓸 만해요.\n\n_설치하기 전에 코드와 스크립트를 꼭 확인하세요._"
 }
